@@ -676,10 +676,61 @@ async function updateReadme() {
   const focus = config.identity.focus.map(escapeXml).join(" · ");
   const location = config.identity.location?.trim();
   const role = `<p align="center"><strong>${escapeXml(config.identity.role)}</strong>${location ? ` · ${escapeXml(location)}` : ""}<br><span class="muted">${focus}</span></p>`;
-  const stack = [["active", "In current repositories"], ["past", "Earlier work"]].map(([status, label]) => {
-    const names = config.technologyStack.filter((item) => item.status === status).map(({ name }) => escapeXml(name));
-    return `<p><strong>${label}:</strong> ${names.join(" · ")}</p>`;
-  }).join("\n");
+  const technologyLogoSlugs = {
+    "JavaScript": "javascript",
+    "GitHub Actions": "githubactions",
+    "TypeScript": "typescript",
+    "React": "react",
+    "Python": "python",
+    "Playwright": "playwright",
+    "Tailwind CSS": "tailwindcss",
+    "Next.js": "nextdotjs",
+    "ESLint": "eslint",
+    "npm audit": "npm",
+    "Vite": "vite",
+    "Dart": "dart",
+    "SQL": "database",
+    "Vitest": "vitest",
+    "FastAPI": "fastapi",
+    "Shell": "gnubash",
+    "Dependabot": "dependabot",
+    "Flutter": "flutter",
+    "PostgreSQL": "postgresql",
+    "Prisma": "prisma",
+    "Vercel": "vercel",
+    "Zod": "zod",
+    "Java": "openjdk",
+    "Jenkins": "jenkins",
+    "Maven": "apachemaven",
+    "Docker": "docker",
+    "AWS": "amazonaws",
+    "Spring Boot": "springboot",
+    "Kubernetes": "kubernetes",
+    "Angular": "angular",
+    "Docker Compose": "docker",
+    "C#": "csharp",
+    "Microsoft Azure": "microsoftazure",
+    "Azure DevOps": "azuredevops",
+    "Helm": "helm",
+    ".NET": "dotnet",
+    "SonarQube": "sonarqube",
+    "Vagrant": "vagrant",
+    "Gitleaks": "gitleaks",
+  };
+  const technologyBadges = (status) => config.technologyStack
+    .filter((item) => item.status === status)
+    .map(({ name }) => {
+      const logo = technologyLogoSlugs[name];
+      const logoParam = logo ? `&logo=${encodeURIComponent(logo)}&logoColor=white` : "";
+      return `<img src="https://img.shields.io/badge/${encodeURIComponent(name)}-111827?style=for-the-badge${logoParam}" alt="${escapeXml(name)}">`;
+    })
+    .join("\n");
+  const stack = [
+    "<p><strong>In current repositories</strong></p>",
+    `<p>${technologyBadges("active").replaceAll("\n", " ")}</p>`,
+    "<p><strong>Earlier work</strong></p>",
+    `<p>${technologyBadges("past").replaceAll("\n", " ")}</p>`,
+  ].join("\n");
   const shares = roundedLanguageShares(data.languages).filter((language) => language.percentage > 0);
   const languageText = shares.map((language) =>
     `${escapeXml(language.name)} ${language.percentage}% (${compactNumber(language.bytes)} bytes)`,
