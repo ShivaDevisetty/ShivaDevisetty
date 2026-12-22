@@ -44,6 +44,58 @@ const escapeXml = (value) => String(value)
   .replaceAll(">", "&gt;")
   .replaceAll('"', "&quot;")
   .replaceAll("'", "&apos;");
+const svglLogoFiles = {
+  "JavaScript": { light: "javascript.svg", dark: "javascript.svg" },
+  "TypeScript": { light: "typescript.svg", dark: "typescript.svg" },
+  "React": { light: "react_light.svg", dark: "react_dark.svg" },
+  "Python": { light: "python.svg", dark: "python.svg" },
+  "Playwright": { light: "playwright.svg", dark: "playwright.svg" },
+  "Tailwind CSS": { light: "tailwindcss.svg", dark: "tailwindcss.svg" },
+  "Next.js": { light: "nextjs_logo_light.svg", dark: "nextjs_logo_dark.svg" },
+  "ESLint": { light: "eslint-icon-light.svg", dark: "eslint-icon-dark.svg" },
+  "npm audit": { light: "npm.svg", dark: "npm.svg" },
+  "Vite": { light: "vite.svg", dark: "vite.svg" },
+  "Dart": { light: "dart.svg", dark: "dart.svg" },
+  "SQL": { light: "sql-server.svg", dark: "sql-server.svg" },
+  "Vitest": { light: "vitest.svg", dark: "vitest.svg" },
+  "FastAPI": { light: "fastapi.svg", dark: "fastapi.svg" },
+  "Shell": { light: "bash.svg", dark: "bash.svg" },
+  "Flutter": { light: "flutter.svg", dark: "flutter.svg" },
+  "PostgreSQL": { light: "postgresql.svg", dark: "postgresql.svg" },
+  "Prisma": { light: "prisma.svg", dark: "prisma.svg" },
+  "Vercel": { light: "vercel.svg", dark: "vercel_dark.svg" },
+  "Zod": { light: "zod.svg", dark: "zod.svg" },
+  "Java": { light: "java.svg", dark: "java.svg" },
+  "Docker": { light: "docker.svg", dark: "docker.svg" },
+  "Docker Compose": { light: "docker.svg", dark: "docker.svg" },
+  "AWS": { light: "aws_light.svg", dark: "aws_dark.svg" },
+  "C#": { light: "csharp.svg", dark: "csharp.svg" },
+  "Microsoft Azure": { light: "azure.svg", dark: "azure.svg" },
+  "Spring Boot": { light: "spring.svg", dark: "spring.svg" },
+  "Kubernetes": { light: "kubernetes.svg", dark: "kubernetes.svg" },
+  "Angular": { light: "angular.svg", dark: "angular.svg" },
+  ".NET": { light: "dotnet.svg", dark: "dotnet.svg" },
+};
+const svglLogos = new Map();
+await Promise.all(Object.entries(svglLogoFiles).flatMap(([, variants]) =>
+  [...new Set([variants.light, variants.dark])].map(async (filename) => {
+    if (!svglLogos.has(filename)) {
+      svglLogos.set(filename, await readFile(join(directory, "logos", filename), "utf8"));
+    }
+  }),
+));
+function svglLogoMarkup(name, themeName, x, y, size) {
+  const variants = svglLogoFiles[name];
+  if (!variants) return null;
+  const source = svglLogos.get(variants[themeName] || variants.light);
+  if (!source) return null;
+  const viewBoxMatch = source.match(/<svg[^>]*viewBox=["']([^"']+)["'][^>]*>/i);
+  const openingMatch = source.match(/<svg[^>]*>/i);
+  const closingIndex = source.lastIndexOf("</svg>");
+  if (!viewBoxMatch || !openingMatch || closingIndex < 0) return null;
+  const inner = source.slice(openingMatch[0].length, closingIndex);
+  return `<svg x="${x}" y="${y}" width="${size}" height="${size}" viewBox="${escapeXml(viewBoxMatch[1])}" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true">${inner}</svg>`;
+}
 const formatNumber = (value) => new Intl.NumberFormat("en").format(value);
 const compactNumber = (value) => new Intl.NumberFormat("en", {
   notation: "compact",
@@ -310,7 +362,7 @@ function renderAbout(theme) {
   ].join("\n");
 }
 
-function renderStack(theme) {
+function renderStack(theme, themeName) {
   const columns = 4;
   const cardWidth = 272;
   const cardHeight = 62;
@@ -320,16 +372,21 @@ function renderStack(theme) {
   const startY = 44;
   const rows = Math.ceil(config.technologyStack.length / columns);
   const content = config.technologyStack.map((technology, index) => {
-    const icon = technology.icon ? simpleIcons[technology.icon] : null; // falls back to the text mark
+    const svglMarkup = svglLogoMarkup(technology.name, themeName, 0, 0, 28);
+    const icon = !svglMarkup && technology.icon ? simpleIcons[technology.icon] : null; // falls back to the text mark
     if (technology.icon && !icon?.path) {
-      throw new Error(`simple-icons does not export ${technology.icon} for ${technology.name}.`);
+      if (!svglMarkup && !technology.mark) {
+        throw new Error(`simple-icons does not export ${technology.icon} for ${technology.name}.`);
+      }
     }
-    if (!icon && !technology.mark) {
+    if (!svglMarkup && !icon && !technology.mark) {
       throw new Error(`${technology.name} needs either a Simple Icons logo or a configured wordmark.`);
     }
     const x = startX + (index % columns) * (cardWidth + gapX);
     const y = startY + Math.floor(index / columns) * (cardHeight + gapY);
-    const iconMarkup = icon
+    const iconMarkup = svglMarkup
+      ? svglLogoMarkup(technology.name, themeName, x + 18, y + 17, 28)
+      : icon
       ? `<svg x="${x + 18}" y="${y + 17}" width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="${icon.path}" fill="#${icon.hex}"/></svg>`
       : `<text x="${x + 32}" y="${y + 39}" text-anchor="middle" class="mono accent" font-size="${technology.mark.length > 2 ? 10 : 13}" font-weight="800" aria-hidden="true">${escapeXml(technology.mark)}</text>`;
     const reveal = Array.from({ length: 3 }, (_, squareIndex) =>
@@ -344,8 +401,46 @@ function renderStack(theme) {
   }).join("");
   const height = startY + rows * cardHeight + (rows - 1) * gapY + 20;
   return [
-    svgStart(theme, "Technology stack", "Official Simple Icons logos for the configured cloud, infrastructure, delivery, security, and development tools.", 1200, height),
+    svgStart(theme, "Technology stack", "Official SVGL and Simple Icons logos for the configured cloud, infrastructure, delivery, security, and development tools.", 1200, height),
     `<text x="${startX}" y="28" class="mono muted" font-size="12">TOOLS · PLATFORMS · PRACTICES</text>`,
+    content,
+    svgEnd(),
+  ].join("\n");
+}
+
+function renderTechnologyGroup(theme, themeName, status, label) {
+  const columns = 4;
+  const cardWidth = 272;
+  const cardHeight = 62;
+  const gapX = 16;
+  const gapY = 17;
+  const startX = 24;
+  const startY = 44;
+  const technologies = config.technologyStack.filter((technology) => technology.status === status);
+  const rows = Math.ceil(technologies.length / columns);
+  const content = technologies.map((technology, index) => {
+    const x = startX + (index % columns) * (cardWidth + gapX);
+    const y = startY + Math.floor(index / columns) * (cardHeight + gapY);
+    const svglMarkup = svglLogoMarkup(technology.name, themeName, x + 18, y + 17, 28);
+    const icon = !svglMarkup && technology.icon ? simpleIcons[technology.icon] : null;
+    const iconMarkup = svglMarkup
+      || (icon
+        ? `<svg x="${x + 18}" y="${y + 17}" width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="${icon.path}" fill="#${icon.hex}"/></svg>`
+        : `<text x="${x + 32}" y="${y + 39}" text-anchor="middle" class="mono accent" font-size="${technology.mark?.length > 2 ? 10 : 13}" font-weight="800" aria-hidden="true">${escapeXml(technology.mark || technology.name.slice(0, 3).toUpperCase())}</text>`);
+    const reveal = Array.from({ length: 3 }, (_, squareIndex) =>
+      square("logo-pixel", x + 12 + squareIndex * 12, y + 12, 8, index * 3 + squareIndex, technologies.length * 3, (index + squareIndex) % 5),
+    ).join("");
+    return `<g aria-label="${escapeXml(technology.name)}">
+      <rect class="panel" x="${x}" y="${y}" width="${cardWidth}" height="${cardHeight}" rx="11"/>
+      ${reveal}
+      ${iconMarkup}
+      <text x="${x + 58}" y="${y + 38}" font-size="16" font-weight="600">${escapeXml(technology.name)}</text>
+    </g>`;
+  }).join("");
+  const height = startY + rows * cardHeight + (rows - 1) * gapY + 20;
+  return [
+    svgStart(theme, label, `Logo tiles for technologies in ${label}.`, 1200, height),
+    `<text x="${startX}" y="28" class="mono muted" font-size="12">${escapeXml(label.toUpperCase())}</text>`,
     content,
     svgEnd(),
   ].join("\n");
@@ -676,60 +771,17 @@ async function updateReadme() {
   const focus = config.identity.focus.map(escapeXml).join(" · ");
   const location = config.identity.location?.trim();
   const role = `<p align="center"><strong>${escapeXml(config.identity.role)}</strong>${location ? ` · ${escapeXml(location)}` : ""}<br><span class="muted">${focus}</span></p>`;
-  const technologyLogoSlugs = {
-    "JavaScript": "javascript",
-    "GitHub Actions": "githubactions",
-    "TypeScript": "typescript",
-    "React": "react",
-    "Python": "python",
-    "Playwright": "playwright",
-    "Tailwind CSS": "tailwindcss",
-    "Next.js": "nextdotjs",
-    "ESLint": "eslint",
-    "npm audit": "npm",
-    "Vite": "vite",
-    "Dart": "dart",
-    "SQL": "database",
-    "Vitest": "vitest",
-    "FastAPI": "fastapi",
-    "Shell": "gnubash",
-    "Dependabot": "dependabot",
-    "Flutter": "flutter",
-    "PostgreSQL": "postgresql",
-    "Prisma": "prisma",
-    "Vercel": "vercel",
-    "Zod": "zod",
-    "Java": "openjdk",
-    "Jenkins": "jenkins",
-    "Maven": "apachemaven",
-    "Docker": "docker",
-    "AWS": "amazonaws",
-    "Spring Boot": "springboot",
-    "Kubernetes": "kubernetes",
-    "Angular": "angular",
-    "Docker Compose": "docker",
-    "C#": "csharp",
-    "Microsoft Azure": "microsoftazure",
-    "Azure DevOps": "azuredevops",
-    "Helm": "helm",
-    ".NET": "dotnet",
-    "SonarQube": "sonarqube",
-    "Vagrant": "vagrant",
-    "Gitleaks": "gitleaks",
-  };
-  const technologyBadges = (status) => config.technologyStack
-    .filter((item) => item.status === status)
-    .map(({ name }) => {
-      const logo = technologyLogoSlugs[name];
-      const logoParam = logo ? `&logo=${encodeURIComponent(logo)}&logoColor=white` : "";
-      return `<img src="https://img.shields.io/badge/${encodeURIComponent(name)}-111827?style=for-the-badge${logoParam}" alt="${escapeXml(name)}">`;
-    })
-    .join("\n");
   const stack = [
     '<p><img src="https://cdn.simpleicons.org/github/111827" alt="GitHub" width="18" height="18"> <strong>In current repositories</strong></p>',
-    `<p>${technologyBadges("active").replaceAll("\n", " ")}</p>`,
+    '<picture>',
+    '  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/current-stack-dark.svg">',
+    '  <img src="profile/cards/current-stack-light.svg" alt="Technology logo tiles for current repositories">',
+    "</picture>",
     '<p><img src="https://cdn.simpleicons.org/git/111827" alt="Git" width="18" height="18"> <strong>Earlier work</strong></p>',
-    `<p>${technologyBadges("past").replaceAll("\n", " ")}</p>`,
+    '<picture>',
+    '  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/past-stack-dark.svg">',
+    '  <img src="profile/cards/past-stack-light.svg" alt="Technology logo tiles for earlier work">',
+    "</picture>",
   ].join("\n");
   const shares = roundedLanguageShares(data.languages).filter((language) => language.percentage > 0);
   const languageText = shares.map((language) =>
@@ -778,7 +830,9 @@ await mkdir(cardsDirectory, { recursive: true });
 const renderers = {
   header: (theme, name) => renderHeader(theme, name, portraitPixels),
   about: (theme) => renderAbout(theme),
-  stack: (theme) => renderStack(theme),
+  stack: (theme, name) => renderStack(theme, name),
+  "current-stack": (theme, name) => renderTechnologyGroup(theme, name, "active", "In current repositories"),
+  "past-stack": (theme, name) => renderTechnologyGroup(theme, name, "past", "Earlier work"),
   stats: (theme) => renderStats(theme),
   languages: (theme) => renderLanguages(theme),
   streak: (theme) => renderStreak(theme),

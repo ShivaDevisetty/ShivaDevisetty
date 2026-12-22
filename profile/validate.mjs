@@ -12,7 +12,7 @@ const packageLock = JSON.parse(await readFile(join(root, "package-lock.json"), "
 const readme = await readFile(join(root, "README.md"), "utf8");
 const cardDirectory = join(directory, "cards");
 const requiredCards = [
-  "header", "about", "stack", "stats", "languages", "streak", "projects", "links", "footer",
+  "header", "about", "stack", "current-stack", "past-stack", "stats", "languages", "streak", "projects", "links", "footer",
 ];
 const errors = [];
 const escapeXml = (value) => String(value)
@@ -67,7 +67,7 @@ for (const cardName of requiredCards) {
 }
 
 const cardFiles = (await readdir(cardDirectory)).filter((name) => name.endsWith(".svg"));
-check(cardFiles.length === 18, `Expected 18 light/dark SVG cards, found ${cardFiles.length}.`);
+check(cardFiles.length === 22, `Expected 22 light/dark SVG cards, found ${cardFiles.length}.`);
 const statsSvg = await readFile(join(cardDirectory, "stats-light.svg"), "utf8");
 check(statsSvg.includes(`${data.window.days}-day contributions`), "Contribution statistics are missing their rolling-window definition.");
 check(statsSvg.includes("stars across public repos"), "Repository stars are incorrectly labeled as a contribution-window metric.");
