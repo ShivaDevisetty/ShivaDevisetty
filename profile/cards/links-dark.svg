@@ -1,0 +1,72 @@
+<svg id="profile-dark-social-links" class="profile-card" xmlns="http://www.w3.org/2000/svg" width="1200" height="172" viewBox="0 0 1200 172" role="img" aria-labelledby="profile-dark-social-links-title profile-dark-social-links-description">
+  <title id="profile-dark-social-links-title">Social links</title>
+  <desc id="profile-dark-social-links-description">Clickable cards for only the social and contact details configured by the profile owner.</desc>
+  <style>
+    svg#profile-dark-social-links.profile-card {
+      color-scheme: dark;
+      --bg: #140A0B;
+      --fg: #FBF3EC;
+      --muted: #A98F8B;
+      --border: #2E1A1C;
+      --sq0: #24100F;
+      --sq1: #5A0D12;
+      --sq2: #9A1218;
+      --sq3: #E1141A;
+      --sq4: #FF5A5E;
+    }
+    text { font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: var(--fg); }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .muted { fill: var(--muted); }
+    .canvas { fill: var(--bg); }
+    .panel { fill: var(--bg); stroke: var(--border); stroke-width: 1.5; }
+    .square-fill-0 { fill: var(--sq0); }
+    .square-fill-1 { fill: var(--sq1); }
+    .square-fill-2 { fill: var(--sq2); }
+    .square-fill-3 { fill: var(--sq3); }
+    .square-fill-4 { fill: var(--sq4); }
+    .accent { fill: var(--sq3); }
+    .accent-stroke { stroke: var(--sq3); }
+
+    .square, .portrait-pixel, .logo-pixel {
+      opacity: 0;
+      animation-name: square-cycle;
+      animation-duration: 12s;
+      animation-timing-function: ease-in-out;
+      animation-iteration-count: infinite;
+      animation-fill-mode: both;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+    @keyframes square-cycle {
+      0% { opacity: 0; transform: scale(.72); }
+      12.500% { opacity: 1; transform: scale(1); }
+      83.333% { opacity: 1; transform: scale(1); }
+      100% { opacity: 0; transform: scale(.72); }
+    }
+    .cycle-path {
+      stroke-dasharray: 1;
+      stroke-dashoffset: 1;
+      animation: path-cycle 12s ease-in-out infinite;
+    }
+    @keyframes path-cycle {
+      0%, 8% { stroke-dashoffset: 1; }
+      12.500%, 83.333% { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .square, .portrait-pixel, .logo-pixel {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+      .cycle-path { animation: none !important; stroke-dashoffset: 0 !important; }
+    }
+  </style>
+  <rect class="canvas" width="1200" height="172" rx="18"/>
+<text x="24" y="32" class="mono muted" font-size="12">CONNECT · CONFIGURED LINKS ONLY</text>
+<a href="https://github.com/ShivaDevisetty" aria-label="Open GitHub contact">
+      <rect class="panel" x="490" y="54" width="220" height="64" rx="12"/>
+      <rect class="logo-pixel square-fill-0" x="508" y="63" width="5" height="5" rx="1" style="animation-delay:1.500s"/><rect class="logo-pixel square-fill-1" x="516" y="63" width="5" height="5" rx="1" style="animation-delay:0.000s"/><rect class="logo-pixel square-fill-2" x="524" y="63" width="5" height="5" rx="1" style="animation-delay:0.500s"/><rect class="logo-pixel square-fill-3" x="532" y="63" width="5" height="5" rx="1" style="animation-delay:1.000s"/><svg x="516" y="69" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="#181717"/></svg>
+      <text x="556" y="94" font-size="15" font-weight="600">GitHub</text>
+    </a>
+</svg>

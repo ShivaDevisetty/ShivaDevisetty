@@ -1,0 +1,2204 @@
+{
+  "source": "GitHub GraphQL API",
+  "fetchedAt": "2026-12-22T04:57:57.976Z",
+  "timezone": "UTC",
+  "window": {
+    "from": "2025-12-22T04:57:57.976Z",
+    "to": "2026-12-22T04:57:57.976Z",
+    "days": 365
+  },
+  "profile": {
+    "login": "ShivaDevisetty",
+    "name": "Shiva Devisetty",
+    "url": "https://github.com/ShivaDevisetty",
+    "followers": 6,
+    "publicRepositoryCount": 54
+  },
+  "statistics": {
+    "commits": 818,
+    "pullRequests": 0,
+    "issues": 0,
+    "stars": 7,
+    "publicRepositories": 54,
+    "totalContributions": 832
+  },
+  "streaks": {
+    "current": {
+      "count": 1,
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-21"
+    },
+    "longest": {
+      "count": 10,
+      "startDate": "2026-11-13",
+      "endDate": "2026-11-22"
+    }
+  },
+  "contributionDays": [
+    {
+      "date": "2025-12-22",
+      "count": 0
+    },
+    {
+      "date": "2025-12-23",
+      "count": 0
+    },
+    {
+      "date": "2025-12-24",
+      "count": 0
+    },
+    {
+      "date": "2025-12-25",
+      "count": 0
+    },
+    {
+      "date": "2025-12-26",
+      "count": 0
+    },
+    {
+      "date": "2025-12-27",
+      "count": 0
+    },
+    {
+      "date": "2025-12-28",
+      "count": 0
+    },
+    {
+      "date": "2025-12-29",
+      "count": 0
+    },
+    {
+      "date": "2025-12-30",
+      "count": 0
+    },
+    {
+      "date": "2025-12-31",
+      "count": 0
+    },
+    {
+      "date": "2026-01-01",
+      "count": 0
+    },
+    {
+      "date": "2026-01-02",
+      "count": 0
+    },
+    {
+      "date": "2026-01-03",
+      "count": 0
+    },
+    {
+      "date": "2026-01-04",
+      "count": 0
+    },
+    {
+      "date": "2026-01-05",
+      "count": 0
+    },
+    {
+      "date": "2026-01-06",
+      "count": 0
+    },
+    {
+      "date": "2026-01-07",
+      "count": 0
+    },
+    {
+      "date": "2026-01-08",
+      "count": 0
+    },
+    {
+      "date": "2026-01-09",
+      "count": 0
+    },
+    {
+      "date": "2026-01-10",
+      "count": 0
+    },
+    {
+      "date": "2026-01-11",
+      "count": 0
+    },
+    {
+      "date": "2026-01-12",
+      "count": 0
+    },
+    {
+      "date": "2026-01-13",
+      "count": 0
+    },
+    {
+      "date": "2026-01-14",
+      "count": 0
+    },
+    {
+      "date": "2026-01-15",
+      "count": 0
+    },
+    {
+      "date": "2026-01-16",
+      "count": 0
+    },
+    {
+      "date": "2026-01-17",
+      "count": 0
+    },
+    {
+      "date": "2026-01-18",
+      "count": 0
+    },
+    {
+      "date": "2026-01-19",
+      "count": 0
+    },
+    {
+      "date": "2026-01-20",
+      "count": 0
+    },
+    {
+      "date": "2026-01-21",
+      "count": 0
+    },
+    {
+      "date": "2026-01-22",
+      "count": 0
+    },
+    {
+      "date": "2026-01-23",
+      "count": 0
+    },
+    {
+      "date": "2026-01-24",
+      "count": 0
+    },
+    {
+      "date": "2026-01-25",
+      "count": 0
+    },
+    {
+      "date": "2026-01-26",
+      "count": 0
+    },
+    {
+      "date": "2026-01-27",
+      "count": 0
+    },
+    {
+      "date": "2026-01-28",
+      "count": 0
+    },
+    {
+      "date": "2026-01-29",
+      "count": 0
+    },
+    {
+      "date": "2026-01-30",
+      "count": 0
+    },
+    {
+      "date": "2026-01-31",
+      "count": 0
+    },
+    {
+      "date": "2026-02-01",
+      "count": 0
+    },
+    {
+      "date": "2026-02-02",
+      "count": 0
+    },
+    {
+      "date": "2026-02-03",
+      "count": 0
+    },
+    {
+      "date": "2026-02-04",
+      "count": 0
+    },
+    {
+      "date": "2026-02-05",
+      "count": 0
+    },
+    {
+      "date": "2026-02-06",
+      "count": 0
+    },
+    {
+      "date": "2026-02-07",
+      "count": 0
+    },
+    {
+      "date": "2026-02-08",
+      "count": 0
+    },
+    {
+      "date": "2026-02-09",
+      "count": 0
+    },
+    {
+      "date": "2026-02-10",
+      "count": 0
+    },
+    {
+      "date": "2026-02-11",
+      "count": 0
+    },
+    {
+      "date": "2026-02-12",
+      "count": 0
+    },
+    {
+      "date": "2026-02-13",
+      "count": 0
+    },
+    {
+      "date": "2026-02-14",
+      "count": 0
+    },
+    {
+      "date": "2026-02-15",
+      "count": 0
+    },
+    {
+      "date": "2026-02-16",
+      "count": 0
+    },
+    {
+      "date": "2026-02-17",
+      "count": 0
+    },
+    {
+      "date": "2026-02-18",
+      "count": 0
+    },
+    {
+      "date": "2026-02-19",
+      "count": 0
+    },
+    {
+      "date": "2026-02-20",
+      "count": 0
+    },
+    {
+      "date": "2026-02-21",
+      "count": 0
+    },
+    {
+      "date": "2026-02-22",
+      "count": 0
+    },
+    {
+      "date": "2026-02-23",
+      "count": 0
+    },
+    {
+      "date": "2026-02-24",
+      "count": 0
+    },
+    {
+      "date": "2026-02-25",
+      "count": 0
+    },
+    {
+      "date": "2026-02-26",
+      "count": 0
+    },
+    {
+      "date": "2026-02-27",
+      "count": 0
+    },
+    {
+      "date": "2026-02-28",
+      "count": 0
+    },
+    {
+      "date": "2026-03-01",
+      "count": 0
+    },
+    {
+      "date": "2026-03-02",
+      "count": 0
+    },
+    {
+      "date": "2026-03-03",
+      "count": 0
+    },
+    {
+      "date": "2026-03-04",
+      "count": 0
+    },
+    {
+      "date": "2026-03-05",
+      "count": 0
+    },
+    {
+      "date": "2026-03-06",
+      "count": 0
+    },
+    {
+      "date": "2026-03-07",
+      "count": 0
+    },
+    {
+      "date": "2026-03-08",
+      "count": 0
+    },
+    {
+      "date": "2026-03-09",
+      "count": 0
+    },
+    {
+      "date": "2026-03-10",
+      "count": 0
+    },
+    {
+      "date": "2026-03-11",
+      "count": 0
+    },
+    {
+      "date": "2026-03-12",
+      "count": 0
+    },
+    {
+      "date": "2026-03-13",
+      "count": 0
+    },
+    {
+      "date": "2026-03-14",
+      "count": 0
+    },
+    {
+      "date": "2026-03-15",
+      "count": 0
+    },
+    {
+      "date": "2026-03-16",
+      "count": 0
+    },
+    {
+      "date": "2026-03-17",
+      "count": 0
+    },
+    {
+      "date": "2026-03-18",
+      "count": 0
+    },
+    {
+      "date": "2026-03-19",
+      "count": 0
+    },
+    {
+      "date": "2026-03-20",
+      "count": 0
+    },
+    {
+      "date": "2026-03-21",
+      "count": 0
+    },
+    {
+      "date": "2026-03-22",
+      "count": 0
+    },
+    {
+      "date": "2026-03-23",
+      "count": 0
+    },
+    {
+      "date": "2026-03-24",
+      "count": 0
+    },
+    {
+      "date": "2026-03-25",
+      "count": 0
+    },
+    {
+      "date": "2026-03-26",
+      "count": 0
+    },
+    {
+      "date": "2026-03-27",
+      "count": 0
+    },
+    {
+      "date": "2026-03-28",
+      "count": 0
+    },
+    {
+      "date": "2026-03-29",
+      "count": 0
+    },
+    {
+      "date": "2026-03-30",
+      "count": 0
+    },
+    {
+      "date": "2026-03-31",
+      "count": 0
+    },
+    {
+      "date": "2026-04-01",
+      "count": 1
+    },
+    {
+      "date": "2026-04-02",
+      "count": 0
+    },
+    {
+      "date": "2026-04-03",
+      "count": 0
+    },
+    {
+      "date": "2026-04-04",
+      "count": 0
+    },
+    {
+      "date": "2026-04-05",
+      "count": 0
+    },
+    {
+      "date": "2026-04-06",
+      "count": 0
+    },
+    {
+      "date": "2026-04-07",
+      "count": 0
+    },
+    {
+      "date": "2026-04-08",
+      "count": 0
+    },
+    {
+      "date": "2026-04-09",
+      "count": 0
+    },
+    {
+      "date": "2026-04-10",
+      "count": 0
+    },
+    {
+      "date": "2026-04-11",
+      "count": 0
+    },
+    {
+      "date": "2026-04-12",
+      "count": 0
+    },
+    {
+      "date": "2026-04-13",
+      "count": 0
+    },
+    {
+      "date": "2026-04-14",
+      "count": 0
+    },
+    {
+      "date": "2026-04-15",
+      "count": 0
+    },
+    {
+      "date": "2026-04-16",
+      "count": 0
+    },
+    {
+      "date": "2026-04-17",
+      "count": 0
+    },
+    {
+      "date": "2026-04-18",
+      "count": 0
+    },
+    {
+      "date": "2026-04-19",
+      "count": 0
+    },
+    {
+      "date": "2026-04-20",
+      "count": 0
+    },
+    {
+      "date": "2026-04-21",
+      "count": 0
+    },
+    {
+      "date": "2026-04-22",
+      "count": 0
+    },
+    {
+      "date": "2026-04-23",
+      "count": 0
+    },
+    {
+      "date": "2026-04-24",
+      "count": 0
+    },
+    {
+      "date": "2026-04-25",
+      "count": 0
+    },
+    {
+      "date": "2026-04-26",
+      "count": 0
+    },
+    {
+      "date": "2026-04-27",
+      "count": 0
+    },
+    {
+      "date": "2026-04-28",
+      "count": 0
+    },
+    {
+      "date": "2026-04-29",
+      "count": 0
+    },
+    {
+      "date": "2026-04-30",
+      "count": 0
+    },
+    {
+      "date": "2026-05-01",
+      "count": 0
+    },
+    {
+      "date": "2026-05-02",
+      "count": 0
+    },
+    {
+      "date": "2026-05-03",
+      "count": 0
+    },
+    {
+      "date": "2026-05-04",
+      "count": 0
+    },
+    {
+      "date": "2026-05-05",
+      "count": 0
+    },
+    {
+      "date": "2026-05-06",
+      "count": 0
+    },
+    {
+      "date": "2026-05-07",
+      "count": 0
+    },
+    {
+      "date": "2026-05-08",
+      "count": 0
+    },
+    {
+      "date": "2026-05-09",
+      "count": 0
+    },
+    {
+      "date": "2026-05-10",
+      "count": 0
+    },
+    {
+      "date": "2026-05-11",
+      "count": 0
+    },
+    {
+      "date": "2026-05-12",
+      "count": 0
+    },
+    {
+      "date": "2026-05-13",
+      "count": 0
+    },
+    {
+      "date": "2026-05-14",
+      "count": 0
+    },
+    {
+      "date": "2026-05-15",
+      "count": 0
+    },
+    {
+      "date": "2026-05-16",
+      "count": 0
+    },
+    {
+      "date": "2026-05-17",
+      "count": 0
+    },
+    {
+      "date": "2026-05-18",
+      "count": 0
+    },
+    {
+      "date": "2026-05-19",
+      "count": 0
+    },
+    {
+      "date": "2026-05-20",
+      "count": 0
+    },
+    {
+      "date": "2026-05-21",
+      "count": 0
+    },
+    {
+      "date": "2026-05-22",
+      "count": 0
+    },
+    {
+      "date": "2026-05-23",
+      "count": 0
+    },
+    {
+      "date": "2026-05-24",
+      "count": 0
+    },
+    {
+      "date": "2026-05-25",
+      "count": 0
+    },
+    {
+      "date": "2026-05-26",
+      "count": 0
+    },
+    {
+      "date": "2026-05-27",
+      "count": 1
+    },
+    {
+      "date": "2026-05-28",
+      "count": 0
+    },
+    {
+      "date": "2026-05-29",
+      "count": 0
+    },
+    {
+      "date": "2026-05-30",
+      "count": 0
+    },
+    {
+      "date": "2026-05-31",
+      "count": 0
+    },
+    {
+      "date": "2026-06-01",
+      "count": 0
+    },
+    {
+      "date": "2026-06-02",
+      "count": 0
+    },
+    {
+      "date": "2026-06-03",
+      "count": 0
+    },
+    {
+      "date": "2026-06-04",
+      "count": 0
+    },
+    {
+      "date": "2026-06-05",
+      "count": 0
+    },
+    {
+      "date": "2026-06-06",
+      "count": 0
+    },
+    {
+      "date": "2026-06-07",
+      "count": 0
+    },
+    {
+      "date": "2026-06-08",
+      "count": 0
+    },
+    {
+      "date": "2026-06-09",
+      "count": 0
+    },
+    {
+      "date": "2026-06-10",
+      "count": 0
+    },
+    {
+      "date": "2026-06-11",
+      "count": 0
+    },
+    {
+      "date": "2026-06-12",
+      "count": 0
+    },
+    {
+      "date": "2026-06-13",
+      "count": 0
+    },
+    {
+      "date": "2026-06-14",
+      "count": 0
+    },
+    {
+      "date": "2026-06-15",
+      "count": 0
+    },
+    {
+      "date": "2026-06-16",
+      "count": 0
+    },
+    {
+      "date": "2026-06-17",
+      "count": 0
+    },
+    {
+      "date": "2026-06-18",
+      "count": 0
+    },
+    {
+      "date": "2026-06-19",
+      "count": 0
+    },
+    {
+      "date": "2026-06-20",
+      "count": 0
+    },
+    {
+      "date": "2026-06-21",
+      "count": 0
+    },
+    {
+      "date": "2026-06-22",
+      "count": 0
+    },
+    {
+      "date": "2026-06-23",
+      "count": 5
+    },
+    {
+      "date": "2026-06-24",
+      "count": 0
+    },
+    {
+      "date": "2026-06-25",
+      "count": 0
+    },
+    {
+      "date": "2026-06-26",
+      "count": 0
+    },
+    {
+      "date": "2026-06-27",
+      "count": 0
+    },
+    {
+      "date": "2026-06-28",
+      "count": 0
+    },
+    {
+      "date": "2026-06-29",
+      "count": 0
+    },
+    {
+      "date": "2026-06-30",
+      "count": 0
+    },
+    {
+      "date": "2026-07-01",
+      "count": 0
+    },
+    {
+      "date": "2026-07-02",
+      "count": 0
+    },
+    {
+      "date": "2026-07-03",
+      "count": 0
+    },
+    {
+      "date": "2026-07-04",
+      "count": 0
+    },
+    {
+      "date": "2026-07-05",
+      "count": 0
+    },
+    {
+      "date": "2026-07-06",
+      "count": 0
+    },
+    {
+      "date": "2026-07-07",
+      "count": 0
+    },
+    {
+      "date": "2026-07-08",
+      "count": 0
+    },
+    {
+      "date": "2026-07-09",
+      "count": 0
+    },
+    {
+      "date": "2026-07-10",
+      "count": 0
+    },
+    {
+      "date": "2026-07-11",
+      "count": 0
+    },
+    {
+      "date": "2026-07-12",
+      "count": 0
+    },
+    {
+      "date": "2026-07-13",
+      "count": 0
+    },
+    {
+      "date": "2026-07-14",
+      "count": 0
+    },
+    {
+      "date": "2026-07-15",
+      "count": 0
+    },
+    {
+      "date": "2026-07-16",
+      "count": 0
+    },
+    {
+      "date": "2026-07-17",
+      "count": 0
+    },
+    {
+      "date": "2026-07-18",
+      "count": 0
+    },
+    {
+      "date": "2026-07-19",
+      "count": 0
+    },
+    {
+      "date": "2026-07-20",
+      "count": 0
+    },
+    {
+      "date": "2026-07-21",
+      "count": 0
+    },
+    {
+      "date": "2026-07-22",
+      "count": 0
+    },
+    {
+      "date": "2026-07-23",
+      "count": 0
+    },
+    {
+      "date": "2026-07-24",
+      "count": 0
+    },
+    {
+      "date": "2026-07-25",
+      "count": 0
+    },
+    {
+      "date": "2026-07-26",
+      "count": 0
+    },
+    {
+      "date": "2026-07-27",
+      "count": 0
+    },
+    {
+      "date": "2026-07-28",
+      "count": 0
+    },
+    {
+      "date": "2026-07-29",
+      "count": 0
+    },
+    {
+      "date": "2026-07-30",
+      "count": 0
+    },
+    {
+      "date": "2026-07-31",
+      "count": 0
+    },
+    {
+      "date": "2026-08-01",
+      "count": 0
+    },
+    {
+      "date": "2026-08-02",
+      "count": 0
+    },
+    {
+      "date": "2026-08-03",
+      "count": 0
+    },
+    {
+      "date": "2026-08-04",
+      "count": 0
+    },
+    {
+      "date": "2026-08-05",
+      "count": 0
+    },
+    {
+      "date": "2026-08-06",
+      "count": 0
+    },
+    {
+      "date": "2026-08-07",
+      "count": 0
+    },
+    {
+      "date": "2026-08-08",
+      "count": 0
+    },
+    {
+      "date": "2026-08-09",
+      "count": 0
+    },
+    {
+      "date": "2026-08-10",
+      "count": 0
+    },
+    {
+      "date": "2026-08-11",
+      "count": 0
+    },
+    {
+      "date": "2026-08-12",
+      "count": 0
+    },
+    {
+      "date": "2026-08-13",
+      "count": 0
+    },
+    {
+      "date": "2026-08-14",
+      "count": 0
+    },
+    {
+      "date": "2026-08-15",
+      "count": 0
+    },
+    {
+      "date": "2026-08-16",
+      "count": 0
+    },
+    {
+      "date": "2026-08-17",
+      "count": 0
+    },
+    {
+      "date": "2026-08-18",
+      "count": 0
+    },
+    {
+      "date": "2026-08-19",
+      "count": 0
+    },
+    {
+      "date": "2026-08-20",
+      "count": 0
+    },
+    {
+      "date": "2026-08-21",
+      "count": 0
+    },
+    {
+      "date": "2026-08-22",
+      "count": 0
+    },
+    {
+      "date": "2026-08-23",
+      "count": 0
+    },
+    {
+      "date": "2026-08-24",
+      "count": 0
+    },
+    {
+      "date": "2026-08-25",
+      "count": 0
+    },
+    {
+      "date": "2026-08-26",
+      "count": 0
+    },
+    {
+      "date": "2026-08-27",
+      "count": 0
+    },
+    {
+      "date": "2026-08-28",
+      "count": 0
+    },
+    {
+      "date": "2026-08-29",
+      "count": 0
+    },
+    {
+      "date": "2026-08-30",
+      "count": 0
+    },
+    {
+      "date": "2026-08-31",
+      "count": 0
+    },
+    {
+      "date": "2026-09-01",
+      "count": 0
+    },
+    {
+      "date": "2026-09-02",
+      "count": 0
+    },
+    {
+      "date": "2026-09-03",
+      "count": 0
+    },
+    {
+      "date": "2026-09-04",
+      "count": 0
+    },
+    {
+      "date": "2026-09-05",
+      "count": 0
+    },
+    {
+      "date": "2026-09-06",
+      "count": 0
+    },
+    {
+      "date": "2026-09-07",
+      "count": 0
+    },
+    {
+      "date": "2026-09-08",
+      "count": 0
+    },
+    {
+      "date": "2026-09-09",
+      "count": 0
+    },
+    {
+      "date": "2026-09-10",
+      "count": 0
+    },
+    {
+      "date": "2026-09-11",
+      "count": 0
+    },
+    {
+      "date": "2026-09-12",
+      "count": 0
+    },
+    {
+      "date": "2026-09-13",
+      "count": 0
+    },
+    {
+      "date": "2026-09-14",
+      "count": 0
+    },
+    {
+      "date": "2026-09-15",
+      "count": 0
+    },
+    {
+      "date": "2026-09-16",
+      "count": 0
+    },
+    {
+      "date": "2026-09-17",
+      "count": 2
+    },
+    {
+      "date": "2026-09-18",
+      "count": 7
+    },
+    {
+      "date": "2026-09-19",
+      "count": 1
+    },
+    {
+      "date": "2026-09-20",
+      "count": 0
+    },
+    {
+      "date": "2026-09-21",
+      "count": 0
+    },
+    {
+      "date": "2026-09-22",
+      "count": 2
+    },
+    {
+      "date": "2026-09-23",
+      "count": 0
+    },
+    {
+      "date": "2026-09-24",
+      "count": 0
+    },
+    {
+      "date": "2026-09-25",
+      "count": 7
+    },
+    {
+      "date": "2026-09-26",
+      "count": 6
+    },
+    {
+      "date": "2026-09-27",
+      "count": 0
+    },
+    {
+      "date": "2026-09-28",
+      "count": 2
+    },
+    {
+      "date": "2026-09-29",
+      "count": 15
+    },
+    {
+      "date": "2026-09-30",
+      "count": 2
+    },
+    {
+      "date": "2026-10-01",
+      "count": 17
+    },
+    {
+      "date": "2026-10-02",
+      "count": 15
+    },
+    {
+      "date": "2026-10-03",
+      "count": 2
+    },
+    {
+      "date": "2026-10-04",
+      "count": 0
+    },
+    {
+      "date": "2026-10-05",
+      "count": 0
+    },
+    {
+      "date": "2026-10-06",
+      "count": 0
+    },
+    {
+      "date": "2026-10-07",
+      "count": 0
+    },
+    {
+      "date": "2026-10-08",
+      "count": 0
+    },
+    {
+      "date": "2026-10-09",
+      "count": 0
+    },
+    {
+      "date": "2026-10-10",
+      "count": 0
+    },
+    {
+      "date": "2026-10-11",
+      "count": 0
+    },
+    {
+      "date": "2026-10-12",
+      "count": 0
+    },
+    {
+      "date": "2026-10-13",
+      "count": 0
+    },
+    {
+      "date": "2026-10-14",
+      "count": 0
+    },
+    {
+      "date": "2026-10-15",
+      "count": 0
+    },
+    {
+      "date": "2026-10-16",
+      "count": 0
+    },
+    {
+      "date": "2026-10-17",
+      "count": 0
+    },
+    {
+      "date": "2026-10-18",
+      "count": 0
+    },
+    {
+      "date": "2026-10-19",
+      "count": 0
+    },
+    {
+      "date": "2026-10-20",
+      "count": 33
+    },
+    {
+      "date": "2026-10-21",
+      "count": 55
+    },
+    {
+      "date": "2026-10-22",
+      "count": 25
+    },
+    {
+      "date": "2026-10-23",
+      "count": 7
+    },
+    {
+      "date": "2026-10-24",
+      "count": 11
+    },
+    {
+      "date": "2026-10-25",
+      "count": 25
+    },
+    {
+      "date": "2026-10-26",
+      "count": 25
+    },
+    {
+      "date": "2026-10-27",
+      "count": 28
+    },
+    {
+      "date": "2026-10-28",
+      "count": 0
+    },
+    {
+      "date": "2026-10-29",
+      "count": 0
+    },
+    {
+      "date": "2026-10-30",
+      "count": 15
+    },
+    {
+      "date": "2026-10-31",
+      "count": 0
+    },
+    {
+      "date": "2026-11-01",
+      "count": 0
+    },
+    {
+      "date": "2026-11-02",
+      "count": 0
+    },
+    {
+      "date": "2026-11-03",
+      "count": 0
+    },
+    {
+      "date": "2026-11-04",
+      "count": 0
+    },
+    {
+      "date": "2026-11-05",
+      "count": 18
+    },
+    {
+      "date": "2026-11-06",
+      "count": 40
+    },
+    {
+      "date": "2026-11-07",
+      "count": 32
+    },
+    {
+      "date": "2026-11-08",
+      "count": 0
+    },
+    {
+      "date": "2026-11-09",
+      "count": 9
+    },
+    {
+      "date": "2026-11-10",
+      "count": 2
+    },
+    {
+      "date": "2026-11-11",
+      "count": 0
+    },
+    {
+      "date": "2026-11-12",
+      "count": 0
+    },
+    {
+      "date": "2026-11-13",
+      "count": 50
+    },
+    {
+      "date": "2026-11-14",
+      "count": 14
+    },
+    {
+      "date": "2026-11-15",
+      "count": 11
+    },
+    {
+      "date": "2026-11-16",
+      "count": 7
+    },
+    {
+      "date": "2026-11-17",
+      "count": 10
+    },
+    {
+      "date": "2026-11-18",
+      "count": 4
+    },
+    {
+      "date": "2026-11-19",
+      "count": 10
+    },
+    {
+      "date": "2026-11-20",
+      "count": 9
+    },
+    {
+      "date": "2026-11-21",
+      "count": 30
+    },
+    {
+      "date": "2026-11-22",
+      "count": 13
+    },
+    {
+      "date": "2026-11-23",
+      "count": 0
+    },
+    {
+      "date": "2026-11-24",
+      "count": 0
+    },
+    {
+      "date": "2026-11-25",
+      "count": 22
+    },
+    {
+      "date": "2026-11-26",
+      "count": 0
+    },
+    {
+      "date": "2026-11-27",
+      "count": 6
+    },
+    {
+      "date": "2026-11-28",
+      "count": 43
+    },
+    {
+      "date": "2026-11-29",
+      "count": 4
+    },
+    {
+      "date": "2026-11-30",
+      "count": 0
+    },
+    {
+      "date": "2026-12-01",
+      "count": 54
+    },
+    {
+      "date": "2026-12-02",
+      "count": 1
+    },
+    {
+      "date": "2026-12-03",
+      "count": 1
+    },
+    {
+      "date": "2026-12-04",
+      "count": 13
+    },
+    {
+      "date": "2026-12-05",
+      "count": 27
+    },
+    {
+      "date": "2026-12-06",
+      "count": 15
+    },
+    {
+      "date": "2026-12-07",
+      "count": 0
+    },
+    {
+      "date": "2026-12-08",
+      "count": 3
+    },
+    {
+      "date": "2026-12-09",
+      "count": 0
+    },
+    {
+      "date": "2026-12-10",
+      "count": 17
+    },
+    {
+      "date": "2026-12-11",
+      "count": 27
+    },
+    {
+      "date": "2026-12-12",
+      "count": 27
+    },
+    {
+      "date": "2026-12-13",
+      "count": 0
+    },
+    {
+      "date": "2026-12-14",
+      "count": 0
+    },
+    {
+      "date": "2026-12-15",
+      "count": 0
+    },
+    {
+      "date": "2026-12-16",
+      "count": 0
+    },
+    {
+      "date": "2026-12-17",
+      "count": 0
+    },
+    {
+      "date": "2026-12-18",
+      "count": 0
+    },
+    {
+      "date": "2026-12-19",
+      "count": 0
+    },
+    {
+      "date": "2026-12-20",
+      "count": 0
+    },
+    {
+      "date": "2026-12-21",
+      "count": 4
+    },
+    {
+      "date": "2026-12-22",
+      "count": 0
+    }
+  ],
+  "languages": [
+    {
+      "name": "Go",
+      "bytes": 40887666
+    },
+    {
+      "name": "TypeScript",
+      "bytes": 7623454
+    },
+    {
+      "name": "Dart",
+      "bytes": 2131056
+    },
+    {
+      "name": "Python",
+      "bytes": 1518138
+    },
+    {
+      "name": "JavaScript",
+      "bytes": 1135667
+    },
+    {
+      "name": "CSS",
+      "bytes": 223488
+    },
+    {
+      "name": "Java",
+      "bytes": 194970
+    },
+    {
+      "name": "HTML",
+      "bytes": 150996
+    },
+    {
+      "name": "Shell",
+      "bytes": 132941
+    },
+    {
+      "name": "HCL",
+      "bytes": 38370
+    },
+    {
+      "name": "Dockerfile",
+      "bytes": 31664
+    },
+    {
+      "name": "C#",
+      "bytes": 28969
+    },
+    {
+      "name": "Kotlin",
+      "bytes": 15143
+    },
+    {
+      "name": "C++",
+      "bytes": 14950
+    },
+    {
+      "name": "Makefile",
+      "bytes": 14071
+    },
+    {
+      "name": "Rust",
+      "bytes": 13196
+    },
+    {
+      "name": "PLpgSQL",
+      "bytes": 11328
+    },
+    {
+      "name": "Swift",
+      "bytes": 10256
+    },
+    {
+      "name": "Batchfile",
+      "bytes": 8472
+    },
+    {
+      "name": "PHP",
+      "bytes": 7863
+    },
+    {
+      "name": "Smarty",
+      "bytes": 7118
+    },
+    {
+      "name": "Ruby",
+      "bytes": 5873
+    },
+    {
+      "name": "PowerShell",
+      "bytes": 5319
+    },
+    {
+      "name": "CMake",
+      "bytes": 3222
+    },
+    {
+      "name": "Objective-C++",
+      "bytes": 2723
+    },
+    {
+      "name": "TeX",
+      "bytes": 1047
+    },
+    {
+      "name": "Objective-C",
+      "bytes": 481
+    },
+    {
+      "name": "C",
+      "bytes": 181
+    }
+  ],
+  "repositories": [
+    {
+      "name": "ShivaDevisetty",
+      "description": "GitHub profile README and animated DevOps contribution artwork",
+      "url": "https://github.com/ShivaDevisetty/ShivaDevisetty",
+      "isFork": false,
+      "primaryLanguage": null,
+      "stars": 0,
+      "updatedAt": "2026-12-22T04:20:09Z",
+      "topics": []
+    },
+    {
+      "name": "Portfolio-",
+      "description": null,
+      "url": "https://github.com/ShivaDevisetty/Portfolio-",
+      "isFork": false,
+      "primaryLanguage": null,
+      "stars": 0,
+      "updatedAt": "2026-12-22T04:09:08Z",
+      "topics": []
+    },
+    {
+      "name": "sarvix-core-app",
+      "description": null,
+      "url": "https://github.com/ShivaDevisetty/sarvix-core-app",
+      "isFork": false,
+      "primaryLanguage": "TypeScript",
+      "stars": 0,
+      "updatedAt": "2026-12-13T15:12:47Z",
+      "topics": []
+    },
+    {
+      "name": "test",
+      "description": null,
+      "url": "https://github.com/ShivaDevisetty/test",
+      "isFork": false,
+      "primaryLanguage": null,
+      "stars": 0,
+      "updatedAt": "2026-12-12T03:50:57Z",
+      "topics": []
+    },
+    {
+      "name": "creative-lab",
+      "description": "Visual and multimedia creation",
+      "url": "https://github.com/ShivaDevisetty/creative-lab",
+      "isFork": false,
+      "primaryLanguage": "Python",
+      "stars": 0,
+      "updatedAt": "2026-12-11T16:01:33Z",
+      "topics": []
+    },
+    {
+      "name": "sarvam-maya-core",
+      "description": "sarvam-maya-core: My Universe!, My rules. A private personal dashboard (calendar, to-dos, notes, fitness, spending, net worth, contacts, travel, files, IDs) on Vercel, Neon and Google Drive.",
+      "url": "https://github.com/ShivaDevisetty/sarvam-maya-core",
+      "isFork": false,
+      "primaryLanguage": "TypeScript",
+      "stars": 0,
+      "updatedAt": "2026-12-09T01:56:40Z",
+      "topics": []
+    },
+    {
+      "name": "sarvix-voice-bridge",
+      "description": null,
+      "url": "https://github.com/ShivaDevisetty/sarvix-voice-bridge",
+      "isFork": false,
+      "primaryLanguage": "TypeScript",
+      "stars": 0,
+      "updatedAt": "2026-11-21T23:41:35Z",
+      "topics": []
+    },
+    {
+      "name": "sarvix-app",
+      "description": "Your whole world, one tap away.",
+      "url": "https://github.com/ShivaDevisetty/sarvix-app",
+      "isFork": false,
+      "primaryLanguage": null,
+      "stars": 0,
+      "updatedAt": "2026-11-06T20:20:47Z",
+      "topics": []
+    },
+    {
+      "name": "origincheck",
+      "description": "Check your writing for plagiarism, grammar and AI text, fix it properly, and find the books and papers you need. One free app that runs on your laptop.",
+      "url": "https://github.com/ShivaDevisetty/origincheck",
+      "isFork": true,
+      "primaryLanguage": "TypeScript",
+      "stars": 0,
+      "updatedAt": "2026-10-22T23:22:41Z",
+      "topics": []
+    },
+    {
+      "name": "ai-website-cloner-template",
+      "description": "Clone any website with one command using AI coding agents",
+      "url": "https://github.com/ShivaDevisetty/ai-website-cloner-template",
+      "isFork": true,
+      "primaryLanguage": "TypeScript",
+      "stars": 0,
+      "updatedAt": "2026-10-21T19:01:17Z",
+      "topics": []
+    },
+    {
+      "name": "ivory-thread",
+      "description": null,
+      "url": "https://github.com/ShivaDevisetty/ivory-thread",
+      "isFork": false,
+      "primaryLanguage": "JavaScript",
+      "stars": 0,
+      "updatedAt": "2026-09-26T05:21:17Z",
+      "topics": []
+    },
+    {
+      "name": "my-fitness-app",
+      "description": null,
+      "url": "https://github.com/ShivaDevisetty/my-fitness-app",
+      "isFork": false,
+      "primaryLanguage": "HTML",
+      "stars": 0,
+      "updatedAt": "2026-06-23T21:14:53Z",
+      "topics": []
+    },
+    {
+      "name": "project-based-learning",
+      "description": "Curated list of project-based tutorials",
+      "url": "https://github.com/ShivaDevisetty/project-based-learning",
+      "isFork": true,
+      "primaryLanguage": null,
+      "stars": 1,
+      "updatedAt": "2026-05-27T22:26:21Z",
+      "topics": []
+    },
+    {
+      "name": "digital-landfill",
+      "description": null,
+      "url": "https://github.com/ShivaDevisetty/digital-landfill",
+      "isFork": true,
+      "primaryLanguage": null,
+      "stars": 1,
+      "updatedAt": "2026-05-27T22:26:16Z",
+      "topics": []
+    },
+    {
+      "name": "claude-code",
+      "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+      "url": "https://github.com/ShivaDevisetty/claude-code",
+      "isFork": true,
+      "primaryLanguage": "Shell",
+      "stars": 0,
+      "updatedAt": "2026-04-02T03:21:06Z",
+      "topics": []
+    },
+    {
+      "name": "Docker-Jenkins-Git-Setup",
+      "description": null,
+      "url": "https://github.com/ShivaDevisetty/Docker-Jenkins-Git-Setup",
+      "isFork": false,
+      "primaryLanguage": null,
+      "stars": 1,
+      "updatedAt": "2025-04-17T01:23:49Z",
+      "topics": []
+    },
+    {
+      "name": "ultimate-devops-project-demo",
+      "description": "This repository contains the OpenTelemetry Astronomy Shop, a microservice-based distributed system intended to illustrate the implementation of OpenTelemetry in a near real-world environment.",
+      "url": "https://github.com/ShivaDevisetty/ultimate-devops-project-demo",
+      "isFork": true,
+      "primaryLanguage": "TypeScript",
+      "stars": 1,
+      "updatedAt": "2025-04-16T02:46:35Z",
+      "topics": []
+    },
+    {
+      "name": "docker-spring-boot-java-web-service-example",
+      "description": "Tutorial for a docker container running a simple primitive web service built with Spring Boot",
+      "url": "https://github.com/ShivaDevisetty/docker-spring-boot-java-web-service-example",
+      "isFork": true,
+      "primaryLanguage": "Java",
+      "stars": 0,
+      "updatedAt": "2025-03-15T01:51:38Z",
+      "topics": []
+    },
+    {
+      "name": "Login-Page-Animation",
+      "description": null,
+      "url": "https://github.com/ShivaDevisetty/Login-Page-Animation",
+      "isFork": true,
+      "primaryLanguage": "JavaScript",
+      "stars": 0,
+      "updatedAt": "2025-01-12T18:27:51Z",
+      "topics": []
+    },
+    {
+      "name": "azure-devops-terraform",
+      "description": "Recipe to deploy Azure Infrastructure with Terraform via Azure DevOps",
+      "url": "https://github.com/ShivaDevisetty/azure-devops-terraform",
+      "isFork": true,
+      "primaryLanguage": "HCL",
+      "stars": 0,
+      "updatedAt": "2023-10-10T01:10:45Z",
+      "topics": []
+    },
+    {
+      "name": "Terraform_ADO",
+      "description": null,
+      "url": "https://github.com/ShivaDevisetty/Terraform_ADO",
+      "isFork": true,
+      "primaryLanguage": "HCL",
+      "stars": 0,
+      "updatedAt": "2023-10-07T21:23:43Z",
+      "topics": []
+    },
+    {
+      "name": "terraform-provider-azurerm",
+      "description": "Terraform provider for Azure Resource Manager",
+      "url": "https://github.com/ShivaDevisetty/terraform-provider-azurerm",
+      "isFork": true,
+      "primaryLanguage": "Go",
+      "stars": 0,
+      "updatedAt": "2023-09-29T15:55:27Z",
+      "topics": []
+    },
+    {
+      "name": "Azure-tf",
+      "description": "Azure Modules",
+      "url": "https://github.com/ShivaDevisetty/Azure-tf",
+      "isFork": true,
+      "primaryLanguage": "HCL",
+      "stars": 0,
+      "updatedAt": "2023-09-29T15:53:45Z",
+      "topics": []
+    },
+    {
+      "name": "Multi-Cloud",
+      "description": null,
+      "url": "https://github.com/ShivaDevisetty/Multi-Cloud",
+      "isFork": false,
+      "primaryLanguage": null,
+      "stars": 0,
+      "updatedAt": "2023-08-11T18:40:24Z",
+      "topics": []
+    },
+    {
+      "name": "customerbank",
+      "description": "xyz",
+      "url": "https://github.com/ShivaDevisetty/customerbank",
+      "isFork": true,
+      "primaryLanguage": "JavaScript",
+      "stars": 0,
+      "updatedAt": "2023-08-11T15:48:57Z",
+      "topics": []
+    },
+    {
+      "name": "dotnet",
+      "description": null,
+      "url": "https://github.com/ShivaDevisetty/dotnet",
+      "isFork": false,
+      "primaryLanguage": "TypeScript",
+      "stars": 0,
+      "updatedAt": "2023-08-03T03:50:31Z",
+      "topics": []
+    },
+    {
+      "name": "Scratch",
+      "description": "workspace",
+      "url": "https://github.com/ShivaDevisetty/Scratch",
+      "isFork": false,
+      "primaryLanguage": null,
+      "stars": 0,
+      "updatedAt": "2023-07-11T19:42:59Z",
+      "topics": []
+    },
+    {
+      "name": "demo-kubernetes-components",
+      "description": null,
+      "url": "https://github.com/ShivaDevisetty/demo-kubernetes-components",
+      "isFork": false,
+      "primaryLanguage": null,
+      "stars": 0,
+      "updatedAt": "2023-07-09T03:04:28Z",
+      "topics": []
+    },
+    {
+      "name": "dotnetdemo",
+      "description": "Push Docker Image to ACR / Run Trivy Scanning on acr image",
+      "url": "https://github.com/ShivaDevisetty/dotnetdemo",
+      "isFork": true,
+      "primaryLanguage": "TypeScript",
+      "stars": 0,
+      "updatedAt": "2023-07-08T18:50:24Z",
+      "topics": []
+    },
+    {
+      "name": "java-test-sonarqube",
+      "description": null,
+      "url": "https://github.com/ShivaDevisetty/java-test-sonarqube",
+      "isFork": false,
+      "primaryLanguage": "Java",
+      "stars": 0,
+      "updatedAt": "2023-07-07T15:52:52Z",
+      "topics": []
+    },
+    {
+      "name": "Dockerfile-sample",
+      "description": null,
+      "url": "https://github.com/ShivaDevisetty/Dockerfile-sample",
+      "isFork": false,
+      "primaryLanguage": "Dockerfile",
+      "stars": 0,
+      "updatedAt": "2023-07-06T21:45:41Z",
+      "topics": []
+    },
+    {
+      "name": "java-Azurewebapp-sample",
+      "description": "java-Azurewebapp-sample",
+      "url": "https://github.com/ShivaDevisetty/java-Azurewebapp-sample",
+      "isFork": false,
+      "primaryLanguage": "Java",
+      "stars": 0,
+      "updatedAt": "2023-07-04T20:41:49Z",
+      "topics": []
+    },
+    {
+      "name": "Terraform",
+      "description": "Beginner to Advanced",
+      "url": "https://github.com/ShivaDevisetty/Terraform",
+      "isFork": false,
+      "primaryLanguage": null,
+      "stars": 0,
+      "updatedAt": "2023-06-30T01:59:11Z",
+      "topics": []
+    },
+    {
+      "name": "java-test",
+      "description": "SonarQube analysis-feature/*",
+      "url": "https://github.com/ShivaDevisetty/java-test",
+      "isFork": true,
+      "primaryLanguage": "Java",
+      "stars": 1,
+      "updatedAt": "2023-06-30T00:45:01Z",
+      "topics": []
+    },
+    {
+      "name": "java-sample",
+      "description": "Sample Java Code to Build and push artifacts to S3 and deploy to lambda",
+      "url": "https://github.com/ShivaDevisetty/java-sample",
+      "isFork": false,
+      "primaryLanguage": "Java",
+      "stars": 0,
+      "updatedAt": "2023-06-30T00:00:03Z",
+      "topics": []
+    },
+    {
+      "name": "simpleCICDPIPELINE",
+      "description": null,
+      "url": "https://github.com/ShivaDevisetty/simpleCICDPIPELINE",
+      "isFork": false,
+      "primaryLanguage": "Java",
+      "stars": 0,
+      "updatedAt": "2023-06-29T13:24:05Z",
+      "topics": []
+    },
+    {
+      "name": "angular-ui-1",
+      "description": "Pipeline to deploy UI Application to S3 Bucket",
+      "url": "https://github.com/ShivaDevisetty/angular-ui-1",
+      "isFork": true,
+      "primaryLanguage": null,
+      "stars": 0,
+      "updatedAt": "2023-06-29T12:54:45Z",
+      "topics": []
+    },
+    {
+      "name": "Angular-UI",
+      "description": "Pipeline to deploy UI Application to S3 Bucket",
+      "url": "https://github.com/ShivaDevisetty/Angular-UI",
+      "isFork": false,
+      "primaryLanguage": "HTML",
+      "stars": 0,
+      "updatedAt": "2023-06-29T12:49:46Z",
+      "topics": []
+    },
+    {
+      "name": "Devops_Material",
+      "description": "Concepts & Basic Information",
+      "url": "https://github.com/ShivaDevisetty/Devops_Material",
+      "isFork": false,
+      "primaryLanguage": null,
+      "stars": 0,
+      "updatedAt": "2023-06-28T18:12:37Z",
+      "topics": []
+    },
+    {
+      "name": "aws-lambda-deploy",
+      "description": "Deploy AWS Lambda using Jenkins pipeline(Terraform)",
+      "url": "https://github.com/ShivaDevisetty/aws-lambda-deploy",
+      "isFork": true,
+      "primaryLanguage": "HCL",
+      "stars": 0,
+      "updatedAt": "2023-06-27T22:47:35Z",
+      "topics": []
+    },
+    {
+      "name": "java-springboot",
+      "description": null,
+      "url": "https://github.com/ShivaDevisetty/java-springboot",
+      "isFork": true,
+      "primaryLanguage": "Java",
+      "stars": 0,
+      "updatedAt": "2023-06-21T22:39:16Z",
+      "topics": []
+    },
+    {
+      "name": "Practice",
+      "description": null,
+      "url": "https://github.com/ShivaDevisetty/Practice",
+      "isFork": true,
+      "primaryLanguage": "HTML",
+      "stars": 0,
+      "updatedAt": "2023-06-16T06:04:54Z",
+      "topics": []
+    },
+    {
+      "name": "kubernetes",
+      "description": null,
+      "url": "https://github.com/ShivaDevisetty/kubernetes",
+      "isFork": true,
+      "primaryLanguage": null,
+      "stars": 0,
+      "updatedAt": "2023-06-15T18:19:15Z",
+      "topics": []
+    },
+    {
+      "name": "LambdastartstopInstance",
+      "description": null,
+      "url": "https://github.com/ShivaDevisetty/LambdastartstopInstance",
+      "isFork": true,
+      "primaryLanguage": "Python",
+      "stars": 0,
+      "updatedAt": "2023-06-14T16:52:45Z",
+      "topics": []
+    },
+    {
+      "name": "devops-directive-terraform-course",
+      "description": "Companion repo for complete Terraform course",
+      "url": "https://github.com/ShivaDevisetty/devops-directive-terraform-course",
+      "isFork": true,
+      "primaryLanguage": "HCL",
+      "stars": 0,
+      "updatedAt": "2023-06-10T22:13:02Z",
+      "topics": []
+    },
+    {
+      "name": "Shivagithub1308",
+      "description": "Config files for my GitHub profile.",
+      "url": "https://github.com/ShivaDevisetty/Shivagithub1308",
+      "isFork": false,
+      "primaryLanguage": null,
+      "stars": 1,
+      "updatedAt": "2023-05-29T15:13:39Z",
+      "topics": [
+        "config",
+        "github-config"
+      ]
+    },
+    {
+      "name": "maven-1",
+      "description": null,
+      "url": "https://github.com/ShivaDevisetty/maven-1",
+      "isFork": true,
+      "primaryLanguage": "Java",
+      "stars": 0,
+      "updatedAt": "2023-05-24T20:15:31Z",
+      "topics": []
+    },
+    {
+      "name": "jenkinspipelinedemo",
+      "description": null,
+      "url": "https://github.com/ShivaDevisetty/jenkinspipelinedemo",
+      "isFork": false,
+      "primaryLanguage": "Ruby",
+      "stars": 0,
+      "updatedAt": "2023-05-23T23:41:05Z",
+      "topics": []
+    },
+    {
+      "name": "aws-ec2-course",
+      "description": "20 Must know EC2 things and 10 must do EC2 labs for beginners. Full course available on youtube",
+      "url": "https://github.com/ShivaDevisetty/aws-ec2-course",
+      "isFork": true,
+      "primaryLanguage": null,
+      "stars": 0,
+      "updatedAt": "2022-07-07T20:29:35Z",
+      "topics": []
+    },
+    {
+      "name": "PetClinic",
+      "description": null,
+      "url": "https://github.com/ShivaDevisetty/PetClinic",
+      "isFork": true,
+      "primaryLanguage": "Java",
+      "stars": 0,
+      "updatedAt": "2021-07-27T08:08:10Z",
+      "topics": []
+    },
+    {
+      "name": "website",
+      "description": null,
+      "url": "https://github.com/ShivaDevisetty/website",
+      "isFork": true,
+      "primaryLanguage": "Shell",
+      "stars": 0,
+      "updatedAt": "2021-07-27T08:07:50Z",
+      "topics": []
+    },
+    {
+      "name": "hello-world",
+      "description": null,
+      "url": "https://github.com/ShivaDevisetty/hello-world",
+      "isFork": true,
+      "primaryLanguage": "Java",
+      "stars": 1,
+      "updatedAt": "2021-07-15T08:09:57Z",
+      "topics": []
+    },
+    {
+      "name": "Simple-DevOps-Project",
+      "description": null,
+      "url": "https://github.com/ShivaDevisetty/Simple-DevOps-Project",
+      "isFork": true,
+      "primaryLanguage": "Dockerfile",
+      "stars": 0,
+      "updatedAt": "2021-05-26T06:56:43Z",
+      "topics": []
+    },
+    {
+      "name": "maven",
+      "description": null,
+      "url": "https://github.com/ShivaDevisetty/maven",
+      "isFork": false,
+      "primaryLanguage": "Java",
+      "stars": 0,
+      "updatedAt": "2021-05-23T07:18:25Z",
+      "topics": []
+    }
+  ],
+  "featuredProjects": [
+    {
+      "name": "sarvam-maya-core",
+      "displayName": "SARVIX CORE",
+      "description": "sarvam-maya-core: My Universe!, My rules. A private personal dashboard (calendar, to-dos, notes, fitness, spending, net worth, contacts, travel, files, IDs) on Vercel, Neon and Google Drive.",
+      "url": "https://github.com/ShivaDevisetty/sarvam-maya-core",
+      "primaryLanguage": "TypeScript",
+      "stars": 0,
+      "topics": [],
+      "isFourthProject": false
+    },
+    {
+      "name": "creative-lab",
+      "displayName": "Creative Lab",
+      "description": "Visual and multimedia creation",
+      "url": "https://github.com/ShivaDevisetty/creative-lab",
+      "primaryLanguage": "Python",
+      "stars": 0,
+      "topics": [],
+      "isFourthProject": false
+    },
+    {
+      "name": "Portfolio-",
+      "displayName": "Portfolio",
+      "description": null,
+      "url": "https://github.com/ShivaDevisetty/Portfolio-",
+      "primaryLanguage": null,
+      "stars": 0,
+      "topics": [],
+      "isFourthProject": false
+    },
+    {
+      "name": "sarvix-app",
+      "displayName": "sarvix-app",
+      "description": "Your whole world, one tap away.",
+      "url": "https://github.com/ShivaDevisetty/sarvix-app",
+      "primaryLanguage": null,
+      "stars": 0,
+      "topics": [],
+      "isFourthProject": true
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "identity": {
+    "username": "ShivaDevisetty",
+    "displayName": "SHIVA",
+    "role": "Cloud & DevOps Engineer",
+    "location": "",
+    "focus": [
+      "Cloud Architecture",
+      "Infrastructure as Code",
+      "Kubernetes",
+      "CI/CD",
+      "DevSecOps",
+      "Automation"
+    ],
+    "about": [
+      {
+        "date": "",
+        "message": "Building SARVIX CORE",
+        "description": "Building SARVIX CORE."
+      },
+      {
+        "date": "",
+        "message": "Developing Creative Lab",
+        "description": "Developing Creative Lab."
+      },
+      {
+        "date": "",
+        "message": "Cloud, DevOps & DevSecOps engineering",
+        "description": "Working across cloud, DevOps and DevSecOps engineering."
+      },
+      {
+        "date": "",
+        "message": "Continuous learning & infrastructure automation",
+        "description": "Learning continuously and automating infrastructure."
+      }
+    ]
+  },
+  "contact": {
+    "email": "",
+    "social": {
+      "github": "https://github.com/ShivaDevisetty",
+      "linkedin": "",
+      "instagram": ""
+    }
+  },
+  "technologyStack": [
+    { "name": "AWS", "mark": "AWS" },
+    { "name": "Microsoft Azure", "mark": "AZ" },
+    { "name": "Google Cloud", "icon": "siGooglecloud" },
+    { "name": "Kubernetes", "icon": "siKubernetes" },
+    { "name": "Docker", "icon": "siDocker" },
+    { "name": "Terraform", "icon": "siTerraform" },
+    { "name": "GitHub Actions", "icon": "siGithubactions" },
+    { "name": "Harness", "mark": "H" },
+    { "name": "Jenkins", "icon": "siJenkins" },
+    { "name": "SonarQube", "icon": "siSonarqubeserver" },
+    { "name": "Semgrep", "mark": "SG" },
+    { "name": "Trivy", "icon": "siTrivy" },
+    { "name": "OWASP ZAP", "mark": "ZAP" },
+    { "name": "Python", "icon": "siPython" },
+    { "name": "Linux", "icon": "siLinux" },
+    { "name": "Git", "icon": "siGit" }
+  ],
+  "featuredProjects": [
+    {
+      "repository": "sarvam-maya-core",
+      "displayName": "SARVIX CORE",
+      "url": "https://github.com/ShivaDevisetty/sarvam-maya-core"
+    },
+    {
+      "repository": "creative-lab",
+      "displayName": "Creative Lab",
+      "url": "https://github.com/ShivaDevisetty/creative-lab"
+    },
+    {
+      "repository": "Portfolio-",
+      "displayName": "Portfolio",
+      "url": "https://github.com/ShivaDevisetty/Portfolio-"
+    }
+  ],
+  "colors": {
+    "light": {
+      "background": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+      "portrait": ["#9A0B10", "#E1141A", "#F08A80", "#F7C6BF", "#F1E2DD"]
+    },
+    "dark": {
+      "background": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+      "portrait": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  },
+  "animation": {
+    "durationSeconds": 12,
+    "buildSeconds": 1.5,
+    "holdSeconds": 8.5,
+    "clearSeconds": 2,
+    "easing": "ease-in-out",
+    "seed": 1308
+  },
+  "typography": {
+    "fontPath": "/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf",
+    "previewCharacters": "SHIVACloud DevOps Engineer0123456789+-./:"
+  },
+  "data": {
+    "timezone": "UTC",
+    "contributionWindowDays": 365
+  }
+}

@@ -1,0 +1,89 @@
+<svg id="profile-dark-about-git-activity-timeline" class="profile-card" xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="profile-dark-about-git-activity-timeline-title profile-dark-about-git-activity-timeline-description">
+  <title id="profile-dark-about-git-activity-timeline-title">About — Git activity timeline</title>
+  <desc id="profile-dark-about-git-activity-timeline-description">A Git-log-inspired branch timeline for the configured current engineering projects and focus areas.</desc>
+  <style>
+    svg#profile-dark-about-git-activity-timeline.profile-card {
+      color-scheme: dark;
+      --bg: #140A0B;
+      --fg: #FBF3EC;
+      --muted: #A98F8B;
+      --border: #2E1A1C;
+      --sq0: #24100F;
+      --sq1: #5A0D12;
+      --sq2: #9A1218;
+      --sq3: #E1141A;
+      --sq4: #FF5A5E;
+    }
+    text { font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: var(--fg); }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .muted { fill: var(--muted); }
+    .canvas { fill: var(--bg); }
+    .panel { fill: var(--bg); stroke: var(--border); stroke-width: 1.5; }
+    .square-fill-0 { fill: var(--sq0); }
+    .square-fill-1 { fill: var(--sq1); }
+    .square-fill-2 { fill: var(--sq2); }
+    .square-fill-3 { fill: var(--sq3); }
+    .square-fill-4 { fill: var(--sq4); }
+    .accent { fill: var(--sq3); }
+    .accent-stroke { stroke: var(--sq3); }
+
+    .square, .portrait-pixel, .logo-pixel {
+      opacity: 0;
+      animation-name: square-cycle;
+      animation-duration: 12s;
+      animation-timing-function: ease-in-out;
+      animation-iteration-count: infinite;
+      animation-fill-mode: both;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+    @keyframes square-cycle {
+      0% { opacity: 0; transform: scale(.72); }
+      12.500% { opacity: 1; transform: scale(1); }
+      83.333% { opacity: 1; transform: scale(1); }
+      100% { opacity: 0; transform: scale(.72); }
+    }
+    .cycle-path {
+      stroke-dasharray: 1;
+      stroke-dashoffset: 1;
+      animation: path-cycle 12s ease-in-out infinite;
+    }
+    @keyframes path-cycle {
+      0%, 8% { stroke-dashoffset: 1; }
+      12.500%, 83.333% { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .square, .portrait-pixel, .logo-pixel {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+      .cycle-path { animation: none !important; stroke-dashoffset: 0 !important; }
+    }
+  </style>
+  <rect class="canvas" width="1200" height="340" rx="18"/>
+<text x="42" y="42" class="mono muted" font-size="13">profile.log · current focus</text>
+<path class="cycle-path accent-stroke" d="M56 76 V274" fill="none" stroke-width="3" pathLength="1"/>
+<g aria-label="Building SARVIX CORE">
+      <rect class="square square-fill-0" x="48" y="68" width="6" height="6" rx="1.2" style="animation-delay:0.300s"/><rect class="square square-fill-1" x="56" y="68" width="6" height="6" rx="1.2" style="animation-delay:0.000s"/><rect class="square square-fill-2" x="48" y="76" width="6" height="6" rx="1.2" style="animation-delay:0.100s"/><rect class="square square-fill-3" x="56" y="76" width="6" height="6" rx="1.2" style="animation-delay:0.200s"/>
+
+      <text x="93" y="80" font-size="18" font-weight="700">Building SARVIX CORE</text>
+      <text x="93" y="103" class="muted" font-size="14">Building SARVIX CORE.</text>
+    </g><g aria-label="Developing Creative Lab">
+      <rect class="square square-fill-1" x="48" y="134" width="6" height="6" rx="1.2" style="animation-delay:1.500s"/><rect class="square square-fill-2" x="56" y="134" width="6" height="6" rx="1.2" style="animation-delay:0.100s"/><rect class="square square-fill-3" x="48" y="142" width="6" height="6" rx="1.2" style="animation-delay:1.500s"/><rect class="square square-fill-4" x="56" y="142" width="6" height="6" rx="1.2" style="animation-delay:0.600s"/>
+
+      <text x="93" y="146" font-size="18" font-weight="700">Developing Creative Lab</text>
+      <text x="93" y="169" class="muted" font-size="14">Developing Creative Lab.</text>
+    </g><g aria-label="Cloud, DevOps &amp; DevSecOps engineering">
+      <rect class="square square-fill-2" x="48" y="200" width="6" height="6" rx="1.2" style="animation-delay:0.700s"/><rect class="square square-fill-3" x="56" y="200" width="6" height="6" rx="1.2" style="animation-delay:1.400s"/><rect class="square square-fill-4" x="48" y="208" width="6" height="6" rx="1.2" style="animation-delay:0.000s"/><rect class="square square-fill-0" x="56" y="208" width="6" height="6" rx="1.2" style="animation-delay:0.400s"/>
+
+      <text x="93" y="212" font-size="18" font-weight="700">Cloud, DevOps &amp; DevSecOps engineering</text>
+      <text x="93" y="235" class="muted" font-size="14">Working across cloud, DevOps and DevSecOps engineering.</text>
+    </g><g aria-label="Continuous learning &amp; infrastructure automation">
+      <rect class="square square-fill-3" x="48" y="266" width="6" height="6" rx="1.2" style="animation-delay:1.500s"/><rect class="square square-fill-4" x="56" y="266" width="6" height="6" rx="1.2" style="animation-delay:0.800s"/><rect class="square square-fill-0" x="48" y="274" width="6" height="6" rx="1.2" style="animation-delay:1.500s"/><rect class="square square-fill-1" x="56" y="274" width="6" height="6" rx="1.2" style="animation-delay:0.200s"/>
+
+      <text x="93" y="278" font-size="18" font-weight="700">Continuous learning &amp; infrastructure automation</text>
+      <text x="93" y="301" class="muted" font-size="14">Learning continuously and automating infrastructure.</text>
+    </g>
+</svg>

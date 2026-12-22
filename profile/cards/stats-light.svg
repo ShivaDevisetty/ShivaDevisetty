@@ -1,0 +1,99 @@
+<svg id="profile-light-github-statistics" class="profile-card" xmlns="http://www.w3.org/2000/svg" width="1200" height="344" viewBox="0 0 1200 344" role="img" aria-labelledby="profile-light-github-statistics-title profile-light-github-statistics-description">
+  <title id="profile-light-github-statistics-title">GitHub statistics</title>
+  <desc id="profile-light-github-statistics-description">Live GitHub counts for commit, pull request and issue contributions in the rolling 365-day window, plus public repository stars and repository count. Towers are logarithmically scaled; printed counts are exact.</desc>
+  <style>
+    svg#profile-light-github-statistics.profile-card {
+      color-scheme: light;
+      --bg: #FBF3EC;
+      --fg: #1E0B0C;
+      --muted: #7A5E5A;
+      --border: #EAD3CC;
+      --sq0: #F1E2DD;
+      --sq1: #F7C6BF;
+      --sq2: #F08A80;
+      --sq3: #E1141A;
+      --sq4: #9A0B10;
+    }
+    text { font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: var(--fg); }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .muted { fill: var(--muted); }
+    .canvas { fill: var(--bg); }
+    .panel { fill: var(--bg); stroke: var(--border); stroke-width: 1.5; }
+    .square-fill-0 { fill: var(--sq0); }
+    .square-fill-1 { fill: var(--sq1); }
+    .square-fill-2 { fill: var(--sq2); }
+    .square-fill-3 { fill: var(--sq3); }
+    .square-fill-4 { fill: var(--sq4); }
+    .accent { fill: var(--sq3); }
+    .accent-stroke { stroke: var(--sq3); }
+
+    .square, .portrait-pixel, .logo-pixel {
+      opacity: 0;
+      animation-name: square-cycle;
+      animation-duration: 12s;
+      animation-timing-function: ease-in-out;
+      animation-iteration-count: infinite;
+      animation-fill-mode: both;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+    @keyframes square-cycle {
+      0% { opacity: 0; transform: scale(.72); }
+      12.500% { opacity: 1; transform: scale(1); }
+      83.333% { opacity: 1; transform: scale(1); }
+      100% { opacity: 0; transform: scale(.72); }
+    }
+    .cycle-path {
+      stroke-dasharray: 1;
+      stroke-dashoffset: 1;
+      animation: path-cycle 12s ease-in-out infinite;
+    }
+    @keyframes path-cycle {
+      0%, 8% { stroke-dashoffset: 1; }
+      12.500%, 83.333% { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .square, .portrait-pixel, .logo-pixel {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+      .cycle-path { animation: none !important; stroke-dashoffset: 0 !important; }
+    }
+  </style>
+  <rect class="canvas" width="1200" height="344" rx="18"/>
+<text x="24" y="27" class="mono muted" font-size="12">LIVE PUBLIC ACCOUNT DATA · 2026-12-22</text>
+<g>
+      <rect class="panel" x="18" y="42" width="220" height="266" rx="14"/>
+      <text x="36" y="76" class="mono muted" font-size="12">COMMITS</text>
+      <text x="36" y="119" font-size="30" font-weight="700">818</text>
+      <text x="36" y="145" class="muted" font-size="11">365-day contributions</text>
+      <rect class="square square-fill-0" x="92" y="290" width="10" height="10" rx="2" style="animation-delay:1.048s"/><rect class="square square-fill-1" x="106" y="290" width="10" height="10" rx="2" style="animation-delay:0.784s"/><rect class="square square-fill-2" x="120" y="290" width="10" height="10" rx="2" style="animation-delay:0.068s"/><rect class="square square-fill-3" x="134" y="290" width="10" height="10" rx="2" style="animation-delay:0.497s"/><rect class="square square-fill-1" x="92" y="276" width="10" height="10" rx="2" style="animation-delay:0.415s"/><rect class="square square-fill-2" x="106" y="276" width="10" height="10" rx="2" style="animation-delay:0.369s"/><rect class="square square-fill-3" x="120" y="276" width="10" height="10" rx="2" style="animation-delay:0.656s"/><rect class="square square-fill-4" x="134" y="276" width="10" height="10" rx="2" style="animation-delay:0.889s"/><rect class="square square-fill-2" x="92" y="262" width="10" height="10" rx="2" style="animation-delay:1.198s"/><rect class="square square-fill-3" x="106" y="262" width="10" height="10" rx="2" style="animation-delay:0.588s"/><rect class="square square-fill-4" x="120" y="262" width="10" height="10" rx="2" style="animation-delay:0.241s"/><rect class="square square-fill-0" x="134" y="262" width="10" height="10" rx="2" style="animation-delay:1.236s"/><rect class="square square-fill-3" x="92" y="248" width="10" height="10" rx="2" style="animation-delay:1.440s"/><rect class="square square-fill-4" x="106" y="248" width="10" height="10" rx="2" style="animation-delay:0.965s"/><rect class="square square-fill-0" x="120" y="248" width="10" height="10" rx="2" style="animation-delay:0.294s"/><rect class="square square-fill-1" x="134" y="248" width="10" height="10" rx="2" style="animation-delay:0.497s"/><rect class="square square-fill-4" x="92" y="234" width="10" height="10" rx="2" style="animation-delay:0.181s"/><rect class="square square-fill-0" x="106" y="234" width="10" height="10" rx="2" style="animation-delay:0.196s"/><rect class="square square-fill-1" x="120" y="234" width="10" height="10" rx="2" style="animation-delay:0.068s"/><rect class="square square-fill-2" x="134" y="234" width="10" height="10" rx="2" style="animation-delay:0.008s"/><rect class="square square-fill-0" x="92" y="220" width="10" height="10" rx="2" style="animation-delay:0.098s"/><rect class="square square-fill-1" x="106" y="220" width="10" height="10" rx="2" style="animation-delay:1.229s"/><rect class="square square-fill-2" x="120" y="220" width="10" height="10" rx="2" style="animation-delay:0.520s"/><rect class="square square-fill-3" x="134" y="220" width="10" height="10" rx="2" style="animation-delay:1.229s"/><rect class="square square-fill-1" x="92" y="206" width="10" height="10" rx="2" style="animation-delay:0.347s"/><rect class="square square-fill-2" x="106" y="206" width="10" height="10" rx="2" style="animation-delay:1.432s"/><rect class="square square-fill-3" x="120" y="206" width="10" height="10" rx="2" style="animation-delay:0.166s"/><rect class="square square-fill-4" x="134" y="206" width="10" height="10" rx="2" style="animation-delay:1.161s"/><rect class="square square-fill-2" x="92" y="192" width="10" height="10" rx="2" style="animation-delay:1.063s"/><rect class="square square-fill-3" x="106" y="192" width="10" height="10" rx="2" style="animation-delay:0.332s"/><rect class="square square-fill-4" x="120" y="192" width="10" height="10" rx="2" style="animation-delay:1.387s"/><rect class="square square-fill-0" x="134" y="192" width="10" height="10" rx="2" style="animation-delay:0.128s"/><rect class="square square-fill-3" x="92" y="178" width="10" height="10" rx="2" style="animation-delay:1.003s"/><rect class="square square-fill-4" x="106" y="178" width="10" height="10" rx="2" style="animation-delay:0.347s"/><rect class="square square-fill-0" x="120" y="178" width="10" height="10" rx="2" style="animation-delay:1.138s"/><rect class="square square-fill-1" x="134" y="178" width="10" height="10" rx="2" style="animation-delay:0.535s"/><rect class="square square-fill-4" x="92" y="164" width="10" height="10" rx="2" style="animation-delay:0.324s"/><rect class="square square-fill-0" x="106" y="164" width="10" height="10" rx="2" style="animation-delay:0.905s"/><rect class="square square-fill-1" x="120" y="164" width="10" height="10" rx="2" style="animation-delay:1.206s"/><rect class="square square-fill-2" x="134" y="164" width="10" height="10" rx="2" style="animation-delay:0.844s"/>
+    </g><g>
+      <rect class="panel" x="254" y="42" width="220" height="266" rx="14"/>
+      <text x="272" y="76" class="mono muted" font-size="12">PULL REQUESTS</text>
+      <text x="272" y="119" font-size="30" font-weight="700">0</text>
+      <text x="272" y="145" class="muted" font-size="11">365-day contributions</text>
+
+    </g><g>
+      <rect class="panel" x="490" y="42" width="220" height="266" rx="14"/>
+      <text x="508" y="76" class="mono muted" font-size="12">ISSUES</text>
+      <text x="508" y="119" font-size="30" font-weight="700">0</text>
+      <text x="508" y="145" class="muted" font-size="11">365-day contributions</text>
+
+    </g><g>
+      <rect class="panel" x="726" y="42" width="220" height="266" rx="14"/>
+      <text x="744" y="76" class="mono muted" font-size="12">STARS</text>
+      <text x="744" y="119" font-size="30" font-weight="700">7</text>
+      <text x="744" y="145" class="muted" font-size="11">stars across public repos</text>
+      <rect class="square square-fill-3" x="800" y="290" width="10" height="10" rx="2" style="animation-delay:1.040s"/><rect class="square square-fill-4" x="814" y="290" width="10" height="10" rx="2" style="animation-delay:0.633s"/><rect class="square square-fill-0" x="828" y="290" width="10" height="10" rx="2" style="animation-delay:0.905s"/><rect class="square square-fill-1" x="842" y="290" width="10" height="10" rx="2" style="animation-delay:1.410s"/><rect class="square square-fill-4" x="800" y="276" width="10" height="10" rx="2" style="animation-delay:1.281s"/><rect class="square square-fill-0" x="814" y="276" width="10" height="10" rx="2" style="animation-delay:0.965s"/><rect class="square square-fill-1" x="828" y="276" width="10" height="10" rx="2" style="animation-delay:1.183s"/><rect class="square square-fill-2" x="842" y="276" width="10" height="10" rx="2" style="animation-delay:0.761s"/><rect class="square square-fill-0" x="800" y="262" width="10" height="10" rx="2" style="animation-delay:0.015s"/><rect class="square square-fill-1" x="814" y="262" width="10" height="10" rx="2" style="animation-delay:1.387s"/><rect class="square square-fill-2" x="828" y="262" width="10" height="10" rx="2" style="animation-delay:0.822s"/><rect class="square square-fill-3" x="842" y="262" width="10" height="10" rx="2" style="animation-delay:1.236s"/>
+    </g><g>
+      <rect class="panel" x="962" y="42" width="220" height="266" rx="14"/>
+      <text x="980" y="76" class="mono muted" font-size="12">PUBLIC REPOSITORIES</text>
+      <text x="980" y="119" font-size="30" font-weight="700">54</text>
+      <text x="980" y="145" class="muted" font-size="11">owned public repositories</text>
+      <rect class="square square-fill-4" x="1036" y="290" width="10" height="10" rx="2" style="animation-delay:0.490s"/><rect class="square square-fill-0" x="1050" y="290" width="10" height="10" rx="2" style="animation-delay:1.251s"/><rect class="square square-fill-1" x="1064" y="290" width="10" height="10" rx="2" style="animation-delay:0.912s"/><rect class="square square-fill-2" x="1078" y="290" width="10" height="10" rx="2" style="animation-delay:1.198s"/><rect class="square square-fill-0" x="1036" y="276" width="10" height="10" rx="2" style="animation-delay:0.746s"/><rect class="square square-fill-1" x="1050" y="276" width="10" height="10" rx="2" style="animation-delay:1.492s"/><rect class="square square-fill-2" x="1064" y="276" width="10" height="10" rx="2" style="animation-delay:1.101s"/><rect class="square square-fill-3" x="1078" y="276" width="10" height="10" rx="2" style="animation-delay:0.573s"/><rect class="square square-fill-1" x="1036" y="262" width="10" height="10" rx="2" style="animation-delay:1.440s"/><rect class="square square-fill-2" x="1050" y="262" width="10" height="10" rx="2" style="animation-delay:0.015s"/><rect class="square square-fill-3" x="1064" y="262" width="10" height="10" rx="2" style="animation-delay:0.852s"/><rect class="square square-fill-4" x="1078" y="262" width="10" height="10" rx="2" style="animation-delay:1.334s"/><rect class="square square-fill-2" x="1036" y="248" width="10" height="10" rx="2" style="animation-delay:0.595s"/><rect class="square square-fill-3" x="1050" y="248" width="10" height="10" rx="2" style="animation-delay:1.093s"/><rect class="square square-fill-4" x="1064" y="248" width="10" height="10" rx="2" style="animation-delay:0.678s"/><rect class="square square-fill-0" x="1078" y="248" width="10" height="10" rx="2" style="animation-delay:0.746s"/><rect class="square square-fill-3" x="1036" y="234" width="10" height="10" rx="2" style="animation-delay:0.286s"/><rect class="square square-fill-4" x="1050" y="234" width="10" height="10" rx="2" style="animation-delay:0.633s"/><rect class="square square-fill-0" x="1064" y="234" width="10" height="10" rx="2" style="animation-delay:0.927s"/><rect class="square square-fill-1" x="1078" y="234" width="10" height="10" rx="2" style="animation-delay:0.874s"/><rect class="square square-fill-4" x="1036" y="220" width="10" height="10" rx="2" style="animation-delay:1.319s"/><rect class="square square-fill-0" x="1050" y="220" width="10" height="10" rx="2" style="animation-delay:0.008s"/><rect class="square square-fill-1" x="1064" y="220" width="10" height="10" rx="2" style="animation-delay:0.023s"/><rect class="square square-fill-2" x="1078" y="220" width="10" height="10" rx="2" style="animation-delay:1.025s"/>
+    </g>
+<text x="24" y="332" class="muted" font-size="11">Exact counts are labeled; square tower height is logarithmically normalized for readability.</text>
+</svg>

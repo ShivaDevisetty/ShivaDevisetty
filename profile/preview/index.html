@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23e1141a'/%3E%3C/svg%3E">
+    <title>Shiva Devisetty — GitHub profile preview</title>
+    <style>
+      :root { font: 16px/1.5 system-ui, sans-serif; color: #1e0b0c; background: #fbf3ec; color-scheme: light; }
+      * { box-sizing: border-box; }
+      @font-face { font-family: ProfileMono; src: url("/profile/preview/generated/profile-mono.woff2") format("woff2"); font-display: swap; }
+      body { margin: 0; padding: 24px; }
+      main { max-width: 1012px; margin: auto; }
+      h1 { margin: 0 0 8px; font-size: 1.25rem; }
+      p { margin: 0 0 16px; }
+      .controls { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-bottom: 20px; }
+      button, label { font: inherit; }
+      button { padding: 7px 12px; border: 1px solid #bca6a0; border-radius: 8px; background: #fff; color: #1e0b0c; cursor: pointer; }
+      .theme-group { margin: 22px 0; padding: 18px; border: 1px solid #ead3cc; border-radius: 14px; background: #fbf3ec; }
+      .theme-group[data-theme="dark"] { color-scheme: dark; color: #fbf3ec; background: #140a0b; border-color: #2e1a1c; }
+      .card { margin: 16px 0; }
+      .card h3 { margin: 0 0 8px; font-size: 1rem; }
+      .svg-slot { width: 100%; line-height: 0; }
+      .svg-slot svg { display: block; width: 100%; height: auto; }
+      #preview .mono { font-family: ProfileMono, ui-monospace, monospace; }
+      #preview[data-motion="reduce"] .square,
+      #preview[data-motion="reduce"] .portrait-pixel,
+      #preview[data-motion="reduce"] .logo-pixel {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+      #preview[data-motion="reduce"] .cycle-path { stroke-dashoffset: 0 !important; }
+      .error { color: #b42318; }
+      @media (max-width: 560px) { body { padding: 12px; } .theme-group { padding: 10px; } }
+    </style>
+  </head>
+  <body>
+    <main id="preview" data-theme="light" data-motion="full">
+      <h1>GitHub profile — local preview</h1>
+      <p>Self-hosted SVG cards using the generated GitHub API data. This page does not publish or push files.</p>
+      <div class="controls" aria-label="Preview controls">
+        <button type="button" data-theme-button="light">Light theme</button>
+        <button type="button" data-theme-button="dark">Dark theme</button>
+        <label><input id="reduced-motion" type="checkbox"> Preview reduced motion</label>
+      </div>
+      <section class="theme-group" data-theme="light" aria-label="Light theme profile preview">
+        <h2>Light theme</h2>
+        <div id="light-cards"></div>
+      </section>
+      <section class="theme-group" data-theme="dark" aria-label="Dark theme profile preview">
+        <h2>Dark theme</h2>
+        <div id="dark-cards"></div>
+      </section>
+      <noscript>This local preview needs JavaScript to load the SVG files.</noscript>
+    </main>
+    <script type="module">
+      const cardNames = [
+        ["header", "Animated header"],
+        ["about", "About and activity timeline"],
+        ["stack", "Technology stack"],
+        ["stats", "GitHub statistics"],
+        ["languages", "Programming languages"],
+        ["streak", "Contribution streak"],
+        ["projects", "Featured projects"],
+        ["links", "Social links"],
+        ["footer", "Animated footer"],
+      ];
+
+      async function loadCards(theme) {
+        const container = document.getElementById(`${theme}-cards`);
+        for (const [name, label] of cardNames) {
+          const figure = document.createElement("figure");
+          figure.className = "card";
+          const heading = document.createElement("h3");
+          heading.textContent = label;
+          const slot = document.createElement("div");
+          slot.className = "svg-slot";
+          const source = `/profile/cards/${name}-${theme}.svg`;
+          const response = await fetch(source);
+          if (!response.ok) throw new Error(`Could not load ${source} (${response.status}).`);
+          slot.innerHTML = await response.text();
+          figure.append(heading, slot);
+          container.append(figure);
+        }
+      }
+
+      document.querySelectorAll("[data-theme-button]").forEach((button) => {
+        button.addEventListener("click", () => {
+          document.getElementById("preview").dataset.theme = button.dataset.themeButton;
+          document.querySelector(`.theme-group[data-theme="${button.dataset.themeButton}"]`)
+            .scrollIntoView({
+              behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+              block: "start",
+            });
+        });
+      });
+      document.getElementById("reduced-motion").addEventListener("change", (event) => {
+        document.getElementById("preview").dataset.motion = event.target.checked ? "reduce" : "full";
+      });
+      await Promise.all([loadCards("light"), loadCards("dark")]);
+    </script>
+  </body>
+</html>
