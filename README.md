@@ -49,9 +49,9 @@ The pinned Simple Icons package supplies official logos where available; configu
 </table>
 
 <!-- PROFILE_METRICS_START -->
-<p><strong>365-day GitHub contributions:</strong> 818 commits · 0 pull-request contributions · 0 issue contributions · 832 total calendar contributions.</p>
+<p><strong>365-day GitHub contributions:</strong> 819 commits · 0 pull-request contributions · 0 issue contributions · 833 total calendar contributions.</p>
 <p><strong>Across owned public repositories:</strong> 7 stars · 54 public repositories.</p>
-<p><strong>Language bytes:</strong> Go 76% (40.9M bytes) · TypeScript 14% (7.6M bytes) · Dart 4% (2.1M bytes) · Python 3% (1.5M bytes) · JavaScript 2% (1.1M bytes) · CSS 1% (223.5K bytes). Data fetched 2026-12-22.</p>
+<p><strong>Language bytes:</strong> Go 75% (40.9M bytes) · TypeScript 14% (7.6M bytes) · Dart 4% (2.1M bytes) · Python 3% (1.5M bytes) · JavaScript 2% (1.2M bytes) · CSS 1% (223.5K bytes) · Java 1% (195K bytes). Data fetched 2026-12-22.</p>
 <!-- PROFILE_METRICS_END -->
 
 ## Contribution streak
@@ -62,7 +62,7 @@ The pinned Simple Icons package supplies official logos where available; configu
 </picture>
 
 <!-- PROFILE_STREAK_START -->
-<p><strong>Total contributions:</strong> 832 · <strong>Current streak:</strong> 1 day (2026-12-21 through 2026-12-21 UTC) · <strong>Longest streak:</strong> 10 days (2026-11-13 through 2026-11-22 UTC).</p>
+<p><strong>Total contributions:</strong> 833 · <strong>Current streak:</strong> 2 days (2026-12-21 through 2026-12-22 UTC) · <strong>Longest streak:</strong> 10 days (2026-11-13 through 2026-11-22 UTC).</p>
 <!-- PROFILE_STREAK_END -->
 
 Contribution dates and streaks are interpreted in **UTC**. A current streak includes today when active; otherwise it counts backward from yesterday. The longest streak uses consecutive UTC calendar dates with one or more contributions.
