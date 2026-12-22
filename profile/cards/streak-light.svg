@@ -1,6 +1,6 @@
 <svg id="profile-light-contribution-calendar-and-streaks" class="profile-card" xmlns="http://www.w3.org/2000/svg" width="1200" height="334" viewBox="0 0 1200 334" role="img" aria-labelledby="profile-light-contribution-calendar-and-streaks-title profile-light-contribution-calendar-and-streaks-description">
   <title id="profile-light-contribution-calendar-and-streaks-title">Contribution calendar and streaks</title>
-  <desc id="profile-light-contribution-calendar-and-streaks-description">GitHub contribution calendar for 365 days, with 836 total contributions. Current streak 2 days. Longest streak 10 days, 2026-11-13 to 2026-11-22. Dates are UTC.</desc>
+  <desc id="profile-light-contribution-calendar-and-streaks-description">GitHub contribution calendar for 365 days, with 837 total contributions. Current streak 2 days. Longest streak 10 days, 2026-11-13 to 2026-11-22. Dates are UTC.</desc>
   <style>
     svg#profile-light-contribution-calendar-and-streaks.profile-card {
       color-scheme: light;
@@ -64,7 +64,7 @@
   </style>
   <rect class="canvas" width="1200" height="334" rx="18"/>
 <text x="24" y="34" font-size="20" font-weight="700">Contribution activity</text>
-<text x="24" y="58" class="muted mono" font-size="12">LAST 365 DAYS · 836 CONTRIBUTIONS · UTC</text>
+<text x="24" y="58" class="muted mono" font-size="12">LAST 365 DAYS · 837 CONTRIBUTIONS · UTC</text>
 <rect class="panel" x="24" y="76" width="534" height="61" rx="10"/>
 <text x="42" y="101" class="muted mono" font-size="11">CURRENT STREAK</text><text x="42" y="124" font-size="15" font-weight="700">2 days · 2026-12-21 – 2026-12-22</text>
 <rect class="panel" x="576" y="76" width="600" height="61" rx="10"/>
