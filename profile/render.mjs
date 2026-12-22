@@ -726,9 +726,9 @@ async function updateReadme() {
     })
     .join("\n");
   const stack = [
-    "<p><strong>In current repositories</strong></p>",
+    '<p><img src="https://cdn.simpleicons.org/github/111827" alt="GitHub" width="18" height="18"> <strong>In current repositories</strong></p>',
     `<p>${technologyBadges("active").replaceAll("\n", " ")}</p>`,
-    "<p><strong>Earlier work</strong></p>",
+    '<p><img src="https://cdn.simpleicons.org/git/111827" alt="Git" width="18" height="18"> <strong>Earlier work</strong></p>',
     `<p>${technologyBadges("past").replaceAll("\n", " ")}</p>`,
   ].join("\n");
   const shares = roundedLanguageShares(data.languages).filter((language) => language.percentage > 0);

@@ -158,6 +158,7 @@ check(readme.includes("GitHub Actions uses its repository-scoped"), "README is m
 check(readme.includes("UTC"), "README is missing the contribution timezone interpretation.");
 check(readme.includes("largest-remainder"), "README is missing the language rounding definition.");
 check(readme.includes("No token is written"), "README is missing the token exposure note.");
+check(readme.includes('src="https://cdn.simpleicons.org/github/111827"') && readme.includes('src="https://cdn.simpleicons.org/git/111827"'), "Technology history sections are missing their heading logos.");
 
 const preview = await readFile(join(directory, "preview", "index.html"), "utf8");
 check(preview.includes("Preview reduced motion"), "Local preview is missing the reduced-motion control.");
