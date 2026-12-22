@@ -8,6 +8,12 @@ import subsetFontModule from "subset-font";
 const directory = dirname(fileURLToPath(import.meta.url));
 const root = dirname(directory);
 const config = JSON.parse(await readFile(join(directory, "config.json"), "utf8"));
+// The stack comes from evidence (npm run inventory), never from a hand-written list.
+const inventory = JSON.parse(await readFile(join(directory, "inventory.json"), "utf8"));
+config.technologyStack = inventory.technologies
+  .filter(({ status }) => config.inventory.displayStatuses.includes(status))
+  .sort((a, b) => (a.status === "active" ? 0 : 1) - (b.status === "active" ? 0 : 1) || b.score - a.score);
+
 const data = JSON.parse(await readFile(join(directory, "data", "github.json"), "utf8"));
 const cardsDirectory = join(directory, "cards");
 const light = config.colors.light;
@@ -314,7 +320,7 @@ function renderStack(theme) {
   const startY = 44;
   const rows = Math.ceil(config.technologyStack.length / columns);
   const content = config.technologyStack.map((technology, index) => {
-    const icon = technology.icon ? simpleIcons[technology.icon] : null;
+    const icon = technology.icon ? simpleIcons[technology.icon] : null; // falls back to the text mark
     if (technology.icon && !icon?.path) {
       throw new Error(`simple-icons does not export ${technology.icon} for ${technology.name}.`);
     }
@@ -670,7 +676,10 @@ async function updateReadme() {
   const focus = config.identity.focus.map(escapeXml).join(" · ");
   const location = config.identity.location?.trim();
   const role = `<p align="center"><strong>${escapeXml(config.identity.role)}</strong>${location ? ` · ${escapeXml(location)}` : ""}<br><span class="muted">${focus}</span></p>`;
-  const stack = `<p><strong>Technologies:</strong> ${config.technologyStack.map(({ name }) => escapeXml(name)).join(" · ")}</p>`;
+  const stack = [["active", "In current repositories"], ["past", "Earlier work"]].map(([status, label]) => {
+    const names = config.technologyStack.filter((item) => item.status === status).map(({ name }) => escapeXml(name));
+    return `<p><strong>${label}:</strong> ${names.join(" · ")}</p>`;
+  }).join("\n");
   const shares = roundedLanguageShares(data.languages).filter((language) => language.percentage > 0);
   const languageText = shares.map((language) =>
     `${escapeXml(language.name)} ${language.percentage}% (${compactNumber(language.bytes)} bytes)`,

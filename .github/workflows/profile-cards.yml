@@ -11,6 +11,7 @@ on:
       - "package.json"
       - "package-lock.json"
       - "profile/config.json"
+      - "profile/inventory.json"
       - "profile/fetch.mjs"
       - "profile/render.mjs"
       - "profile/streaks.mjs"

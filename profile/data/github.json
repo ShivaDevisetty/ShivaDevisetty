@@ -1,10 +1,10 @@
 {
   "source": "GitHub GraphQL API",
-  "fetchedAt": "2026-12-22T05:13:30.841Z",
+  "fetchedAt": "2026-12-22T05:30:00.358Z",
   "timezone": "UTC",
   "window": {
-    "from": "2025-12-22T05:13:30.841Z",
-    "to": "2026-12-22T05:13:30.841Z",
+    "from": "2025-12-22T05:30:00.358Z",
+    "to": "2026-12-22T05:30:00.358Z",
     "days": 365
   },
   "profile": {
@@ -437,11 +437,11 @@
     },
     {
       "date": "2026-04-01",
-      "count": 0
+      "count": 1
     },
     {
       "date": "2026-04-02",
-      "count": 1
+      "count": 0
     },
     {
       "date": "2026-04-03",
@@ -1493,21 +1493,17 @@
     },
     {
       "date": "2026-12-21",
-      "count": 2
+      "count": 4
     },
     {
       "date": "2026-12-22",
-      "count": 3
+      "count": 1
     }
   ],
   "languages": [
     {
-      "name": "Go",
-      "bytes": 40887666
-    },
-    {
       "name": "TypeScript",
-      "bytes": 7623454
+      "bytes": 7308753
     },
     {
       "name": "Dart",
@@ -1515,55 +1511,23 @@
     },
     {
       "name": "Python",
-      "bytes": 1518138
+      "bytes": 1422580
     },
     {
       "name": "JavaScript",
-      "bytes": 1207221
+      "bytes": 1152442
     },
     {
       "name": "CSS",
-      "bytes": 223488
-    },
-    {
-      "name": "Java",
-      "bytes": 194970
+      "bytes": 205756
     },
     {
       "name": "HTML",
-      "bytes": 156243
+      "bytes": 139282
     },
     {
       "name": "Shell",
-      "bytes": 132941
-    },
-    {
-      "name": "HCL",
-      "bytes": 38370
-    },
-    {
-      "name": "Dockerfile",
-      "bytes": 31664
-    },
-    {
-      "name": "C#",
-      "bytes": 28969
-    },
-    {
-      "name": "Kotlin",
-      "bytes": 15143
-    },
-    {
-      "name": "C++",
-      "bytes": 14950
-    },
-    {
-      "name": "Makefile",
-      "bytes": 14071
-    },
-    {
-      "name": "Rust",
-      "bytes": 13196
+      "bytes": 26298
     },
     {
       "name": "PLpgSQL",
@@ -1574,32 +1538,32 @@
       "bytes": 10256
     },
     {
+      "name": "Java",
+      "bytes": 8621
+    },
+    {
       "name": "Batchfile",
       "bytes": 8472
     },
     {
-      "name": "PHP",
-      "bytes": 7863
+      "name": "Kotlin",
+      "bytes": 7761
     },
     {
       "name": "Smarty",
       "bytes": 7118
     },
     {
+      "name": "C#",
+      "bytes": 5548
+    },
+    {
+      "name": "Dockerfile",
+      "bytes": 4287
+    },
+    {
       "name": "Ruby",
-      "bytes": 5873
-    },
-    {
-      "name": "PowerShell",
-      "bytes": 5319
-    },
-    {
-      "name": "CMake",
-      "bytes": 3222
-    },
-    {
-      "name": "Objective-C++",
-      "bytes": 2723
+      "bytes": 1798
     },
     {
       "name": "TeX",
@@ -1607,11 +1571,7 @@
     },
     {
       "name": "Objective-C",
-      "bytes": 481
-    },
-    {
-      "name": "C",
-      "bytes": 181
+      "bytes": 76
     }
   ],
   "repositories": [

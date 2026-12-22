@@ -356,9 +356,14 @@ const languageEdges = await mapWithConcurrency(rawRepositories, 5, async (reposi
   edges: await fetchRemainingLanguages(repository),
 }));
 
+// Forked and copied code is not yours, so it is left out of the language shares.
+const inventory = JSON.parse(await readFile(join(directory, "inventory.json"), "utf8"));
+const excludedFromLanguages = new Set(inventory.excludedFromLanguageStats);
+const knownRepositories = new Set(inventory.repositories.map(({ name }) => name));
 const languageTotals = new Map();
 for (const { repository, edges } of languageEdges) {
   repository.languages.edges = edges;
+  if (excludedFromLanguages.has(repository.name) || (repository.isFork && !knownRepositories.has(repository.name))) continue;
   for (const { size, node } of edges) {
     if (!node?.name || !Number.isInteger(size) || size < 0) {
       throw new Error(`GitHub returned malformed language sizes for ${repository.name}.`);

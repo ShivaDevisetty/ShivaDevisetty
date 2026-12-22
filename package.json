@@ -7,6 +7,7 @@
     "node": ">=22.0.0"
   },
   "scripts": {
+    "inventory": "node profile/inventory.mjs",
     "fetch": "node profile/fetch.mjs",
     "render": "node profile/render.mjs",
     "update": "npm run fetch && npm run render",

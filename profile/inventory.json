@@ -1,0 +1,3189 @@
+{
+  "asOf": "2026-12-22",
+  "activeSince": "2025-12-22",
+  "repositoryCount": 54,
+  "authorIdentities": [
+    "ShivaDevisetty",
+    "Shiva Devisetty",
+    "Shiva  Devisetti",
+    "Shivagithub1308",
+    "Venkatasai1308",
+    "Devisetty08"
+  ],
+  "excludedFromLanguageStats": [
+    "Azure-tf",
+    "LambdastartstopInstance",
+    "Login-Page-Animation",
+    "PetClinic",
+    "Practice",
+    "Simple-DevOps-Project",
+    "Terraform_ADO",
+    "ai-website-cloner-template",
+    "angular-ui-1",
+    "aws-ec2-course",
+    "aws-lambda-deploy",
+    "azure-devops-terraform",
+    "claude-code",
+    "customerbank",
+    "devops-directive-terraform-course",
+    "digital-landfill",
+    "docker-spring-boot-java-web-service-example",
+    "hello-world",
+    "kubernetes",
+    "maven",
+    "maven-1",
+    "project-based-learning",
+    "terraform-provider-azurerm",
+    "ultimate-devops-project-demo",
+    "website"
+  ],
+  "repositories": [
+    {
+      "name": "ShivaDevisetty",
+      "ownership": "authored",
+      "isFork": false,
+      "lastCommit": "2026-12-22",
+      "commitsInspected": 3,
+      "commitsByYou": 2
+    },
+    {
+      "name": "Portfolio-",
+      "ownership": "authored",
+      "isFork": false,
+      "lastCommit": "2026-12-21",
+      "commitsInspected": 1,
+      "commitsByYou": 1
+    },
+    {
+      "name": "sarvix-core-app",
+      "ownership": "shared",
+      "isFork": false,
+      "lastCommit": "2026-12-22",
+      "commitsInspected": 31,
+      "commitsByYou": 2
+    },
+    {
+      "name": "test",
+      "ownership": "authored",
+      "isFork": false,
+      "lastCommit": "2026-12-11",
+      "commitsInspected": 47,
+      "commitsByYou": 47
+    },
+    {
+      "name": "creative-lab",
+      "ownership": "authored",
+      "isFork": false,
+      "lastCommit": "2026-12-12",
+      "commitsInspected": 53,
+      "commitsByYou": 53
+    },
+    {
+      "name": "sarvam-maya-core",
+      "ownership": "authored",
+      "isFork": false,
+      "lastCommit": "2026-12-11",
+      "commitsInspected": 60,
+      "commitsByYou": 60
+    },
+    {
+      "name": "sarvix-voice-bridge",
+      "ownership": "authored",
+      "isFork": false,
+      "lastCommit": "2026-11-21",
+      "commitsInspected": 3,
+      "commitsByYou": 3
+    },
+    {
+      "name": "sarvix-app",
+      "ownership": "authored",
+      "isFork": false,
+      "lastCommit": "2026-12-11",
+      "commitsInspected": 4,
+      "commitsByYou": 4
+    },
+    {
+      "name": "origincheck",
+      "ownership": "authored",
+      "isFork": true,
+      "lastCommit": "2026-10-22",
+      "commitsInspected": 50,
+      "commitsByYou": 50
+    },
+    {
+      "name": "ai-website-cloner-template",
+      "ownership": "fork",
+      "isFork": true,
+      "lastCommit": "2026-10-05",
+      "commitsInspected": 65,
+      "commitsByYou": 0
+    },
+    {
+      "name": "ivory-thread",
+      "ownership": "authored",
+      "isFork": false,
+      "lastCommit": "2026-09-26",
+      "commitsInspected": 11,
+      "commitsByYou": 11
+    },
+    {
+      "name": "my-fitness-app",
+      "ownership": "authored",
+      "isFork": false,
+      "lastCommit": "2026-06-23",
+      "commitsInspected": 4,
+      "commitsByYou": 4
+    },
+    {
+      "name": "project-based-learning",
+      "ownership": "fork",
+      "isFork": true,
+      "lastCommit": "2023-03-21",
+      "commitsInspected": 323,
+      "commitsByYou": 0
+    },
+    {
+      "name": "digital-landfill",
+      "ownership": "fork",
+      "isFork": true,
+      "lastCommit": "2026-05-26",
+      "commitsInspected": 6,
+      "commitsByYou": 0
+    },
+    {
+      "name": "claude-code",
+      "ownership": "fork",
+      "isFork": true,
+      "lastCommit": "2026-04-01",
+      "commitsInspected": 68,
+      "commitsByYou": 0
+    },
+    {
+      "name": "Docker-Jenkins-Git-Setup",
+      "ownership": "authored",
+      "isFork": false,
+      "lastCommit": "2025-04-16",
+      "commitsInspected": 22,
+      "commitsByYou": 22
+    },
+    {
+      "name": "ultimate-devops-project-demo",
+      "ownership": "fork",
+      "isFork": true,
+      "lastCommit": "2025-02-12",
+      "commitsInspected": 72,
+      "commitsByYou": 0
+    },
+    {
+      "name": "docker-spring-boot-java-web-service-example",
+      "ownership": "fork",
+      "isFork": true,
+      "lastCommit": "2019-01-17",
+      "commitsInspected": 7,
+      "commitsByYou": 0
+    },
+    {
+      "name": "Login-Page-Animation",
+      "ownership": "fork",
+      "isFork": true,
+      "lastCommit": "2024-12-31",
+      "commitsInspected": 1,
+      "commitsByYou": 0
+    },
+    {
+      "name": "azure-devops-terraform",
+      "ownership": "fork",
+      "isFork": true,
+      "lastCommit": "2020-05-27",
+      "commitsInspected": 66,
+      "commitsByYou": 0
+    },
+    {
+      "name": "Terraform_ADO",
+      "ownership": "fork",
+      "isFork": true,
+      "lastCommit": "2022-02-14",
+      "commitsInspected": 5,
+      "commitsByYou": 0
+    },
+    {
+      "name": "terraform-provider-azurerm",
+      "ownership": "fork",
+      "isFork": true,
+      "lastCommit": "2023-09-28",
+      "commitsInspected": 62,
+      "commitsByYou": 0
+    },
+    {
+      "name": "Azure-tf",
+      "ownership": "fork",
+      "isFork": true,
+      "lastCommit": "2023-09-29",
+      "commitsInspected": 5,
+      "commitsByYou": 0
+    },
+    {
+      "name": "Multi-Cloud",
+      "ownership": "authored",
+      "isFork": false,
+      "lastCommit": "2023-08-11",
+      "commitsInspected": 8,
+      "commitsByYou": 8
+    },
+    {
+      "name": "customerbank",
+      "ownership": "fork",
+      "isFork": true,
+      "lastCommit": "2023-03-03",
+      "commitsInspected": 7,
+      "commitsByYou": 0
+    },
+    {
+      "name": "dotnet",
+      "ownership": "authored",
+      "isFork": false,
+      "lastCommit": "2023-08-03",
+      "commitsInspected": 24,
+      "commitsByYou": 24
+    },
+    {
+      "name": "Scratch",
+      "ownership": "authored",
+      "isFork": false,
+      "lastCommit": "2023-07-11",
+      "commitsInspected": 11,
+      "commitsByYou": 11
+    },
+    {
+      "name": "demo-kubernetes-components",
+      "ownership": "authored",
+      "isFork": false,
+      "lastCommit": "2023-07-08",
+      "commitsInspected": 1,
+      "commitsByYou": 1
+    },
+    {
+      "name": "dotnetdemo",
+      "ownership": "shared",
+      "isFork": true,
+      "lastCommit": "2023-07-08",
+      "commitsInspected": 93,
+      "commitsByYou": 1
+    },
+    {
+      "name": "java-test-sonarqube",
+      "ownership": "authored",
+      "isFork": false,
+      "lastCommit": "2023-07-07",
+      "commitsInspected": 10,
+      "commitsByYou": 10
+    },
+    {
+      "name": "Dockerfile-sample",
+      "ownership": "authored",
+      "isFork": false,
+      "lastCommit": "2023-07-06",
+      "commitsInspected": 4,
+      "commitsByYou": 4
+    },
+    {
+      "name": "java-Azurewebapp-sample",
+      "ownership": "authored",
+      "isFork": false,
+      "lastCommit": "2023-07-05",
+      "commitsInspected": 15,
+      "commitsByYou": 15
+    },
+    {
+      "name": "Terraform",
+      "ownership": "authored",
+      "isFork": false,
+      "lastCommit": "2023-06-29",
+      "commitsInspected": 3,
+      "commitsByYou": 3
+    },
+    {
+      "name": "java-test",
+      "ownership": "shared",
+      "isFork": true,
+      "lastCommit": "2023-06-30",
+      "commitsInspected": 89,
+      "commitsByYou": 2
+    },
+    {
+      "name": "java-sample",
+      "ownership": "authored",
+      "isFork": false,
+      "lastCommit": "2023-06-30",
+      "commitsInspected": 4,
+      "commitsByYou": 4
+    },
+    {
+      "name": "simpleCICDPIPELINE",
+      "ownership": "authored",
+      "isFork": false,
+      "lastCommit": "2021-06-22",
+      "commitsInspected": 2,
+      "commitsByYou": 2
+    },
+    {
+      "name": "angular-ui-1",
+      "ownership": "fork",
+      "isFork": true,
+      "lastCommit": "2023-06-28",
+      "commitsInspected": 2,
+      "commitsByYou": 0
+    },
+    {
+      "name": "Angular-UI",
+      "ownership": "authored",
+      "isFork": false,
+      "lastCommit": "2023-06-29",
+      "commitsInspected": 4,
+      "commitsByYou": 4
+    },
+    {
+      "name": "Devops_Material",
+      "ownership": "authored",
+      "isFork": false,
+      "lastCommit": "2023-06-28",
+      "commitsInspected": 2,
+      "commitsByYou": 2
+    },
+    {
+      "name": "aws-lambda-deploy",
+      "ownership": "fork",
+      "isFork": true,
+      "lastCommit": "2019-01-13",
+      "commitsInspected": 8,
+      "commitsByYou": 0
+    },
+    {
+      "name": "java-springboot",
+      "ownership": "shared",
+      "isFork": true,
+      "lastCommit": "2023-06-21",
+      "commitsInspected": 8,
+      "commitsByYou": 2
+    },
+    {
+      "name": "Practice",
+      "ownership": "fork",
+      "isFork": true,
+      "lastCommit": "2023-03-31",
+      "commitsInspected": 3,
+      "commitsByYou": 0
+    },
+    {
+      "name": "kubernetes",
+      "ownership": "fork",
+      "isFork": true,
+      "lastCommit": "2023-04-22",
+      "commitsInspected": 1,
+      "commitsByYou": 0
+    },
+    {
+      "name": "LambdastartstopInstance",
+      "ownership": "fork",
+      "isFork": true,
+      "lastCommit": "2022-02-11",
+      "commitsInspected": 4,
+      "commitsByYou": 0
+    },
+    {
+      "name": "devops-directive-terraform-course",
+      "ownership": "fork",
+      "isFork": true,
+      "lastCommit": "2023-01-13",
+      "commitsInspected": 24,
+      "commitsByYou": 0
+    },
+    {
+      "name": "Shivagithub1308",
+      "ownership": "authored",
+      "isFork": false,
+      "lastCommit": "2021-06-23",
+      "commitsInspected": 1,
+      "commitsByYou": 1
+    },
+    {
+      "name": "maven-1",
+      "ownership": "fork",
+      "isFork": true,
+      "lastCommit": "2021-12-16",
+      "commitsInspected": 76,
+      "commitsByYou": 0
+    },
+    {
+      "name": "jenkinspipelinedemo",
+      "ownership": "authored",
+      "isFork": false,
+      "lastCommit": "2023-05-23",
+      "commitsInspected": 2,
+      "commitsByYou": 2
+    },
+    {
+      "name": "aws-ec2-course",
+      "ownership": "fork",
+      "isFork": true,
+      "lastCommit": "2019-02-18",
+      "commitsInspected": 50,
+      "commitsByYou": 0
+    },
+    {
+      "name": "PetClinic",
+      "ownership": "fork",
+      "isFork": true,
+      "lastCommit": "2019-03-05",
+      "commitsInspected": 144,
+      "commitsByYou": 0
+    },
+    {
+      "name": "website",
+      "ownership": "fork",
+      "isFork": true,
+      "lastCommit": "2021-01-05",
+      "commitsInspected": 31,
+      "commitsByYou": 0
+    },
+    {
+      "name": "hello-world",
+      "ownership": "fork",
+      "isFork": true,
+      "lastCommit": "2021-07-15",
+      "commitsInspected": 32,
+      "commitsByYou": 0
+    },
+    {
+      "name": "Simple-DevOps-Project",
+      "ownership": "fork",
+      "isFork": true,
+      "lastCommit": "2021-02-28",
+      "commitsInspected": 49,
+      "commitsByYou": 0
+    },
+    {
+      "name": "maven",
+      "ownership": "copied",
+      "isFork": false,
+      "lastCommit": "2021-05-23",
+      "commitsInspected": 1,
+      "commitsByYou": 0
+    }
+  ],
+  "technologies": [
+    {
+      "name": "JavaScript",
+      "category": "Programming Languages",
+      "status": "active",
+      "score": 79.1,
+      "icon": "siJavascript",
+      "mark": "JS",
+      "evidence": [
+        {
+          "repo": "ShivaDevisetty",
+          "ownership": "authored",
+          "lastCommit": "2026-12-22",
+          "files": 6,
+          "examples": [
+            "profile/fetch.mjs",
+            "profile/preview/server.mjs",
+            "profile/render.mjs"
+          ]
+        },
+        {
+          "repo": "sarvix-core-app",
+          "ownership": "shared",
+          "lastCommit": "2026-12-22",
+          "files": 13,
+          "examples": [
+            "scripts/build-tokens.mjs",
+            "scripts/check-migrations.mjs",
+            "scripts/check-registry.mjs"
+          ]
+        },
+        {
+          "repo": "creative-lab",
+          "ownership": "authored",
+          "lastCommit": "2026-12-12",
+          "files": 5,
+          "examples": [
+            "engines/screenshot_runner.mjs",
+            "studio-web/benchmark.mjs",
+            "studio-web/eslint.config.mjs"
+          ]
+        },
+        {
+          "repo": "sarvam-maya-core",
+          "ownership": "authored",
+          "lastCommit": "2026-12-11",
+          "files": 38,
+          "examples": [
+            "apps/web/next.config.js",
+            "apps/web/postcss.config.js",
+            "apps/web/public/offline.js"
+          ]
+        },
+        {
+          "repo": "sarvix-voice-bridge",
+          "ownership": "authored",
+          "lastCommit": "2026-11-21",
+          "files": 1,
+          "examples": [
+            "tests/policy.test.mjs"
+          ]
+        },
+        {
+          "repo": "origincheck",
+          "ownership": "authored",
+          "lastCommit": "2026-10-22",
+          "files": 2,
+          "examples": [
+            "web/eslint.config.mjs",
+            "web/scripts/copy-assets.mjs"
+          ]
+        },
+        {
+          "repo": "ai-website-cloner-template",
+          "ownership": "fork",
+          "lastCommit": "2026-10-05",
+          "files": 2,
+          "examples": [
+            "eslint.config.mjs",
+            "postcss.config.mjs"
+          ]
+        },
+        {
+          "repo": "ivory-thread",
+          "ownership": "authored",
+          "lastCommit": "2026-09-26",
+          "files": 5,
+          "examples": [
+            "js/data.js",
+            "js/home.js",
+            "js/main.js"
+          ]
+        },
+        {
+          "repo": "my-fitness-app",
+          "ownership": "authored",
+          "lastCommit": "2026-06-23",
+          "files": 8,
+          "examples": [
+            "src/components/render.js",
+            "src/data/diet.js",
+            "src/data/supplements.js"
+          ]
+        },
+        {
+          "repo": "ultimate-devops-project-demo",
+          "ownership": "fork",
+          "lastCommit": "2025-02-12",
+          "files": 12,
+          "examples": [
+            "src/flagd-ui/next.config.mjs",
+            "src/flagd-ui/postcss.config.mjs",
+            "src/frontend/next.config.js"
+          ]
+        },
+        {
+          "repo": "Login-Page-Animation",
+          "ownership": "fork",
+          "lastCommit": "2024-12-31",
+          "files": 1,
+          "examples": [
+            "script.js"
+          ]
+        },
+        {
+          "repo": "customerbank",
+          "ownership": "fork",
+          "lastCommit": "2023-03-03",
+          "files": 13,
+          "examples": [
+            "CBMS-Project/Intern_project frontend/src/App.js",
+            "CBMS-Project/Intern_project frontend/src/App.test.js",
+            "CBMS-Project/Intern_project frontend/src/Components/CreateBank.js"
+          ]
+        },
+        {
+          "repo": "dotnet",
+          "ownership": "authored",
+          "lastCommit": "2023-08-03",
+          "files": 3,
+          "examples": [
+            "ClientApp/aspnetcore-https.js",
+            "ClientApp/karma.conf.js",
+            "ClientApp/proxy.conf.js"
+          ]
+        },
+        {
+          "repo": "dotnetdemo",
+          "ownership": "shared",
+          "lastCommit": "2023-07-08",
+          "files": 3,
+          "examples": [
+            "ClientApp/aspnetcore-https.js",
+            "ClientApp/karma.conf.js",
+            "ClientApp/proxy.conf.js"
+          ]
+        },
+        {
+          "repo": "PetClinic",
+          "ownership": "fork",
+          "lastCommit": "2019-03-05",
+          "files": 222,
+          "examples": [
+            "src/main/webapp/vendors/jquery-ui/ui/i18n/jquery-ui-i18n.js",
+            "src/main/webapp/vendors/jquery-ui/ui/i18n/jquery.ui.datepicker-af.js",
+            "src/main/webapp/vendors/jquery-ui/ui/i18n/jquery.ui.datepicker-ar-DZ.js"
+          ]
+        }
+      ],
+      "declaredOnlyIn": []
+    },
+    {
+      "name": "GitHub Actions",
+      "category": "DevOps & CI/CD",
+      "status": "active",
+      "score": 64.3,
+      "icon": "siGithubactions",
+      "mark": "GA",
+      "evidence": [
+        {
+          "repo": "ShivaDevisetty",
+          "ownership": "authored",
+          "lastCommit": "2026-12-22",
+          "files": 1,
+          "examples": [
+            ".github/workflows/profile-cards.yml"
+          ]
+        },
+        {
+          "repo": "sarvix-core-app",
+          "ownership": "shared",
+          "lastCommit": "2026-12-22",
+          "files": 12,
+          "examples": [
+            ".github/workflows/android.yml",
+            ".github/workflows/backup.yml",
+            ".github/workflows/ci.yml"
+          ]
+        },
+        {
+          "repo": "creative-lab",
+          "ownership": "authored",
+          "lastCommit": "2026-12-12",
+          "files": 1,
+          "examples": [
+            ".github/workflows/tests.yml"
+          ]
+        },
+        {
+          "repo": "sarvam-maya-core",
+          "ownership": "authored",
+          "lastCommit": "2026-12-11",
+          "files": 13,
+          "examples": [
+            ".github/workflows/android-apk.yml",
+            ".github/workflows/backup.yml",
+            ".github/workflows/dev.yml"
+          ]
+        },
+        {
+          "repo": "sarvix-voice-bridge",
+          "ownership": "authored",
+          "lastCommit": "2026-11-21",
+          "files": 1,
+          "examples": [
+            ".github/workflows/check.yml"
+          ]
+        },
+        {
+          "repo": "origincheck",
+          "ownership": "authored",
+          "lastCommit": "2026-10-22",
+          "files": 2,
+          "examples": [
+            ".github/workflows/ci.yml",
+            ".github/workflows/release.yml"
+          ]
+        },
+        {
+          "repo": "ai-website-cloner-template",
+          "ownership": "fork",
+          "lastCommit": "2026-10-05",
+          "files": 2,
+          "examples": [
+            ".github/workflows/ci.yml",
+            ".github/workflows/token-badge.yml"
+          ]
+        },
+        {
+          "repo": "my-fitness-app",
+          "ownership": "authored",
+          "lastCommit": "2026-06-23",
+          "files": 1,
+          "examples": [
+            ".github/workflows/deploy.yml"
+          ]
+        },
+        {
+          "repo": "claude-code",
+          "ownership": "fork",
+          "lastCommit": "2026-04-01",
+          "files": 12,
+          "examples": [
+            ".github/workflows/auto-close-duplicates.yml",
+            ".github/workflows/backfill-duplicate-comments.yml",
+            ".github/workflows/claude-dedupe-issues.yml"
+          ]
+        },
+        {
+          "repo": "ultimate-devops-project-demo",
+          "ownership": "fork",
+          "lastCommit": "2025-02-12",
+          "files": 1,
+          "examples": [
+            ".github/workflows/ci.yaml"
+          ]
+        },
+        {
+          "repo": "terraform-provider-azurerm",
+          "ownership": "fork",
+          "lastCommit": "2023-09-28",
+          "files": 29,
+          "examples": [
+            ".github/workflows/add-waiting-response-on-fail.yaml",
+            ".github/workflows/automation-open-pull-request.yaml",
+            ".github/workflows/breaking-change-detection.yaml"
+          ]
+        },
+        {
+          "repo": "devops-directive-terraform-course",
+          "ownership": "fork",
+          "lastCommit": "2023-01-13",
+          "files": 1,
+          "examples": [
+            ".github/workflows/terraform.yml"
+          ]
+        }
+      ],
+      "declaredOnlyIn": []
+    },
+    {
+      "name": "TypeScript",
+      "category": "Programming Languages",
+      "status": "active",
+      "score": 55.7,
+      "icon": "siTypescript",
+      "mark": "TS",
+      "evidence": [
+        {
+          "repo": "sarvix-core-app",
+          "ownership": "shared",
+          "lastCommit": "2026-12-22",
+          "files": 500,
+          "examples": [
+            "web/e2e/cashflow.spec.ts",
+            "web/e2e/helpers.ts",
+            "web/e2e/membership.spec.ts"
+          ]
+        },
+        {
+          "repo": "creative-lab",
+          "ownership": "authored",
+          "lastCommit": "2026-12-12",
+          "files": 51,
+          "examples": [
+            "studio-web/e2e/auto-editor.spec.ts",
+            "studio-web/e2e/auto-styles.spec.ts",
+            "studio-web/e2e/brand-kits.spec.ts"
+          ]
+        },
+        {
+          "repo": "sarvam-maya-core",
+          "ownership": "authored",
+          "lastCommit": "2026-12-11",
+          "files": 595,
+          "examples": [
+            "apps/web/e2e/a11y.spec.ts",
+            "apps/web/e2e/admin.setup.ts",
+            "apps/web/e2e/csp.spec.ts"
+          ]
+        },
+        {
+          "repo": "sarvix-voice-bridge",
+          "ownership": "authored",
+          "lastCommit": "2026-11-21",
+          "files": 6,
+          "examples": [
+            "src/cli.ts",
+            "src/index.ts",
+            "src/providers/bland.ts"
+          ]
+        },
+        {
+          "repo": "origincheck",
+          "ownership": "authored",
+          "lastCommit": "2026-10-22",
+          "files": 133,
+          "examples": [
+            "web/e2e/app.spec.ts",
+            "web/next.config.ts",
+            "web/playwright.config.ts"
+          ]
+        },
+        {
+          "repo": "ai-website-cloner-template",
+          "ownership": "fork",
+          "lastCommit": "2026-10-05",
+          "files": 5,
+          "examples": [
+            "next.config.ts",
+            "src/app/layout.tsx",
+            "src/app/page.tsx"
+          ]
+        },
+        {
+          "repo": "claude-code",
+          "ownership": "fork",
+          "lastCommit": "2026-04-01",
+          "files": 5,
+          "examples": [
+            "scripts/auto-close-duplicates.ts",
+            "scripts/backfill-duplicate-comments.ts",
+            "scripts/issue-lifecycle.ts"
+          ]
+        },
+        {
+          "repo": "ultimate-devops-project-demo",
+          "ownership": "fork",
+          "lastCommit": "2025-02-12",
+          "files": 147,
+          "examples": [
+            "src/flagd-ui/src/app/advanced/page.tsx",
+            "src/flagd-ui/src/app/api/read-file/route.ts",
+            "src/flagd-ui/src/app/api/write-to-file/route.ts"
+          ]
+        },
+        {
+          "repo": "dotnet",
+          "ownership": "authored",
+          "lastCommit": "2023-08-03",
+          "files": 13,
+          "examples": [
+            "ClientApp/src/app/app.component.ts",
+            "ClientApp/src/app/app.module.ts",
+            "ClientApp/src/app/app.server.module.ts"
+          ]
+        },
+        {
+          "repo": "dotnetdemo",
+          "ownership": "shared",
+          "lastCommit": "2023-07-08",
+          "files": 13,
+          "examples": [
+            "ClientApp/src/app/app.component.ts",
+            "ClientApp/src/app/app.module.ts",
+            "ClientApp/src/app/app.server.module.ts"
+          ]
+        },
+        {
+          "repo": "angular-ui-1",
+          "ownership": "fork",
+          "lastCommit": "2023-06-28",
+          "files": 5,
+          "examples": [
+            "src/app/app-routing.module.ts",
+            "src/app/app.component.spec.ts",
+            "src/app/app.component.ts"
+          ]
+        },
+        {
+          "repo": "Angular-UI",
+          "ownership": "authored",
+          "lastCommit": "2023-06-29",
+          "files": 5,
+          "examples": [
+            "src/app/app-routing.module.ts",
+            "src/app/app.component.spec.ts",
+            "src/app/app.component.ts"
+          ]
+        }
+      ],
+      "declaredOnlyIn": []
+    },
+    {
+      "name": "React",
+      "category": "Frameworks & Libraries",
+      "status": "active",
+      "score": 37.9,
+      "icon": "siReact",
+      "mark": "RE",
+      "evidence": [
+        {
+          "repo": "sarvix-core-app",
+          "ownership": "shared",
+          "lastCommit": "2026-12-22",
+          "files": 90,
+          "examples": [
+            "web/src/app/(app)/cashflow/accounts/page.tsx",
+            "web/src/app/(app)/cashflow/bills/page.tsx",
+            "web/src/app/(app)/cashflow/budgets/page.tsx"
+          ]
+        },
+        {
+          "repo": "creative-lab",
+          "ownership": "authored",
+          "lastCommit": "2026-12-12",
+          "files": 29,
+          "examples": [
+            "studio-web/src/ai-providers.tsx",
+            "studio-web/src/auto-assist.tsx",
+            "studio-web/src/auto-editor.tsx"
+          ]
+        },
+        {
+          "repo": "sarvam-maya-core",
+          "ownership": "authored",
+          "lastCommit": "2026-12-11",
+          "files": 182,
+          "examples": [
+            "apps/web/scripts/make-solar-icons.mjs",
+            "apps/web/src/app/(dashboard)/banking/page.tsx",
+            "apps/web/src/app/(dashboard)/calendar/page.tsx"
+          ]
+        },
+        {
+          "repo": "origincheck",
+          "ownership": "authored",
+          "lastCommit": "2026-10-22",
+          "files": 22,
+          "examples": [
+            "web/src/components/AiTab.tsx",
+            "web/src/components/App.tsx",
+            "web/src/components/Dashboard.tsx"
+          ]
+        },
+        {
+          "repo": "ultimate-devops-project-demo",
+          "ownership": "fork",
+          "lastCommit": "2025-02-12",
+          "files": 32,
+          "examples": [
+            "src/flagd-ui/src/app/page.tsx",
+            "src/flagd-ui/src/components/Layout.tsx",
+            "src/flagd-ui/src/components/advanced/AdvancedView.tsx"
+          ]
+        },
+        {
+          "repo": "customerbank",
+          "ownership": "fork",
+          "lastCommit": "2023-03-03",
+          "files": 6,
+          "examples": [
+            "CBMS-Project/Intern_project frontend/src/Components/CreateBank.js",
+            "CBMS-Project/Intern_project frontend/src/Components/Customer.js",
+            "CBMS-Project/Intern_project frontend/src/Components/SingleDetail.js"
+          ]
+        }
+      ],
+      "declaredOnlyIn": []
+    },
+    {
+      "name": "Python",
+      "category": "Programming Languages",
+      "status": "active",
+      "score": 36.6,
+      "icon": "siPython",
+      "mark": "PY",
+      "evidence": [
+        {
+          "repo": "creative-lab",
+          "ownership": "authored",
+          "lastCommit": "2026-12-12",
+          "files": 91,
+          "examples": [
+            "adapters/blender_scene.py",
+            "auto_ai.py",
+            "auto_broll.py"
+          ]
+        },
+        {
+          "repo": "sarvam-maya-core",
+          "ownership": "authored",
+          "lastCommit": "2026-12-11",
+          "files": 1,
+          "examples": [
+            "apps/web/scripts/make-goal-lottie.py"
+          ]
+        },
+        {
+          "repo": "origincheck",
+          "ownership": "authored",
+          "lastCommit": "2026-10-22",
+          "files": 4,
+          "examples": [
+            "origincheck.py",
+            "prose-inspector/app.py",
+            "prose-inspector/prose.py"
+          ]
+        },
+        {
+          "repo": "claude-code",
+          "ownership": "fork",
+          "lastCommit": "2026-04-01",
+          "files": 12,
+          "examples": [
+            "examples/hooks/bash_command_validator_example.py",
+            "plugins/hookify/core/__init__.py",
+            "plugins/hookify/core/config_loader.py"
+          ]
+        },
+        {
+          "repo": "ultimate-devops-project-demo",
+          "ownership": "fork",
+          "lastCommit": "2025-02-12",
+          "files": 7,
+          "examples": [
+            "internal/tools/sanitycheck.py",
+            "src/load-generator/locustfile.py",
+            "src/recommendation/demo_pb2.py"
+          ]
+        },
+        {
+          "repo": "terraform-provider-azurerm",
+          "ownership": "fork",
+          "lastCommit": "2023-09-28",
+          "files": 2,
+          "examples": [
+            "examples/app-service/function-python/SampleApp/PythonSampleApp/__init__.py",
+            "examples/arckubernetes/testdata/install_agent.py"
+          ]
+        },
+        {
+          "repo": "LambdastartstopInstance",
+          "ownership": "fork",
+          "lastCommit": "2022-02-11",
+          "files": 2,
+          "examples": [
+            "StartLambdaFunction.py",
+            "StopLambdaFunction.py"
+          ]
+        }
+      ],
+      "declaredOnlyIn": []
+    },
+    {
+      "name": "Playwright",
+      "category": "Development Tools",
+      "status": "active",
+      "score": 34.7,
+      "icon": null,
+      "mark": "PW",
+      "evidence": [
+        {
+          "repo": "sarvix-core-app",
+          "ownership": "shared",
+          "lastCommit": "2026-12-22",
+          "files": 7,
+          "examples": [
+            "web/e2e/cashflow.spec.ts",
+            "web/e2e/helpers.ts",
+            "web/e2e/membership.spec.ts"
+          ]
+        },
+        {
+          "repo": "creative-lab",
+          "ownership": "authored",
+          "lastCommit": "2026-12-12",
+          "files": 17,
+          "examples": [
+            "studio-web/e2e/auto-editor.spec.ts",
+            "studio-web/e2e/auto-styles.spec.ts",
+            "studio-web/e2e/brand-kits.spec.ts"
+          ]
+        },
+        {
+          "repo": "sarvam-maya-core",
+          "ownership": "authored",
+          "lastCommit": "2026-12-11",
+          "files": 6,
+          "examples": [
+            "apps/web/e2e/a11y.spec.ts",
+            "apps/web/e2e/csp.spec.ts",
+            "apps/web/e2e/helpers.ts"
+          ]
+        },
+        {
+          "repo": "origincheck",
+          "ownership": "authored",
+          "lastCommit": "2026-10-22",
+          "files": 2,
+          "examples": [
+            "web/e2e/app.spec.ts",
+            "web/playwright.config.ts"
+          ]
+        }
+      ],
+      "declaredOnlyIn": []
+    },
+    {
+      "name": "Tailwind CSS",
+      "category": "Frameworks & Libraries",
+      "status": "active",
+      "score": 32,
+      "icon": "siTailwindcss",
+      "mark": "TW",
+      "evidence": [
+        {
+          "repo": "sarvix-core-app",
+          "ownership": "shared",
+          "lastCommit": "2026-12-22",
+          "files": 1,
+          "examples": [
+            "web/src/app/globals.css"
+          ]
+        },
+        {
+          "repo": "creative-lab",
+          "ownership": "authored",
+          "lastCommit": "2026-12-12",
+          "files": 1,
+          "examples": [
+            "studio-web/src/style.css"
+          ]
+        },
+        {
+          "repo": "sarvam-maya-core",
+          "ownership": "authored",
+          "lastCommit": "2026-12-11",
+          "files": 1,
+          "examples": [
+            "apps/web/src/app/globals.css"
+          ]
+        },
+        {
+          "repo": "origincheck",
+          "ownership": "authored",
+          "lastCommit": "2026-10-22",
+          "files": 1,
+          "examples": [
+            "web/src/app/globals.css"
+          ]
+        },
+        {
+          "repo": "ai-website-cloner-template",
+          "ownership": "fork",
+          "lastCommit": "2026-10-05",
+          "files": 1,
+          "examples": [
+            "src/app/globals.css"
+          ]
+        },
+        {
+          "repo": "ultimate-devops-project-demo",
+          "ownership": "fork",
+          "lastCommit": "2025-02-12",
+          "files": 1,
+          "examples": [
+            "src/flagd-ui/src/app/globals.css"
+          ]
+        }
+      ],
+      "declaredOnlyIn": []
+    },
+    {
+      "name": "Next.js",
+      "category": "Frameworks & Libraries",
+      "status": "active",
+      "score": 27.4,
+      "icon": "siNextdotjs",
+      "mark": "NX",
+      "evidence": [
+        {
+          "repo": "sarvix-core-app",
+          "ownership": "shared",
+          "lastCommit": "2026-12-22",
+          "files": 55,
+          "examples": [
+            "web/next.config.ts",
+            "web/src/app/(app)/admin/page.tsx",
+            "web/src/app/(app)/menu/page.tsx"
+          ]
+        },
+        {
+          "repo": "sarvam-maya-core",
+          "ownership": "authored",
+          "lastCommit": "2026-12-11",
+          "files": 164,
+          "examples": [
+            "apps/web/src/app/(dashboard)/account/page.tsx",
+            "apps/web/src/app/(dashboard)/banking/page.tsx",
+            "apps/web/src/app/(dashboard)/cashflow/page.tsx"
+          ]
+        },
+        {
+          "repo": "origincheck",
+          "ownership": "authored",
+          "lastCommit": "2026-10-22",
+          "files": 3,
+          "examples": [
+            "web/next.config.ts",
+            "web/src/app/guide/page.tsx",
+            "web/src/app/layout.tsx"
+          ]
+        },
+        {
+          "repo": "ai-website-cloner-template",
+          "ownership": "fork",
+          "lastCommit": "2026-10-05",
+          "files": 2,
+          "examples": [
+            "next.config.ts",
+            "src/app/layout.tsx"
+          ]
+        },
+        {
+          "repo": "ultimate-devops-project-demo",
+          "ownership": "fork",
+          "lastCommit": "2025-02-12",
+          "files": 31,
+          "examples": [
+            "src/flagd-ui/src/app/api/read-file/route.ts",
+            "src/flagd-ui/src/app/api/write-to-file/route.ts",
+            "src/flagd-ui/src/components/nav/NavBar.tsx"
+          ]
+        }
+      ],
+      "declaredOnlyIn": []
+    },
+    {
+      "name": "ESLint",
+      "category": "Development Tools",
+      "status": "active",
+      "score": 21.6,
+      "icon": "siEslint",
+      "mark": "ES",
+      "evidence": [
+        {
+          "repo": "sarvix-core-app",
+          "ownership": "shared",
+          "lastCommit": "2026-12-22",
+          "files": 1,
+          "examples": [
+            "web/eslint.config.mjs"
+          ]
+        },
+        {
+          "repo": "creative-lab",
+          "ownership": "authored",
+          "lastCommit": "2026-12-12",
+          "files": 1,
+          "examples": [
+            "studio-web/eslint.config.mjs"
+          ]
+        },
+        {
+          "repo": "origincheck",
+          "ownership": "authored",
+          "lastCommit": "2026-10-22",
+          "files": 1,
+          "examples": [
+            "web/eslint.config.mjs"
+          ]
+        },
+        {
+          "repo": "ai-website-cloner-template",
+          "ownership": "fork",
+          "lastCommit": "2026-10-05",
+          "files": 1,
+          "examples": [
+            "eslint.config.mjs"
+          ]
+        },
+        {
+          "repo": "ultimate-devops-project-demo",
+          "ownership": "fork",
+          "lastCommit": "2025-02-12",
+          "files": 3,
+          "examples": [
+            "src/flagd-ui/.eslintrc.json",
+            "src/frontend/.eslintrc",
+            "src/react-native-app/.eslintrc.js"
+          ]
+        }
+      ],
+      "declaredOnlyIn": []
+    },
+    {
+      "name": "npm audit",
+      "category": "Security & AppSec",
+      "status": "active",
+      "score": 21.6,
+      "icon": "siNpm",
+      "mark": "NPM",
+      "evidence": [
+        {
+          "repo": "sarvix-core-app",
+          "ownership": "shared",
+          "lastCommit": "2026-12-22",
+          "files": 4,
+          "examples": [
+            ".github/workflows/ci.yml",
+            ".github/workflows/prod-vps.yml",
+            ".github/workflows/prod.yml"
+          ]
+        },
+        {
+          "repo": "creative-lab",
+          "ownership": "authored",
+          "lastCommit": "2026-12-12",
+          "files": 1,
+          "examples": [
+            ".github/workflows/tests.yml"
+          ]
+        },
+        {
+          "repo": "sarvam-maya-core",
+          "ownership": "authored",
+          "lastCommit": "2026-12-11",
+          "files": 1,
+          "examples": [
+            ".github/workflows/security-audit.yml"
+          ]
+        }
+      ],
+      "declaredOnlyIn": []
+    },
+    {
+      "name": "Vite",
+      "category": "Development Tools",
+      "status": "active",
+      "score": 21.6,
+      "icon": "siVite",
+      "mark": "VI",
+      "evidence": [
+        {
+          "repo": "creative-lab",
+          "ownership": "authored",
+          "lastCommit": "2026-12-12",
+          "files": 1,
+          "examples": [
+            "studio-web/vite.config.ts"
+          ]
+        },
+        {
+          "repo": "my-fitness-app",
+          "ownership": "authored",
+          "lastCommit": "2026-06-23",
+          "files": 1,
+          "examples": [
+            "vite.config.js"
+          ]
+        }
+      ],
+      "declaredOnlyIn": []
+    },
+    {
+      "name": "Java",
+      "category": "Programming Languages",
+      "status": "past",
+      "score": 18.5,
+      "icon": "siOpenjdk",
+      "mark": "JV",
+      "evidence": [
+        {
+          "repo": "ultimate-devops-project-demo",
+          "ownership": "fork",
+          "lastCommit": "2025-02-12",
+          "files": 4,
+          "examples": [
+            "src/ad/src/main/java/oteldemo/AdService.java",
+            "src/ad/src/main/java/oteldemo/problempattern/CPULoad.java",
+            "src/ad/src/main/java/oteldemo/problempattern/GarbageCollectionTrigger.java"
+          ]
+        },
+        {
+          "repo": "docker-spring-boot-java-web-service-example",
+          "ownership": "fork",
+          "lastCommit": "2019-01-17",
+          "files": 3,
+          "examples": [
+            "src/main/java/com/levo/dockerexample/DockerApp.java",
+            "src/main/java/com/levo/dockerexample/controller/HelloController.java",
+            "src/test/java/com/levo/dockerexample/PlaceHolderForTest.java"
+          ]
+        },
+        {
+          "repo": "customerbank",
+          "ownership": "fork",
+          "lastCommit": "2023-03-03",
+          "files": 8,
+          "examples": [
+            "CBMS-Project/Intern_project backend/src/main/java/com/example/intern/InternProjectApplication.java",
+            "CBMS-Project/Intern_project backend/src/main/java/com/example/intern/controller/BankController.java",
+            "CBMS-Project/Intern_project backend/src/main/java/com/example/intern/controller/CustomerController.java"
+          ]
+        },
+        {
+          "repo": "java-test-sonarqube",
+          "ownership": "authored",
+          "lastCommit": "2023-07-07",
+          "files": 2,
+          "examples": [
+            "src/main/java/com/example/sample/GreetingController.java",
+            "src/test/java/com/example/GreetingControllerTest.java"
+          ]
+        },
+        {
+          "repo": "Dockerfile-sample",
+          "ownership": "authored",
+          "lastCommit": "2023-07-06",
+          "files": 2,
+          "examples": [
+            "src/main/java/com/example/sample/GreetingController.java",
+            "src/test/java/com/example/GreetingControllerTest.java"
+          ]
+        },
+        {
+          "repo": "java-Azurewebapp-sample",
+          "ownership": "authored",
+          "lastCommit": "2023-07-05",
+          "files": 2,
+          "examples": [
+            "src/main/java/ms/kenchen/Calculator/CalculatorResponse.java",
+            "src/main/java/ms/kenchen/Calculator/CalculatorService.java"
+          ]
+        },
+        {
+          "repo": "java-test",
+          "ownership": "shared",
+          "lastCommit": "2023-06-30",
+          "files": 2,
+          "examples": [
+            "src/main/java/com/example/sample/GreetingController.java",
+            "src/test/java/com/example/GreetingControllerTest.java"
+          ]
+        },
+        {
+          "repo": "java-sample",
+          "ownership": "authored",
+          "lastCommit": "2023-06-30",
+          "files": 2,
+          "examples": [
+            "src/main/java/com/example/sample/GreetingController.java",
+            "src/test/java/com/example/GreetingControllerTest.java"
+          ]
+        },
+        {
+          "repo": "simpleCICDPIPELINE",
+          "ownership": "authored",
+          "lastCommit": "2021-06-22",
+          "files": 2,
+          "examples": [
+            "server/src/main/java/com/example/Greeter.java",
+            "server/src/test/java/com/example/TestGreeter.java"
+          ]
+        },
+        {
+          "repo": "java-springboot",
+          "ownership": "shared",
+          "lastCommit": "2023-06-21",
+          "files": 5,
+          "examples": [
+            "src/main/java/com/example/bermtec/Application.java",
+            "src/main/java/com/example/bermtec/GreetingController.java",
+            "src/main/java/com/example/bermtec/WelcomeController.java"
+          ]
+        },
+        {
+          "repo": "maven-1",
+          "ownership": "fork",
+          "lastCommit": "2021-12-16",
+          "files": 2,
+          "examples": [
+            "server/src/main/java/com/example/Greeter.java",
+            "server/src/test/java/com/example/TestGreeter.java"
+          ]
+        },
+        {
+          "repo": "PetClinic",
+          "ownership": "fork",
+          "lastCommit": "2019-03-05",
+          "files": 56,
+          "examples": [
+            "src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java",
+            "src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java",
+            "src/main/java/org/springframework/samples/petclinic/model/Owner.java"
+          ]
+        },
+        {
+          "repo": "hello-world",
+          "ownership": "fork",
+          "lastCommit": "2021-07-15",
+          "files": 2,
+          "examples": [
+            "server/src/main/java/com/example/Greeter.java",
+            "server/src/test/java/com/example/TestGreeter.java"
+          ]
+        },
+        {
+          "repo": "maven",
+          "ownership": "copied",
+          "lastCommit": "2021-05-23",
+          "files": 2,
+          "examples": [
+            "src/main/java/mavenjenkins/application/App.java",
+            "src/test/java/mavenjenkins/application/AppTest.java"
+          ]
+        }
+      ],
+      "declaredOnlyIn": []
+    },
+    {
+      "name": "Jenkins",
+      "category": "DevOps & CI/CD",
+      "status": "past",
+      "score": 18.3,
+      "icon": "siJenkins",
+      "mark": "JK",
+      "evidence": [
+        {
+          "repo": "java-test-sonarqube",
+          "ownership": "authored",
+          "lastCommit": "2023-07-07",
+          "files": 1,
+          "examples": [
+            "Jenkinsfile"
+          ]
+        },
+        {
+          "repo": "Dockerfile-sample",
+          "ownership": "authored",
+          "lastCommit": "2023-07-06",
+          "files": 1,
+          "examples": [
+            "Jenkinsfile"
+          ]
+        },
+        {
+          "repo": "java-Azurewebapp-sample",
+          "ownership": "authored",
+          "lastCommit": "2023-07-05",
+          "files": 5,
+          "examples": [
+            "Jenkinsfile",
+            "Jenkinsfile2",
+            "Jenkinsfile_container_plugin"
+          ]
+        },
+        {
+          "repo": "java-test",
+          "ownership": "shared",
+          "lastCommit": "2023-06-30",
+          "files": 1,
+          "examples": [
+            "Jenkinsfile"
+          ]
+        },
+        {
+          "repo": "java-sample",
+          "ownership": "authored",
+          "lastCommit": "2023-06-30",
+          "files": 1,
+          "examples": [
+            "Jenkinsfile"
+          ]
+        },
+        {
+          "repo": "aws-lambda-deploy",
+          "ownership": "fork",
+          "lastCommit": "2019-01-13",
+          "files": 1,
+          "examples": [
+            "jenkinsfile"
+          ]
+        },
+        {
+          "repo": "java-springboot",
+          "ownership": "shared",
+          "lastCommit": "2023-06-21",
+          "files": 1,
+          "examples": [
+            "Jenkinsfile"
+          ]
+        },
+        {
+          "repo": "maven-1",
+          "ownership": "fork",
+          "lastCommit": "2021-12-16",
+          "files": 1,
+          "examples": [
+            "Jenkinsfile"
+          ]
+        },
+        {
+          "repo": "jenkinspipelinedemo",
+          "ownership": "authored",
+          "lastCommit": "2023-05-23",
+          "files": 1,
+          "examples": [
+            "jenkinsfile"
+          ]
+        },
+        {
+          "repo": "PetClinic",
+          "ownership": "fork",
+          "lastCommit": "2019-03-05",
+          "files": 1,
+          "examples": [
+            "Jenkinsfile"
+          ]
+        }
+      ],
+      "declaredOnlyIn": []
+    },
+    {
+      "name": "Maven",
+      "category": "DevOps & CI/CD",
+      "status": "past",
+      "score": 18,
+      "icon": "siApachemaven",
+      "mark": "MVN",
+      "evidence": [
+        {
+          "repo": "docker-spring-boot-java-web-service-example",
+          "ownership": "fork",
+          "lastCommit": "2019-01-17",
+          "files": 1,
+          "examples": [
+            "pom.xml"
+          ]
+        },
+        {
+          "repo": "terraform-provider-azurerm",
+          "ownership": "fork",
+          "lastCommit": "2023-09-28",
+          "files": 1,
+          "examples": [
+            ".teamcity/pom.xml"
+          ]
+        },
+        {
+          "repo": "customerbank",
+          "ownership": "fork",
+          "lastCommit": "2023-03-03",
+          "files": 1,
+          "examples": [
+            "CBMS-Project/Intern_project backend/pom.xml"
+          ]
+        },
+        {
+          "repo": "java-test-sonarqube",
+          "ownership": "authored",
+          "lastCommit": "2023-07-07",
+          "files": 1,
+          "examples": [
+            "pom.xml"
+          ]
+        },
+        {
+          "repo": "Dockerfile-sample",
+          "ownership": "authored",
+          "lastCommit": "2023-07-06",
+          "files": 1,
+          "examples": [
+            "pom.xml"
+          ]
+        },
+        {
+          "repo": "java-Azurewebapp-sample",
+          "ownership": "authored",
+          "lastCommit": "2023-07-05",
+          "files": 1,
+          "examples": [
+            "pom.xml"
+          ]
+        },
+        {
+          "repo": "java-test",
+          "ownership": "shared",
+          "lastCommit": "2023-06-30",
+          "files": 1,
+          "examples": [
+            "pom.xml"
+          ]
+        },
+        {
+          "repo": "java-sample",
+          "ownership": "authored",
+          "lastCommit": "2023-06-30",
+          "files": 1,
+          "examples": [
+            "pom.xml"
+          ]
+        },
+        {
+          "repo": "simpleCICDPIPELINE",
+          "ownership": "authored",
+          "lastCommit": "2021-06-22",
+          "files": 3,
+          "examples": [
+            "pom.xml",
+            "server/pom.xml",
+            "webapp/pom.xml"
+          ]
+        },
+        {
+          "repo": "java-springboot",
+          "ownership": "shared",
+          "lastCommit": "2023-06-21",
+          "files": 1,
+          "examples": [
+            "pom.xml"
+          ]
+        },
+        {
+          "repo": "maven-1",
+          "ownership": "fork",
+          "lastCommit": "2021-12-16",
+          "files": 3,
+          "examples": [
+            "pom.xml",
+            "server/pom.xml",
+            "webapp/pom.xml"
+          ]
+        },
+        {
+          "repo": "PetClinic",
+          "ownership": "fork",
+          "lastCommit": "2019-03-05",
+          "files": 1,
+          "examples": [
+            "pom.xml"
+          ]
+        },
+        {
+          "repo": "hello-world",
+          "ownership": "fork",
+          "lastCommit": "2021-07-15",
+          "files": 3,
+          "examples": [
+            "pom.xml",
+            "server/pom.xml",
+            "webapp/pom.xml"
+          ]
+        },
+        {
+          "repo": "maven",
+          "ownership": "copied",
+          "lastCommit": "2021-05-23",
+          "files": 1,
+          "examples": [
+            "pom.xml"
+          ]
+        }
+      ],
+      "declaredOnlyIn": []
+    },
+    {
+      "name": "Docker",
+      "category": "Containers & Orchestration",
+      "status": "past",
+      "score": 17.6,
+      "icon": "siDocker",
+      "mark": "DK",
+      "evidence": [
+        {
+          "repo": "sarvix-core-app",
+          "ownership": "shared",
+          "lastCommit": "2026-12-22",
+          "files": 2,
+          "examples": [
+            "deploy/vps/backup.Dockerfile",
+            "web/Dockerfile"
+          ]
+        },
+        {
+          "repo": "ai-website-cloner-template",
+          "ownership": "fork",
+          "lastCommit": "2026-10-05",
+          "files": 2,
+          "examples": [
+            "Dockerfile",
+            "Dockerfile.dev"
+          ]
+        },
+        {
+          "repo": "claude-code",
+          "ownership": "fork",
+          "lastCommit": "2026-04-01",
+          "files": 1,
+          "examples": [
+            ".devcontainer/Dockerfile"
+          ]
+        },
+        {
+          "repo": "ultimate-devops-project-demo",
+          "ownership": "fork",
+          "lastCommit": "2025-02-12",
+          "files": 25,
+          "examples": [
+            "src/accounting/Dockerfile",
+            "src/ad/Dockerfile",
+            "src/cart/src/Dockerfile"
+          ]
+        },
+        {
+          "repo": "docker-spring-boot-java-web-service-example",
+          "ownership": "fork",
+          "lastCommit": "2019-01-17",
+          "files": 1,
+          "examples": [
+            "Dockerfile"
+          ]
+        },
+        {
+          "repo": "dotnet",
+          "ownership": "authored",
+          "lastCommit": "2023-08-03",
+          "files": 1,
+          "examples": [
+            "Dockerfile"
+          ]
+        },
+        {
+          "repo": "Scratch",
+          "ownership": "authored",
+          "lastCommit": "2023-07-11",
+          "files": 1,
+          "examples": [
+            "Dockerfile.yml"
+          ]
+        },
+        {
+          "repo": "dotnetdemo",
+          "ownership": "shared",
+          "lastCommit": "2023-07-08",
+          "files": 1,
+          "examples": [
+            "Dockerfile"
+          ]
+        },
+        {
+          "repo": "Dockerfile-sample",
+          "ownership": "authored",
+          "lastCommit": "2023-07-06",
+          "files": 1,
+          "examples": [
+            "Dockerfile"
+          ]
+        },
+        {
+          "repo": "java-Azurewebapp-sample",
+          "ownership": "authored",
+          "lastCommit": "2023-07-05",
+          "files": 1,
+          "examples": [
+            "Dockerfile"
+          ]
+        },
+        {
+          "repo": "simpleCICDPIPELINE",
+          "ownership": "authored",
+          "lastCommit": "2021-06-22",
+          "files": 1,
+          "examples": [
+            "Dockerfile"
+          ]
+        },
+        {
+          "repo": "aws-lambda-deploy",
+          "ownership": "fork",
+          "lastCommit": "2019-01-13",
+          "files": 1,
+          "examples": [
+            "dockerfile"
+          ]
+        },
+        {
+          "repo": "hello-world",
+          "ownership": "fork",
+          "lastCommit": "2021-07-15",
+          "files": 1,
+          "examples": [
+            "Dockerfile"
+          ]
+        },
+        {
+          "repo": "Simple-DevOps-Project",
+          "ownership": "fork",
+          "lastCommit": "2021-02-28",
+          "files": 2,
+          "examples": [
+            "Jenkins_Jobs/Dockerfile.txt",
+            "Kubernetes/Dockerfile"
+          ]
+        }
+      ],
+      "declaredOnlyIn": []
+    },
+    {
+      "name": "Dart",
+      "category": "Programming Languages",
+      "status": "active",
+      "score": 16.7,
+      "icon": "siDart",
+      "mark": "DART",
+      "evidence": [
+        {
+          "repo": "sarvix-core-app",
+          "ownership": "shared",
+          "lastCommit": "2026-12-22",
+          "files": 111,
+          "examples": [
+            "mobile/lib/api/api_client.dart",
+            "mobile/lib/api/cashflow.dart",
+            "mobile/lib/api/files.dart"
+          ]
+        },
+        {
+          "repo": "sarvam-maya-core",
+          "ownership": "authored",
+          "lastCommit": "2026-12-11",
+          "files": 100,
+          "examples": [
+            "apps/mobile/lib/app_info.dart",
+            "apps/mobile/lib/data/brand_search.dart",
+            "apps/mobile/lib/data/brands.g.dart"
+          ]
+        }
+      ],
+      "declaredOnlyIn": []
+    },
+    {
+      "name": "SQL",
+      "category": "Programming Languages",
+      "status": "active",
+      "score": 16.3,
+      "icon": null,
+      "mark": "SQL",
+      "evidence": [
+        {
+          "repo": "sarvix-core-app",
+          "ownership": "shared",
+          "lastCommit": "2026-12-22",
+          "files": 15,
+          "examples": [
+            "web/prisma/migrations/20261209044617_init/migration.sql",
+            "web/prisma/migrations/20261209052746_accounts/migration.sql",
+            "web/prisma/migrations/20261209063103_productivity/migration.sql"
+          ]
+        },
+        {
+          "repo": "sarvam-maya-core",
+          "ownership": "authored",
+          "lastCommit": "2026-12-11",
+          "files": 78,
+          "examples": [
+            "apps/web/prisma/migrations/20260918000030_init/migration.sql",
+            "apps/web/prisma/migrations/20260918000100_add_tasks/migration.sql",
+            "apps/web/prisma/migrations/20260918000200_add_profile_settings/migration.sql"
+          ]
+        },
+        {
+          "repo": "customerbank",
+          "ownership": "fork",
+          "lastCommit": "2023-03-03",
+          "files": 2,
+          "examples": [
+            "CBMS-Project/MySQL DB/dumps/Dump20230303/intern_bank.sql",
+            "CBMS-Project/MySQL DB/dumps/Dump20230303/intern_customers.sql"
+          ]
+        },
+        {
+          "repo": "PetClinic",
+          "ownership": "fork",
+          "lastCommit": "2019-03-05",
+          "files": 4,
+          "examples": [
+            "src/main/resources/db/hsqldb/initDB.sql",
+            "src/main/resources/db/hsqldb/populateDB.sql",
+            "src/main/resources/db/mysql/initDB.sql"
+          ]
+        }
+      ],
+      "declaredOnlyIn": []
+    },
+    {
+      "name": "Vitest",
+      "category": "Development Tools",
+      "status": "active",
+      "score": 14.9,
+      "icon": "siVitest",
+      "mark": "VT",
+      "evidence": [
+        {
+          "repo": "sarvix-core-app",
+          "ownership": "shared",
+          "lastCommit": "2026-12-22",
+          "files": 39,
+          "examples": [
+            "web/src/lib/format.test.ts",
+            "web/src/lib/money.test.ts",
+            "web/src/lib/offline/engine.test.ts"
+          ]
+        },
+        {
+          "repo": "origincheck",
+          "ownership": "authored",
+          "lastCommit": "2026-10-22",
+          "files": 29,
+          "examples": [
+            "web/src/components/RewriteTab.test.ts",
+            "web/src/components/remedies.test.ts",
+            "web/src/lib/aiScore.test.ts"
+          ]
+        }
+      ],
+      "declaredOnlyIn": []
+    },
+    {
+      "name": "FastAPI",
+      "category": "Frameworks & Libraries",
+      "status": "active",
+      "score": 14.6,
+      "icon": "siFastapi",
+      "mark": "FA",
+      "evidence": [
+        {
+          "repo": "creative-lab",
+          "ownership": "authored",
+          "lastCommit": "2026-12-12",
+          "files": 24,
+          "examples": [
+            "auto_broll.py",
+            "auto_editor.py",
+            "auto_styles.py"
+          ]
+        }
+      ],
+      "declaredOnlyIn": []
+    },
+    {
+      "name": "Shell",
+      "category": "Programming Languages",
+      "status": "active",
+      "score": 14.6,
+      "icon": "siGnubash",
+      "mark": "SH",
+      "evidence": [
+        {
+          "repo": "sarvix-core-app",
+          "ownership": "shared",
+          "lastCommit": "2026-12-22",
+          "files": 7,
+          "examples": [
+            "deploy/vps/bin/backup-to-r2.sh",
+            "deploy/vps/bin/deploy.sh",
+            "deploy/vps/bin/install.sh"
+          ]
+        },
+        {
+          "repo": "sarvam-maya-core",
+          "ownership": "authored",
+          "lastCommit": "2026-12-11",
+          "files": 1,
+          "examples": [
+            "apps/web/scripts/pre-push.sh"
+          ]
+        },
+        {
+          "repo": "claude-code",
+          "ownership": "fork",
+          "lastCommit": "2026-04-01",
+          "files": 18,
+          "examples": [
+            ".devcontainer/init-firewall.sh",
+            "plugins/explanatory-output-style/hooks-handlers/session-start.sh",
+            "plugins/learning-output-style/hooks-handlers/session-start.sh"
+          ]
+        },
+        {
+          "repo": "ultimate-devops-project-demo",
+          "ownership": "fork",
+          "lastCommit": "2025-02-12",
+          "files": 2,
+          "examples": [
+            "docker-gen-proto.sh",
+            "ide-gen-proto.sh"
+          ]
+        },
+        {
+          "repo": "terraform-provider-azurerm",
+          "ownership": "fork",
+          "lastCommit": "2023-09-28",
+          "files": 11,
+          "examples": [
+            "examples/virtual-machines/virtual_machine/2-vms-loadbalancer-lbrules/deploy.ci.sh",
+            "examples/virtual-machines/virtual_machine/2-vms-loadbalancer-lbrules/deploy.mac.sh",
+            "examples/virtual-machines/virtual_machine/encrypt-running-linux-vm/deploy.ci.sh"
+          ]
+        },
+        {
+          "repo": "java-Azurewebapp-sample",
+          "ownership": "authored",
+          "lastCommit": "2023-07-05",
+          "files": 1,
+          "examples": [
+            "build.sh"
+          ]
+        },
+        {
+          "repo": "aws-lambda-deploy",
+          "ownership": "fork",
+          "lastCommit": "2019-01-13",
+          "files": 1,
+          "examples": [
+            "entrypoint.sh"
+          ]
+        },
+        {
+          "repo": "devops-directive-terraform-course",
+          "ownership": "fork",
+          "lastCommit": "2023-01-13",
+          "files": 1,
+          "examples": [
+            "08-testing/tests/bash/hello_world_test.sh"
+          ]
+        }
+      ],
+      "declaredOnlyIn": []
+    },
+    {
+      "name": "AWS",
+      "category": "Cloud Platforms",
+      "status": "past",
+      "score": 11,
+      "icon": null,
+      "mark": "AWS",
+      "evidence": [
+        {
+          "repo": "sarvix-core-app",
+          "ownership": "shared",
+          "lastCommit": "2026-12-22",
+          "files": 3,
+          "examples": [
+            ".github/workflows/backup.yml",
+            ".github/workflows/prod.yml",
+            ".github/workflows/restore-test.yml"
+          ]
+        },
+        {
+          "repo": "Dockerfile-sample",
+          "ownership": "authored",
+          "lastCommit": "2023-07-06",
+          "files": 1,
+          "examples": [
+            "Jenkinsfile"
+          ]
+        },
+        {
+          "repo": "java-sample",
+          "ownership": "authored",
+          "lastCommit": "2023-06-30",
+          "files": 1,
+          "examples": [
+            "Jenkinsfile"
+          ]
+        },
+        {
+          "repo": "angular-ui-1",
+          "ownership": "fork",
+          "lastCommit": "2023-06-28",
+          "files": 1,
+          "examples": [
+            "package.json"
+          ]
+        },
+        {
+          "repo": "Angular-UI",
+          "ownership": "authored",
+          "lastCommit": "2023-06-29",
+          "files": 1,
+          "examples": [
+            "package.json"
+          ]
+        },
+        {
+          "repo": "aws-lambda-deploy",
+          "ownership": "fork",
+          "lastCommit": "2019-01-13",
+          "files": 1,
+          "examples": [
+            "terraform/backend.tf"
+          ]
+        },
+        {
+          "repo": "devops-directive-terraform-course",
+          "ownership": "fork",
+          "lastCommit": "2023-01-13",
+          "files": 13,
+          "examples": [
+            "02-overview/main.tf",
+            "03-basics/aws-backend/main.tf",
+            "03-basics/terraform-cloud-backend/main.tf"
+          ]
+        }
+      ],
+      "declaredOnlyIn": []
+    },
+    {
+      "name": "Dependabot",
+      "category": "Security & AppSec",
+      "status": "active",
+      "score": 11,
+      "icon": "siDependabot",
+      "mark": "DB",
+      "evidence": [
+        {
+          "repo": "sarvam-maya-core",
+          "ownership": "authored",
+          "lastCommit": "2026-12-11",
+          "files": 1,
+          "examples": [
+            ".github/dependabot.yml"
+          ]
+        }
+      ],
+      "declaredOnlyIn": []
+    },
+    {
+      "name": "Flutter",
+      "category": "Frameworks & Libraries",
+      "status": "active",
+      "score": 11,
+      "icon": "siFlutter",
+      "mark": "FL",
+      "evidence": [
+        {
+          "repo": "sarvix-core-app",
+          "ownership": "shared",
+          "lastCommit": "2026-12-22",
+          "files": 1,
+          "examples": [
+            "mobile/pubspec.yaml"
+          ]
+        },
+        {
+          "repo": "sarvam-maya-core",
+          "ownership": "authored",
+          "lastCommit": "2026-12-11",
+          "files": 1,
+          "examples": [
+            "apps/mobile/pubspec.yaml"
+          ]
+        }
+      ],
+      "declaredOnlyIn": []
+    },
+    {
+      "name": "Gitleaks",
+      "category": "Security & AppSec",
+      "status": "active",
+      "score": 11,
+      "icon": null,
+      "mark": "GL",
+      "evidence": [
+        {
+          "repo": "sarvix-core-app",
+          "ownership": "shared",
+          "lastCommit": "2026-12-22",
+          "files": 4,
+          "examples": [
+            ".github/workflows/ci.yml",
+            ".github/workflows/prod-vps.yml",
+            ".github/workflows/prod.yml"
+          ]
+        },
+        {
+          "repo": "sarvam-maya-core",
+          "ownership": "authored",
+          "lastCommit": "2026-12-11",
+          "files": 1,
+          "examples": [
+            ".github/workflows/secrets.yml"
+          ]
+        }
+      ],
+      "declaredOnlyIn": []
+    },
+    {
+      "name": "PostgreSQL",
+      "category": "Databases",
+      "status": "active",
+      "score": 11,
+      "icon": "siPostgresql",
+      "mark": "PG",
+      "evidence": [
+        {
+          "repo": "sarvix-core-app",
+          "ownership": "shared",
+          "lastCommit": "2026-12-22",
+          "files": 3,
+          "examples": [
+            "deploy/vps/compose.yml",
+            "docker-compose.yml",
+            "web/prisma/schema.prisma"
+          ]
+        },
+        {
+          "repo": "sarvam-maya-core",
+          "ownership": "authored",
+          "lastCommit": "2026-12-11",
+          "files": 1,
+          "examples": [
+            "apps/web/prisma/schema.prisma"
+          ]
+        }
+      ],
+      "declaredOnlyIn": []
+    },
+    {
+      "name": "Prisma",
+      "category": "Databases",
+      "status": "active",
+      "score": 11,
+      "icon": "siPrisma",
+      "mark": "PR",
+      "evidence": [
+        {
+          "repo": "sarvix-core-app",
+          "ownership": "shared",
+          "lastCommit": "2026-12-22",
+          "files": 1,
+          "examples": [
+            "web/prisma/schema.prisma"
+          ]
+        },
+        {
+          "repo": "sarvam-maya-core",
+          "ownership": "authored",
+          "lastCommit": "2026-12-11",
+          "files": 1,
+          "examples": [
+            "apps/web/prisma/schema.prisma"
+          ]
+        }
+      ],
+      "declaredOnlyIn": []
+    },
+    {
+      "name": "Spring Boot",
+      "category": "Frameworks & Libraries",
+      "status": "past",
+      "score": 11,
+      "icon": "siSpringboot",
+      "mark": "SB",
+      "evidence": [
+        {
+          "repo": "docker-spring-boot-java-web-service-example",
+          "ownership": "fork",
+          "lastCommit": "2019-01-17",
+          "files": 1,
+          "examples": [
+            "pom.xml"
+          ]
+        },
+        {
+          "repo": "customerbank",
+          "ownership": "fork",
+          "lastCommit": "2023-03-03",
+          "files": 1,
+          "examples": [
+            "CBMS-Project/Intern_project backend/pom.xml"
+          ]
+        },
+        {
+          "repo": "java-test-sonarqube",
+          "ownership": "authored",
+          "lastCommit": "2023-07-07",
+          "files": 1,
+          "examples": [
+            "pom.xml"
+          ]
+        },
+        {
+          "repo": "Dockerfile-sample",
+          "ownership": "authored",
+          "lastCommit": "2023-07-06",
+          "files": 1,
+          "examples": [
+            "pom.xml"
+          ]
+        },
+        {
+          "repo": "java-test",
+          "ownership": "shared",
+          "lastCommit": "2023-06-30",
+          "files": 1,
+          "examples": [
+            "pom.xml"
+          ]
+        },
+        {
+          "repo": "java-sample",
+          "ownership": "authored",
+          "lastCommit": "2023-06-30",
+          "files": 1,
+          "examples": [
+            "pom.xml"
+          ]
+        },
+        {
+          "repo": "java-springboot",
+          "ownership": "shared",
+          "lastCommit": "2023-06-21",
+          "files": 1,
+          "examples": [
+            "pom.xml"
+          ]
+        },
+        {
+          "repo": "PetClinic",
+          "ownership": "fork",
+          "lastCommit": "2019-03-05",
+          "files": 1,
+          "examples": [
+            "pom.xml"
+          ]
+        }
+      ],
+      "declaredOnlyIn": []
+    },
+    {
+      "name": "Vercel",
+      "category": "Cloud Platforms",
+      "status": "active",
+      "score": 11,
+      "icon": "siVercel",
+      "mark": "VC",
+      "evidence": [
+        {
+          "repo": "sarvix-core-app",
+          "ownership": "shared",
+          "lastCommit": "2026-12-22",
+          "files": 2,
+          "examples": [
+            ".vercelignore",
+            "web/vercel.json"
+          ]
+        },
+        {
+          "repo": "sarvam-maya-core",
+          "ownership": "authored",
+          "lastCommit": "2026-12-11",
+          "files": 1,
+          "examples": [
+            "apps/web/vercel.json"
+          ]
+        }
+      ],
+      "declaredOnlyIn": []
+    },
+    {
+      "name": "Zod",
+      "category": "Frameworks & Libraries",
+      "status": "active",
+      "score": 11,
+      "icon": "siZod",
+      "mark": "ZOD",
+      "evidence": [
+        {
+          "repo": "sarvix-core-app",
+          "ownership": "shared",
+          "lastCommit": "2026-12-22",
+          "files": 3,
+          "examples": [
+            "web/src/contract/zod.ts",
+            "web/src/server/api.ts",
+            "web/src/server/records.ts"
+          ]
+        },
+        {
+          "repo": "sarvam-maya-core",
+          "ownership": "authored",
+          "lastCommit": "2026-12-11",
+          "files": 1,
+          "examples": [
+            "apps/web/src/lib/zod.ts"
+          ]
+        }
+      ],
+      "declaredOnlyIn": []
+    },
+    {
+      "name": "Kubernetes",
+      "category": "Containers & Orchestration",
+      "status": "past",
+      "score": 10.6,
+      "icon": "siKubernetes",
+      "mark": "K8S",
+      "evidence": [
+        {
+          "repo": "ultimate-devops-project-demo",
+          "ownership": "fork",
+          "lastCommit": "2025-02-12",
+          "files": 38,
+          "examples": [
+            "kubernetes/accounting/deploy.yaml",
+            "kubernetes/ad/deploy.yaml",
+            "kubernetes/ad/svc.yaml"
+          ]
+        },
+        {
+          "repo": "terraform-provider-azurerm",
+          "ownership": "fork",
+          "lastCommit": "2023-09-28",
+          "files": 2,
+          "examples": [
+            "examples/app-service/docker-kubernetes/kubernetes.yml",
+            "examples/kubernetes/aci_connector_linux/virtual-node.yaml"
+          ]
+        },
+        {
+          "repo": "dotnet",
+          "ownership": "authored",
+          "lastCommit": "2023-08-03",
+          "files": 21,
+          "examples": [
+            "deployment.yaml",
+            "deployment1.yaml",
+            "dotnet/templates/deployment.yaml"
+          ]
+        },
+        {
+          "repo": "dotnetdemo",
+          "ownership": "shared",
+          "lastCommit": "2023-07-08",
+          "files": 9,
+          "examples": [
+            "manifests/Daemon.yaml",
+            "manifests/Ingress.yaml",
+            "manifests/Service.yaml"
+          ]
+        },
+        {
+          "repo": "java-Azurewebapp-sample",
+          "ownership": "authored",
+          "lastCommit": "2023-07-05",
+          "files": 3,
+          "examples": [
+            "Jenkinsfile_k8s_azcli",
+            "deployment.yaml",
+            "service.yaml"
+          ]
+        },
+        {
+          "repo": "kubernetes",
+          "ownership": "fork",
+          "lastCommit": "2023-04-22",
+          "files": 9,
+          "examples": [
+            "postgres-deployment.yml",
+            "postgres-service.yml",
+            "redis-deployment.yml"
+          ]
+        },
+        {
+          "repo": "Simple-DevOps-Project",
+          "ownership": "fork",
+          "lastCommit": "2021-02-28",
+          "files": 5,
+          "examples": [
+            "Kubernetes/kubernetes-valaxy-deployment.yml",
+            "Kubernetes/kubernetes-valaxy-service.yml",
+            "Kubernetes/nginx-deploy.yaml"
+          ]
+        }
+      ],
+      "declaredOnlyIn": []
+    },
+    {
+      "name": "Angular",
+      "category": "Frameworks & Libraries",
+      "status": "past",
+      "score": 9.9,
+      "icon": "siAngular",
+      "mark": "NG",
+      "evidence": [
+        {
+          "repo": "dotnet",
+          "ownership": "authored",
+          "lastCommit": "2023-08-03",
+          "files": 10,
+          "examples": [
+            "ClientApp/src/app/app.component.ts",
+            "ClientApp/src/app/app.module.ts",
+            "ClientApp/src/app/app.server.module.ts"
+          ]
+        },
+        {
+          "repo": "dotnetdemo",
+          "ownership": "shared",
+          "lastCommit": "2023-07-08",
+          "files": 10,
+          "examples": [
+            "ClientApp/src/app/app.component.ts",
+            "ClientApp/src/app/app.module.ts",
+            "ClientApp/src/app/app.server.module.ts"
+          ]
+        },
+        {
+          "repo": "angular-ui-1",
+          "ownership": "fork",
+          "lastCommit": "2023-06-28",
+          "files": 4,
+          "examples": [
+            "src/app/app-routing.module.ts",
+            "src/app/app.component.spec.ts",
+            "src/app/app.component.ts"
+          ]
+        },
+        {
+          "repo": "Angular-UI",
+          "ownership": "authored",
+          "lastCommit": "2023-06-29",
+          "files": 4,
+          "examples": [
+            "src/app/app-routing.module.ts",
+            "src/app/app.component.spec.ts",
+            "src/app/app.component.ts"
+          ]
+        }
+      ],
+      "declaredOnlyIn": []
+    },
+    {
+      "name": "Docker Compose",
+      "category": "Containers & Orchestration",
+      "status": "past",
+      "score": 7.6,
+      "icon": "siDocker",
+      "mark": "DC",
+      "evidence": [
+        {
+          "repo": "sarvix-core-app",
+          "ownership": "shared",
+          "lastCommit": "2026-12-22",
+          "files": 2,
+          "examples": [
+            "deploy/vps/compose.yml",
+            "docker-compose.yml"
+          ]
+        },
+        {
+          "repo": "ai-website-cloner-template",
+          "ownership": "fork",
+          "lastCommit": "2026-10-05",
+          "files": 1,
+          "examples": [
+            "docker-compose.yml"
+          ]
+        },
+        {
+          "repo": "ultimate-devops-project-demo",
+          "ownership": "fork",
+          "lastCommit": "2025-02-12",
+          "files": 4,
+          "examples": [
+            "docker-compose-tests.yml",
+            "docker-compose-tests_include-override.yml",
+            "docker-compose.minimal.yml"
+          ]
+        },
+        {
+          "repo": "terraform-provider-azurerm",
+          "ownership": "fork",
+          "lastCommit": "2023-09-28",
+          "files": 1,
+          "examples": [
+            "examples/app-service/docker-compose/docker-compose.yml"
+          ]
+        },
+        {
+          "repo": "dotnet",
+          "ownership": "authored",
+          "lastCommit": "2023-08-03",
+          "files": 1,
+          "examples": [
+            "docker-compose.yml"
+          ]
+        },
+        {
+          "repo": "Scratch",
+          "ownership": "authored",
+          "lastCommit": "2023-07-11",
+          "files": 1,
+          "examples": [
+            "docker-compose.yml"
+          ]
+        }
+      ],
+      "declaredOnlyIn": []
+    },
+    {
+      "name": "C#",
+      "category": "Programming Languages",
+      "status": "past",
+      "score": 5.6,
+      "icon": null,
+      "mark": "C#",
+      "evidence": [
+        {
+          "repo": "ultimate-devops-project-demo",
+          "ownership": "fork",
+          "lastCommit": "2025-02-12",
+          "files": 9,
+          "examples": [
+            "src/accounting/Consumer.cs",
+            "src/accounting/Helpers.cs",
+            "src/accounting/Log.cs"
+          ]
+        },
+        {
+          "repo": "dotnet",
+          "ownership": "authored",
+          "lastCommit": "2023-08-03",
+          "files": 5,
+          "examples": [
+            "Controllers/PingController.cs",
+            "Controllers/WeatherForecastController.cs",
+            "Pages/Error.cshtml.cs"
+          ]
+        },
+        {
+          "repo": "dotnetdemo",
+          "ownership": "shared",
+          "lastCommit": "2023-07-08",
+          "files": 5,
+          "examples": [
+            "Controllers/PingController.cs",
+            "Controllers/WeatherForecastController.cs",
+            "Pages/Error.cshtml.cs"
+          ]
+        }
+      ],
+      "declaredOnlyIn": []
+    },
+    {
+      "name": "Microsoft Azure",
+      "category": "Cloud Platforms",
+      "status": "past",
+      "score": 5.6,
+      "icon": null,
+      "mark": "AZ",
+      "evidence": [
+        {
+          "repo": "azure-devops-terraform",
+          "ownership": "fork",
+          "lastCommit": "2020-05-27",
+          "files": 1,
+          "examples": [
+            "tf/main.tf"
+          ]
+        },
+        {
+          "repo": "Terraform_ADO",
+          "ownership": "fork",
+          "lastCommit": "2022-02-14",
+          "files": 1,
+          "examples": [
+            "Infra_files/main.tf"
+          ]
+        },
+        {
+          "repo": "terraform-provider-azurerm",
+          "ownership": "fork",
+          "lastCommit": "2023-09-28",
+          "files": 226,
+          "examples": [
+            ".github/workflows/provider-test.yaml",
+            "examples/api-management/main.tf",
+            "examples/app-service-certificate-order/standard/main.tf"
+          ]
+        },
+        {
+          "repo": "java-Azurewebapp-sample",
+          "ownership": "authored",
+          "lastCommit": "2023-07-05",
+          "files": 5,
+          "examples": [
+            "Jenkinsfile",
+            "Jenkinsfile2",
+            "Jenkinsfile_container_plugin"
+          ]
+        }
+      ],
+      "declaredOnlyIn": []
+    },
+    {
+      "name": "Azure DevOps",
+      "category": "DevOps & CI/CD",
+      "status": "past",
+      "score": 5.3,
+      "icon": null,
+      "mark": "ADO",
+      "evidence": [
+        {
+          "repo": "azure-devops-terraform",
+          "ownership": "fork",
+          "lastCommit": "2020-05-27",
+          "files": 1,
+          "examples": [
+            "azure-pipelines-tf-plan-apply-template.yml"
+          ]
+        },
+        {
+          "repo": "dotnet",
+          "ownership": "authored",
+          "lastCommit": "2023-08-03",
+          "files": 4,
+          "examples": [
+            "azure-pipelines-1.yml",
+            "azure-pipelines-2.yml",
+            "azure-pipelines.yml"
+          ]
+        },
+        {
+          "repo": "dotnetdemo",
+          "ownership": "shared",
+          "lastCommit": "2023-07-08",
+          "files": 3,
+          "examples": [
+            "azure-pipelines-1.yml",
+            "azure-pipelines.yml",
+            "azure-pipelines_docker.yml"
+          ]
+        },
+        {
+          "repo": "website",
+          "ownership": "fork",
+          "lastCommit": "2021-01-05",
+          "files": 1,
+          "examples": [
+            "azure-pipelines.yml"
+          ]
+        }
+      ],
+      "declaredOnlyIn": []
+    },
+    {
+      "name": "Helm",
+      "category": "Containers & Orchestration",
+      "status": "past",
+      "score": 5,
+      "icon": "siHelm",
+      "mark": "HM",
+      "evidence": [
+        {
+          "repo": "dotnet",
+          "ownership": "authored",
+          "lastCommit": "2023-08-03",
+          "files": 3,
+          "examples": [
+            "dotnet/Chart.yaml",
+            "repo/Chart.yaml",
+            "sample-dotnet/Chart.yaml"
+          ]
+        },
+        {
+          "repo": "dotnetdemo",
+          "ownership": "shared",
+          "lastCommit": "2023-07-08",
+          "files": 1,
+          "examples": [
+            "repo/Chart.yaml"
+          ]
+        }
+      ],
+      "declaredOnlyIn": []
+    },
+    {
+      "name": ".NET",
+      "category": "Frameworks & Libraries",
+      "status": "past",
+      "score": 4,
+      "icon": "siDotnet",
+      "mark": ".NET",
+      "evidence": [
+        {
+          "repo": "ultimate-devops-project-demo",
+          "ownership": "fork",
+          "lastCommit": "2025-02-12",
+          "files": 3,
+          "examples": [
+            "src/accounting/Accounting.csproj",
+            "src/cart/src/cart.csproj",
+            "src/cart/tests/cart.tests.csproj"
+          ]
+        },
+        {
+          "repo": "dotnet",
+          "ownership": "authored",
+          "lastCommit": "2023-08-03",
+          "files": 1,
+          "examples": [
+            "dotnet6.csproj"
+          ]
+        },
+        {
+          "repo": "dotnetdemo",
+          "ownership": "shared",
+          "lastCommit": "2023-07-08",
+          "files": 1,
+          "examples": [
+            "dotnet6.csproj"
+          ]
+        }
+      ],
+      "declaredOnlyIn": []
+    },
+    {
+      "name": "SonarQube",
+      "category": "DevOps & CI/CD",
+      "status": "past",
+      "score": 4,
+      "icon": "siSonarqubeserver",
+      "mark": "SQ",
+      "evidence": [
+        {
+          "repo": "java-test-sonarqube",
+          "ownership": "authored",
+          "lastCommit": "2023-07-07",
+          "files": 1,
+          "examples": [
+            "Jenkinsfile"
+          ]
+        }
+      ],
+      "declaredOnlyIn": []
+    },
+    {
+      "name": "Vagrant",
+      "category": "Infrastructure as Code",
+      "status": "past",
+      "score": 4,
+      "icon": "siVagrant",
+      "mark": "VG",
+      "evidence": [
+        {
+          "repo": "jenkinspipelinedemo",
+          "ownership": "authored",
+          "lastCommit": "2023-05-23",
+          "files": 1,
+          "examples": [
+            "vagrantfile"
+          ]
+        }
+      ],
+      "declaredOnlyIn": []
+    },
+    {
+      "name": "Ansible",
+      "category": "Infrastructure as Code",
+      "status": "reference-only",
+      "score": 0,
+      "icon": "siAnsible",
+      "mark": "AN",
+      "evidence": [
+        {
+          "repo": "Practice",
+          "ownership": "fork",
+          "lastCommit": "2023-03-31",
+          "files": 73,
+          "examples": [
+            "Roles/apache/tests/test.yml",
+            "Roles/configure_apache.yml",
+            "Roles/configure_tomcat.yml"
+          ]
+        },
+        {
+          "repo": "Simple-DevOps-Project",
+          "ownership": "fork",
+          "lastCommit": "2021-02-28",
+          "files": 6,
+          "examples": [
+            "Jenkins_Jobs/create-docker-container.yml",
+            "Jenkins_Jobs/create-docker-image.yml",
+            "Jenkins_Jobs/simple-docker-project.yml"
+          ]
+        }
+      ],
+      "declaredOnlyIn": []
+    },
+    {
+      "name": "Better Auth",
+      "category": "Frameworks & Libraries",
+      "status": "needs-confirmation",
+      "score": 0,
+      "icon": "siBetterauth",
+      "mark": "BA",
+      "evidence": [
+        {
+          "repo": "sarvix-core-app",
+          "ownership": "shared",
+          "lastCommit": "2026-12-22",
+          "files": 3,
+          "examples": [
+            "web/src/modules/auth/client.ts",
+            "web/src/modules/auth/server/auth.ts",
+            "web/src/proxy.ts"
+          ]
+        }
+      ],
+      "declaredOnlyIn": []
+    },
+    {
+      "name": "Cloudflare",
+      "category": "Cloud Platforms",
+      "status": "needs-confirmation",
+      "score": 0,
+      "icon": "siCloudflare",
+      "mark": "CF",
+      "evidence": [
+        {
+          "repo": "sarvix-core-app",
+          "ownership": "shared",
+          "lastCommit": "2026-12-22",
+          "files": 2,
+          "examples": [
+            "web/test-cron/wrangler.jsonc",
+            "web/wrangler.jsonc"
+          ]
+        }
+      ],
+      "declaredOnlyIn": []
+    },
+    {
+      "name": "Go",
+      "category": "Programming Languages",
+      "status": "reference-only",
+      "score": 0,
+      "icon": "siGo",
+      "mark": "GO",
+      "evidence": [
+        {
+          "repo": "ultimate-devops-project-demo",
+          "ownership": "fork",
+          "lastCommit": "2025-02-12",
+          "files": 12,
+          "examples": [
+            "internal/tools/tools.go",
+            "src/checkout/genproto/oteldemo/demo.pb.go",
+            "src/checkout/genproto/oteldemo/demo_grpc.pb.go"
+          ]
+        },
+        {
+          "repo": "terraform-provider-azurerm",
+          "ownership": "fork",
+          "lastCommit": "2023-09-28",
+          "files": 593,
+          "examples": [
+            "helpers/azure/deprecated_soon.go",
+            "helpers/azure/deprecated_soon_test.go",
+            "helpers/azure/error_output.go"
+          ]
+        },
+        {
+          "repo": "devops-directive-terraform-course",
+          "ownership": "fork",
+          "lastCommit": "2023-01-13",
+          "files": 1,
+          "examples": [
+            "08-testing/tests/terratest/hello_world_test.go"
+          ]
+        }
+      ],
+      "declaredOnlyIn": []
+    },
+    {
+      "name": "Terraform",
+      "category": "Infrastructure as Code",
+      "status": "reference-only",
+      "score": 0,
+      "icon": "siTerraform",
+      "mark": "TF",
+      "evidence": [
+        {
+          "repo": "azure-devops-terraform",
+          "ownership": "fork",
+          "lastCommit": "2020-05-27",
+          "files": 4,
+          "examples": [
+            "tf/main.tf",
+            "tf/outputs.tf",
+            "tf/tfstate.tf"
+          ]
+        },
+        {
+          "repo": "Terraform_ADO",
+          "ownership": "fork",
+          "lastCommit": "2022-02-14",
+          "files": 2,
+          "examples": [
+            "Infra_files/main.tf",
+            "Infra_files/variables.tf"
+          ]
+        },
+        {
+          "repo": "terraform-provider-azurerm",
+          "ownership": "fork",
+          "lastCommit": "2023-09-28",
+          "files": 561,
+          "examples": [
+            "examples/api-management/main.tf",
+            "examples/api-management/outputs.tf",
+            "examples/api-management/variables.tf"
+          ]
+        },
+        {
+          "repo": "Azure-tf",
+          "ownership": "fork",
+          "lastCommit": "2023-09-29",
+          "files": 49,
+          "examples": [
+            "modules/api-management/main.tf",
+            "modules/compute/app-service-environment/main.tf",
+            "modules/compute/app-service-plan/main.tf"
+          ]
+        },
+        {
+          "repo": "aws-lambda-deploy",
+          "ownership": "fork",
+          "lastCommit": "2019-01-13",
+          "files": 5,
+          "examples": [
+            "terraform/backend.tf",
+            "terraform/iam.tf",
+            "terraform/lambda.tf"
+          ]
+        },
+        {
+          "repo": "devops-directive-terraform-course",
+          "ownership": "fork",
+          "lastCommit": "2023-01-13",
+          "files": 28,
+          "examples": [
+            "02-overview/main.tf",
+            "03-basics/aws-backend/main.tf",
+            "03-basics/terraform-cloud-backend/main.tf"
+          ]
+        }
+      ],
+      "declaredOnlyIn": []
+    }
+  ]
+}

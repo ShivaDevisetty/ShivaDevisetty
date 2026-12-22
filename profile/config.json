@@ -43,24 +43,6 @@
       "instagram": ""
     }
   },
-  "technologyStack": [
-    { "name": "AWS", "mark": "AWS" },
-    { "name": "Microsoft Azure", "mark": "AZ" },
-    { "name": "Google Cloud", "icon": "siGooglecloud" },
-    { "name": "Kubernetes", "icon": "siKubernetes" },
-    { "name": "Docker", "icon": "siDocker" },
-    { "name": "Terraform", "icon": "siTerraform" },
-    { "name": "GitHub Actions", "icon": "siGithubactions" },
-    { "name": "Harness", "mark": "H" },
-    { "name": "Jenkins", "icon": "siJenkins" },
-    { "name": "SonarQube", "icon": "siSonarqubeserver" },
-    { "name": "Semgrep", "mark": "SG" },
-    { "name": "Trivy", "icon": "siTrivy" },
-    { "name": "OWASP ZAP", "mark": "ZAP" },
-    { "name": "Python", "icon": "siPython" },
-    { "name": "Linux", "icon": "siLinux" },
-    { "name": "Git", "icon": "siGit" }
-  ],
   "featuredProjects": [
     {
       "repository": "sarvam-maya-core",
@@ -84,16 +66,40 @@
       "border": "#EAD3CC",
       "text": "#1E0B0C",
       "secondary": "#7A5E5A",
-      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
-      "portrait": ["#9A0B10", "#E1141A", "#F08A80", "#F7C6BF", "#F1E2DD"]
+      "squares": [
+        "#F1E2DD",
+        "#F7C6BF",
+        "#F08A80",
+        "#E1141A",
+        "#9A0B10"
+      ],
+      "portrait": [
+        "#9A0B10",
+        "#E1141A",
+        "#F08A80",
+        "#F7C6BF",
+        "#F1E2DD"
+      ]
     },
     "dark": {
       "background": "#140A0B",
       "border": "#2E1A1C",
       "text": "#FBF3EC",
       "secondary": "#A98F8B",
-      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
-      "portrait": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+      "squares": [
+        "#24100F",
+        "#5A0D12",
+        "#9A1218",
+        "#E1141A",
+        "#FF5A5E"
+      ],
+      "portrait": [
+        "#24100F",
+        "#5A0D12",
+        "#9A1218",
+        "#E1141A",
+        "#FF5A5E"
+      ]
     }
   },
   "animation": {
@@ -111,5 +117,19 @@
   "data": {
     "timezone": "UTC",
     "contributionWindowDays": 365
+  },
+  "inventory": {
+    "authorIdentities": [
+      "ShivaDevisetty",
+      "Shiva Devisetty",
+      "Shiva  Devisetti",
+      "Shivagithub1308",
+      "Venkatasai1308",
+      "Devisetty08"
+    ],
+    "displayStatuses": [
+      "active",
+      "past"
+    ]
   }
 }

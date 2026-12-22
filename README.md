@@ -20,14 +20,15 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg">
-  <img src="profile/cards/stack-light.svg" alt="Cloud, infrastructure, delivery, security and development tools configured for this profile">
+  <img src="profile/cards/stack-light.svg" alt="Technologies evidenced by code or configuration in my public repositories">
 </picture>
 
 <!-- PROFILE_TECH_STACK_START -->
-<p><strong>Technologies:</strong> AWS · Microsoft Azure · Google Cloud · Kubernetes · Docker · Terraform · GitHub Actions · Harness · Jenkins · SonarQube · Semgrep · Trivy · OWASP ZAP · Python · Linux · Git</p>
+<p><strong>In current repositories:</strong> JavaScript · GitHub Actions · TypeScript · React · Python · Playwright · Tailwind CSS · Next.js · ESLint · npm audit · Vite · Dart · SQL · Vitest · FastAPI · Shell · Dependabot · Flutter · Gitleaks · PostgreSQL · Prisma · Vercel · Zod</p>
+<p><strong>Earlier work:</strong> Java · Jenkins · Maven · Docker · AWS · Spring Boot · Kubernetes · Angular · Docker Compose · C# · Microsoft Azure · Azure DevOps · Helm · .NET · SonarQube · Vagrant</p>
 <!-- PROFILE_TECH_STACK_END -->
 
-The pinned Simple Icons package supplies official logos where available; configured text marks are used when it does not publish a matching vendor/tool logo.
+Generated from [the technology inventory](profile/INVENTORY.md). Refresh it with `npm run inventory`.
 
 ## GitHub statistics & language distribution
 
@@ -51,7 +52,7 @@ The pinned Simple Icons package supplies official logos where available; configu
 <!-- PROFILE_METRICS_START -->
 <p><strong>365-day GitHub contributions:</strong> 819 commits · 0 pull-request contributions · 0 issue contributions · 833 total calendar contributions.</p>
 <p><strong>Across owned public repositories:</strong> 7 stars · 54 public repositories.</p>
-<p><strong>Language bytes:</strong> Go 75% (40.9M bytes) · TypeScript 14% (7.6M bytes) · Dart 4% (2.1M bytes) · Python 3% (1.5M bytes) · JavaScript 2% (1.2M bytes) · CSS 1% (223.5K bytes) · Java 1% (195K bytes). Data fetched 2026-12-22.</p>
+<p><strong>Language bytes:</strong> TypeScript 59% (7.3M bytes) · Dart 17% (2.1M bytes) · Python 12% (1.4M bytes) · JavaScript 9% (1.2M bytes) · CSS 2% (205.8K bytes) · HTML 1% (139.3K bytes). Data fetched 2026-12-22.</p>
 <!-- PROFILE_METRICS_END -->
 
 ## Contribution streak
@@ -105,7 +106,7 @@ Only contact details configured in `profile/config.json` are shown; blank values
 - **Commits**, **pull requests** and **issues** are GitHub contribution counts for the configured rolling 365-day window, not lifetime totals.
 - **Stars** are the sum of `stargazerCount` across public repositories owned by this account.
 - **Public repositories** is the public owner-repository count returned by GitHub.
-- **Language shares** aggregate GitHub-reported language bytes across those public repositories. Percentages use the largest-remainder method (floors first, then distributes remaining percentage points by descending fractional remainder); the grid always contains exactly 100 squares.
+- **Language shares** aggregate GitHub-reported language bytes across public repositories, excluding forked and copied ones listed in `profile/inventory.json`. Percentages use the largest-remainder method (floors first, then distributes remaining percentage points by descending fractional remainder); the grid always contains exactly 100 squares.
 - **Contribution calendar and streaks** use GitHub GraphQL contribution-day counts and UTC dates. Streak start/end dates refer to the first and last active UTC calendar day.
 - `profile/data/github.json` is fetched from GitHub. The update job fails on unavailable or malformed API data rather than replacing it with zeros or sample values.
 - GitHub Actions uses its repository-scoped `GITHUB_TOKEN` to read public profile and repository data and write generated graphics. No token is written to the data file or SVGs.
