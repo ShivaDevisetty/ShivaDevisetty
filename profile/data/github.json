@@ -1,10 +1,10 @@
 {
   "source": "GitHub GraphQL API",
-  "fetchedAt": "2026-12-23T13:47:10.201Z",
+  "fetchedAt": "2026-12-24T13:51:20.260Z",
   "timezone": "UTC",
   "window": {
-    "from": "2025-12-23T13:47:10.201Z",
-    "to": "2026-12-23T13:47:10.201Z",
+    "from": "2025-12-24T13:51:20.260Z",
+    "to": "2026-12-24T13:51:20.260Z",
     "days": 365
   },
   "profile": {
@@ -12,21 +12,21 @@
     "name": "Shiva Devisetty",
     "url": "https://github.com/ShivaDevisetty",
     "followers": 6,
-    "publicRepositoryCount": 54
+    "publicRepositoryCount": 53
   },
   "statistics": {
-    "commits": 823,
+    "commits": 821,
     "pullRequests": 0,
     "issues": 0,
     "stars": 8,
-    "publicRepositories": 54,
-    "totalContributions": 837
+    "publicRepositories": 53,
+    "totalContributions": 834
   },
   "streaks": {
     "current": {
-      "count": 2,
-      "startDate": "2026-12-21",
-      "endDate": "2026-12-22"
+      "count": 0,
+      "startDate": null,
+      "endDate": null
     },
     "longest": {
       "count": 10,
@@ -35,10 +35,6 @@
     }
   },
   "contributionDays": [
-    {
-      "date": "2025-12-23",
-      "count": 0
-    },
     {
       "date": "2025-12-24",
       "count": 0
@@ -1437,7 +1433,7 @@
     },
     {
       "date": "2026-12-08",
-      "count": 3
+      "count": 0
     },
     {
       "date": "2026-12-09",
@@ -1498,16 +1494,16 @@
     {
       "date": "2026-12-23",
       "count": 0
+    },
+    {
+      "date": "2026-12-24",
+      "count": 0
     }
   ],
   "languages": [
     {
       "name": "TypeScript",
-      "bytes": 7333441
-    },
-    {
-      "name": "Dart",
-      "bytes": 2299974
+      "bytes": 4904189
     },
     {
       "name": "Python",
@@ -1515,11 +1511,15 @@
     },
     {
       "name": "JavaScript",
-      "bytes": 1172619
+      "bytes": 1140918
+    },
+    {
+      "name": "Dart",
+      "bytes": 1001879
     },
     {
       "name": "CSS",
-      "bytes": 205756
+      "bytes": 200479
     },
     {
       "name": "HTML",
@@ -1527,15 +1527,11 @@
     },
     {
       "name": "Shell",
-      "bytes": 27649
+      "bytes": 13098
     },
     {
       "name": "PLpgSQL",
       "bytes": 11328
-    },
-    {
-      "name": "Swift",
-      "bytes": 10256
     },
     {
       "name": "Java",
@@ -1544,10 +1540,6 @@
     {
       "name": "Batchfile",
       "bytes": 8472
-    },
-    {
-      "name": "Kotlin",
-      "bytes": 7761
     },
     {
       "name": "Smarty",
@@ -1559,19 +1551,27 @@
     },
     {
       "name": "Dockerfile",
-      "bytes": 4287
+      "bytes": 2041
     },
     {
-      "name": "Ruby",
-      "bytes": 1798
+      "name": "Kotlin",
+      "bytes": 1153
     },
     {
       "name": "TeX",
       "bytes": 1047
     },
     {
+      "name": "Swift",
+      "bytes": 900
+    },
+    {
+      "name": "Ruby",
+      "bytes": 803
+    },
+    {
       "name": "Objective-C",
-      "bytes": 76
+      "bytes": 38
     }
   ],
   "repositories": [
@@ -1593,16 +1593,6 @@
       "primaryLanguage": null,
       "stars": 0,
       "updatedAt": "2026-12-22T04:09:08Z",
-      "topics": []
-    },
-    {
-      "name": "sarvix-core-app",
-      "description": null,
-      "url": "https://github.com/ShivaDevisetty/sarvix-core-app",
-      "isFork": false,
-      "primaryLanguage": "TypeScript",
-      "stars": 0,
-      "updatedAt": "2026-12-13T15:12:47Z",
       "topics": []
     },
     {
