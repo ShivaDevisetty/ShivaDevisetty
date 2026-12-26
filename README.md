@@ -60,7 +60,7 @@ Generated from [the technology inventory](profile/INVENTORY.md). Refresh it with
 <!-- PROFILE_METRICS_START -->
 <p><strong>365-day GitHub contributions:</strong> 821 commits · 0 pull-request contributions · 0 issue contributions · 834 total calendar contributions.</p>
 <p><strong>Across owned public repositories:</strong> 8 stars · 53 public repositories.</p>
-<p><strong>Language bytes:</strong> TypeScript 55% (4.9M bytes) · Python 16% (1.4M bytes) · JavaScript 13% (1.1M bytes) · Dart 12% (1M bytes) · CSS 2% (200.5K bytes) · HTML 2% (139.4K bytes). Data fetched 2026-12-25.</p>
+<p><strong>Language bytes:</strong> TypeScript 55% (4.9M bytes) · Python 16% (1.4M bytes) · JavaScript 13% (1.1M bytes) · Dart 12% (1M bytes) · CSS 2% (200.5K bytes) · HTML 2% (139.4K bytes). Data fetched 2026-12-26.</p>
 <!-- PROFILE_METRICS_END -->
 
 ## Contribution streak
